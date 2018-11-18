@@ -1,13 +1,27 @@
 Frame dumps are very useful for graphics debugging. They consist of a complete log of all the graphics used in a frame, which can be loaded back into PPSSPP by another user and debugged.
 
-There is currently only UI for creating frame dumps on Windows. This might be improved in the future.
+In PPSSPP 1.7.0 and higher, it's possible to create frame dumps on all platforms, including Android.
 
 Here's how you do it:
+
+1. In PPSSPP's settings, select Tools -> Developer Tools and enable "Allow remote debugger".
+2. Start your game, play to the place where you have a graphical problem.
+3. Visit this page: http://ppsspp-debugger.unknownbrackets.org/gpu
+4. Press Record.
+5. If you're using Android or iOS, you may need to switch back to PPSSPP for it to finish recording.
+6. The frame dump should automatically download.
+7. Take this file and upload it or email it or whatever.
+
+You can visit the debugger URL from a different device, as long as it's connected to the same network.
+
+---
+
+Here's the alternate method that works only on Windows, but also works on PPSSPP 1.5.x and 1.6.x:
 
 * Start your game, play to the place where you have a graphical problem.
 * Open the log console (optional)
 * Choose Debug->GE Debugger in the window menu
-* Press record
+* Press Record
 * You'll see something like the following written in the log console:
 
         N[G3D]: Debugger\Record.cpp:386 Recording filename: C:\dev\ppsspp\Windows\..\memstick/PSP/SYSTEM/DUMP//ULESxxxxx_yyyy.ppdmp
