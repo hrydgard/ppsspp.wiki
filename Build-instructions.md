@@ -84,34 +84,6 @@ The `NMake Makefiles`, `Visual Studio 11` (projects + sln),
 Alternatively, run `b.sh`, on Linux, which will create the directory for you.
 If you are on Windows, you will need GNU and CMake to run the bash scripts.
 
-
-### Building for Android (CMake)
-
-This is not recommended and may not be maintained.
-Please use the method mentioned earlier.
-
-To build for Android using CMake, first you must set the ANDROID\_NDK environment
-variable to point to the path of your NDK install. This is done on
-windows cmd with `set ANDROID_NDK=X:\...`, on bourne shells with
-`export ANDROID_NDK=/path/to/ndk`, and on C shells with
-`setenv ANDROID_NDK /path/to/ndk`.
-
-Then run the script:
-
-    ./b.sh --android
-
-After this completes successfully, it will have created the needed .so files in
-path/to/ppsspp/android/libs/armeabi-v7a. You can now use the build.xml
-in the android/ dir to build the final executable, or import the android/
-folder as an existing project in Eclipse.
-
-Note that Eclipse won't notice if you have made changes to the C++ code.
-Introduce a meaningless change to a random .java file such as a whitespace
-to get Eclipse to rebuild the project.
-
-Also note that the `Visual Studio` generators aren't compatible with compilers
-other than Microsoft's, but `NMake Makefiles` works fine.
-
 ### Building for iOS (CMake)
 
 Run the script:
