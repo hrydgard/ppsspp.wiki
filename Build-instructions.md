@@ -30,8 +30,6 @@ You may have to rerun that whenever you update. Recommended way to get up-to-dat
 
 **CMake** (minimum version of 3.6) is also required if not building on Windows (and you have it if you follow the above Android instructions).
 
-Now, the actual building:
-
 ### Building for Windows
 
 Open the solution and just build, it'll work. You may just need
@@ -40,30 +38,7 @@ nowadays. A step-by-step compiling guide can be found [here](http://forums.ppssp
 
 ### Building for Android with Android Studio
 
-Open the PPSSPP folder as a project in Android Studio and build and run. Everything should work, provided you have installed the NDK and CMake properly through the SDK manager.
-
-
-### Building for Android with Eclipse and the NDK
-
-Install the Android SDK and NDK.
-
-To build the native C/C++ part, from a shell or command prompt, run:
-
-    ./ab.sh 
-
-or, on Windows:
-
-    ab.cmd 
-
-in android/. You may need to tweak the paths in the ab file.
-
-Then just open the project in Eclipse and run on your device. Alternately,
-you may run `android update project --path "ppsspp-dir/android/"` and
-`ant release` to build without the need for Eclipse.
-
-When you make changes to the native code, you may have to refresh
-or add a few spaces to PPSSPPActivity.java for Eclipse to rebuild
-the APK when you run it on your device the next time.
+Open the PPSSPP folder as a project in Android Studio. Change the build variant to "normalOptimized" and build and run. Everything should work, provided you have installed the NDK and CMake properly through the SDK manager. 
 
 ### Building for Qt platforms
 
