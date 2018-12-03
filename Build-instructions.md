@@ -5,8 +5,10 @@
 Install git and check out the source code (git clone https://github.com/hrydgard/ppsspp.git , or fork and clone that). Afterwards, run (**this is important!**):
 
     git submodule update --init --recursive
- 
+
 in order to get the translations (lang), ffmpeg libraries, and other submodules.
+
+You may have to rerun that whenever you update. Recommended way to get up-to-date is ```git pull --rebase```.
 
 **If you choose to build from *tarballs* of the source code instead of cloning the full git repository**, you will need to manually download the tarball releases of each of the submodules as well (submodules are listed in this repo's `.gitmodules` file).
 
@@ -16,26 +18,17 @@ in order to get the translations (lang), ffmpeg libraries, and other submodules.
 * **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher. NOTE: It is necessary to install the Visual Studio component "C++ support for Windows XP".
 * **Linux ::** gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group.
 * **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl` and `cmake` packages (`brew install sdl2 cmake`).
-* **Android ::** You should have the latest SDK and NDK installed.
+* **Android ::** You should have the latest Android Studio installed. From the SDK manager within, install CMake and NDK.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
 * **Symbian ::** You need GCC 4.8.3 and the NDK from [xsacha's github][symbian-gcc].
 * **iOS ::** OS X 10.10+ with Xcode 6+ installed. If compiling a fakesigned binary intended for jailbroken iOS, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`sudo iod-setup sdk`)
 
-**Compilers** --- you will need one of the following:
+**Compilers** --- you will need one of the following (if you follow the above, you probably have them):
 * **Clang ::** Minimum version of 3.4 is required. Clang is preferred over GCC.
 * **GCC ::** Minimum version of 4.8 is required.
-* **MSVC ::** Minimum version of MSVC 2015 is required (though 2013 may be close to working).
+* **MSVC ::** Minimum version of MSVC 2015 is required, 2017 updated to latest is recommended.
 
-**CMake** (minimum version of 3.6) is also required.
-
-**Frameworks and libraries** --- you will need all of these:
-* A front-end development kit, either
-    * **Qt ::** Minimum version of 5.0 is required. All versions of Qt5 are known to work. This can make use of SDL1.2 (below) to allow controllers and improve audio.
-    * or **SDL ::** To target the SDL frontend, install the libsdl1.2 development headers. This is called libsdl1.2-dev on Debian/Ubuntu, SDL-devel on Fedora/RHEL, sdl12 on BSD ports.
-* **ffmpeg ::** Be very careful about using a system FFmpeg.  The FFmpeg API changes frequently, and different versions than what PPSSPP is built for are known to result in crashes and broken music/videos within games.  Use the ffmpeg submodule instead to have it work properly.
-* **GLEW**
-* **libglvnd** (on some platforms)
-* **Snappy**, the file compression tool by Google
+**CMake** (minimum version of 3.6) is also required if not building on Windows (and you have it if you follow the above Android instructions).
 
 Now, the actual building:
 
@@ -47,7 +40,7 @@ nowadays. A step-by-step compiling guide can be found [here](http://forums.ppssp
 
 ### Building for Android with Android Studio
 
-Open the PPSSPP folder as a project in Android Studio and build and run. Everything should work, provided you have installed the NDK properly.
+Open the PPSSPP folder as a project in Android Studio and build and run. Everything should work, provided you have installed the NDK and CMake properly through the SDK manager.
 
 
 ### Building for Android with Eclipse and the NDK
