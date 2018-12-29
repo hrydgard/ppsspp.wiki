@@ -1,5 +1,7 @@
 Frame dumps are very useful for graphics debugging. They consist of a complete log of all the graphics used in a frame, which can be loaded back into PPSSPP by another user and debugged.
 
+Tip: if you're not seeing anything at all with certain settings or a backend, create the frame dump while you can see those things.  This way you will create a correct frame dump that can be used to troubleshoot the settings.
+
 In PPSSPP 1.7.0 and higher, it's possible to create frame dumps on all platforms, including Android.
 
 Here's how you do it:
