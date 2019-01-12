@@ -17,7 +17,7 @@ You may have to rerun that whenever you update. Recommended way to get up-to-dat
 **Supported Platforms**
 * **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher. NOTE: It is necessary to install the Visual Studio component "C++ support for Windows XP".
 * **Linux ::** gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group.
-* **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl`, `cmake` and `libzip` packages (`brew install sdl2 cmake libzip`).
+* **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl2`, `cmake`, `libzip` and `snappy` packages (`brew install sdl2 cmake libzip snappy`).
 * **Android ::** You should have the latest Android Studio installed. From the SDK manager within, install CMake and NDK.
 * **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
 * **Symbian ::** You need GCC 4.8.3 and the NDK from [xsacha's github][symbian-gcc].
