@@ -66,6 +66,9 @@ For all platforms, the application is automatically packaged in to an installabl
 
 ### CMake (Other platforms)
 
+For Ubuntu (and possibly other distros) make sure to run 
+```sudo apt install libgl1-mesa-dev libsdl2-dev```. 
+
 PPSSPP currently uses CMake on platforms that do not have Qt installed
 and wish to target SDL or native (iOS/Android/Blackberry) frontends.
 In order to build for most systems, create a build directory and run:
