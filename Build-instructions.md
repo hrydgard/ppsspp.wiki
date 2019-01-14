@@ -2,13 +2,15 @@
 
 (for additional information that's partially outdated, see [the development page][ppsspp-devel])
 
-Install git and check out the source code (git clone https://github.com/hrydgard/ppsspp.git , or fork and clone that). Afterwards, run (**this is important!**):
+Install git and check out the source code (```git clone --recurse-submodules https://github.com/hrydgard/ppsspp.git```, or fork and clone that).
+
+After doing an update, or if you forgot --recurse-submodules, run this command:
 
     git submodule update --init --recursive
 
-in order to get the translations (lang), ffmpeg libraries, and other submodules.
+in order to update the translations (lang), FFmpeg libraries, and other submodules.
 
-You may have to rerun that whenever you update. Recommended way to get up-to-date is ```git pull --rebase```.
+Recommended way to get up-to-date is ```git pull --rebase``` and then the above command.
 
 **If you choose to build from *tarballs* of the source code instead of cloning the full git repository**, you will need to manually download the tarball releases of each of the submodules as well (submodules are listed in this repo's `.gitmodules` file).
 
