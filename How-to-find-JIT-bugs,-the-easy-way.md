@@ -1,6 +1,6 @@
 Go to Settings/Tools/Developer Tools/Jit Debug Tools. This controls which parts of the JIT are disabled.
 
-Check boxes one by one, and try the game. Restart the game between each box you're checking.
+Check boxes one by one, and try the game. Restart the game between each box you're checking (it's fine to load a save state).
 
 Once the bug seems fixed, try unchecking all other checkboxes that seemed to have no effect.
 
