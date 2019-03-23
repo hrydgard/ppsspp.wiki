@@ -18,11 +18,10 @@ Recommended way to get up-to-date is ```git pull --rebase``` and then the above 
 
 **Supported Platforms**
 * **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher. NOTE: It is necessary to install the Visual Studio component "Windows XP support for C++", can be found under "Individual Components" to the right in the Visual Studio installer.
-* **Linux ::** gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group. Install: ```sudo apt install libgl1-mesa-dev libsdl2-dev libvulkan-dev```
+* **Linux ::** clang/gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group. Install: ```sudo apt install libgl1-mesa-dev libsdl2-dev libvulkan-dev```
 * **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl2`, `cmake`, `libzip` and `snappy` packages (`brew install sdl2 cmake libzip snappy`).
 * **Android ::** You should have the latest Android Studio installed. From the SDK manager within, install CMake and NDK.
-* **Blackberry ::** You should have the [latest Native SDK][blackberry-ndk] installed. Minimum version of 10.2.0 is required.
-* **Symbian ::** You need GCC 4.8.3 and the NDK from [xsacha's github][symbian-gcc].
+* **Raspbian ::** It seems to be required to compile SDL2 manually, the package doesn't work.  See [the CMake instructions](#cmake-other-platforms) and [Raspberry Pi specific instructions](#building-for-raspbian).
 * **iOS ::** OS X 10.10+ with Xcode 6+ installed. If compiling a fakesigned binary intended for jailbroken iOS, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`sudo iod-setup sdk`)
 
 **Compilers** --- you will need one of the following (if you follow the above, you probably have them):
@@ -115,6 +114,19 @@ If this is your first time installing PPSSPP to your iOS device, you may need to
 See https://github.com/hrydgard/ppsspp/issues/5441 and https://github.com/hrydgard/ppsspp/issues/7880 for some troubleshooting information.
 
 
+### Building for Raspbian
+
+GCC is preinstalled, but you can use `sudo update-alternatives --config cc` and `sudo update-alternatives --config c++` to switch to Clang.
+
+Make sure to include `-DCMAKE_TOOLCHAIN_FILE=cmake/Toolchains/raspberry.armv7.cmake` when using `cmake`.  For armv6 devices, you'll need to use `-DCMAKE_TOOLCHAIN_FILE=cmake/Toolchains/raspberry.armv6.cmake`.  See also `./b.sh --rpi`.
+
+Note that `echo 5 | sudo tee /sys/devices/system/cpu/cpufreq/ondemand/up_threshold` will improve performance but increase temperatures.  You may always want the legacy GL driver and to update firmware, as well as allocate more RAM to the GPU.
+
+If you're using a windowing environment, remember to exit it (i.e. Ctrl-Alt-F1, Ctrl-Alt-F7 to get back) when starting PPSSPPSDL.
+
+See https://github.com/hrydgard/ppsspp/issues/7479 for more information.
+
+
 ### Building For Linux (Clang 3.4)
 
 In order to build it under Clang environment, you will need `clang-3.4` packages from the repository and install it. Then, you will need to run the command to locate where is `bits/c++config.h`:
@@ -135,7 +147,3 @@ You can also put these command into `.bashrc` file to make it as a default compi
     "http://www.ppsspp.org/development.html"
 [qt-creator]: <http://qt-project.org/downloads>
     "http://qt-project.org/downloads"
-[blackberry-ndk]: <http://developer.blackberry.com/native>
-    "http://developer.blackberry.com/native"
-[symbian-gcc]: <http://www.github.com/xsacha/SymbianGCC/releases/>
-    "http://www.github.com/xsacha/SymbianGCC/releases/"
