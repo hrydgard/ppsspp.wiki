@@ -1,3 +1,5 @@
+## Git bisection, building each time
+
 When something breaks, it makes things a lot easier to debug to find the exact commit that broke it.  It can be fixed significantly faster knowing this.
 
 This can also be used to find which commit fixed an issue, by pretending it working is "broken" and it not working is "fixed."
@@ -47,3 +49,13 @@ To return to the current version, you can exit bisect with the command
 ```
 git bisect reset
 ```
+
+## APK bisection
+
+If you've downloaded a bunch of APK from https://buildbot.orphis.net/ppsspp/ and want to bisect, it's a pain manually installing them one by one. Instead, do it from the command line:
+
+    adb uninstall org.ppsspp.ppsspp
+    adb install ppsspp-v1.7.5-494-g50de04a29-android
+    adb shell am start -a android.intent.action.MAIN -n org.ppsspp.ppsspp/.PpssppActivity
+
+Rinse and repeat, manually keeping track of where you are in the bisection. Taking notes is useful.
