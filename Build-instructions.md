@@ -88,6 +88,20 @@ The `NMake Makefiles`, `Visual Studio 11` (projects + sln),
 Alternatively, run `b.sh`, on Linux, which will create the directory for you.
 If you are on Windows, you will need GNU and CMake to run the bash scripts.
 
+### Building for iOS (mariolopjr's method)
+
+From https://github.com/hrydgard/ppsspp/issues/11905:
+
+1. Follow PPSSPP cloning instructions
+2. Download Xcode 9.4.1 from https://developer.apple.com/download/more/, extract from .xip file, rename to Xcode-9.4.1, and copy to Applications
+3. Run the following command (instead of the one from the wiki):
+`cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=OS -DCMAKE_IOS_SDK_ROOT=/Applications/Xcode-9.4.1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS11.4.sdk -H. -Bbuild.ios -GXcode`
+4. Navigate to build.ios, open PPSSPP.xcodeproj in Xcode-9.4.1, set the signing stuff, and then build the app
+5. Install the .app as necessary, or navigate to the built .app, create Payload folder and move .app into it, and create an ipa using the following command `zip -r9 PPSSPP.ipa Payload/PPSSPP.app`, and use Cydia Impactor to install.
+
+You should have an updated PPSSPP version, built on iOS 11 SDK (that should help with crashes)!
+
+
 ### Building for iOS (CMake)
 
 Run the script:
