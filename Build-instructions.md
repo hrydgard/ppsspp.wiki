@@ -10,7 +10,7 @@ After doing an update, or if you forgot --recurse-submodules, run this command:
 
 in order to update the translations (lang), FFmpeg libraries, and other submodules.
 
-Recommended way to get up-to-date is ```git pull --rebase``` and then the above command.
+Recommended way to get up-to-date is ```git pull --rebase https://github.com/hrydgard/ppsspp.git``` and then the above command.
 
 **If you choose to build from *tarballs* of the source code instead of cloning the full git repository**, you will need to manually download the tarball releases of each of the submodules as well (submodules are listed in this repo's `.gitmodules` file).
 
