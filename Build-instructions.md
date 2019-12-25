@@ -16,6 +16,8 @@ Recommended way to get up-to-date is (```git pull --rebase https://github.com/hr
 
 ### Prerequisites
 
+First, install Python 3.
+
 **Supported Platforms**
 * **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher. NOTE: It is necessary to install the Visual Studio component "Windows XP support for C++", can be found under "Individual Components" to the right in the Visual Studio installer.
 * **Linux ::** clang/gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group. Install: ```sudo apt install build-essential cmake libgl1-mesa-dev libsdl2-dev libvulkan-dev```
