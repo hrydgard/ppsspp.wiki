@@ -1,3 +1,20 @@
+<!---
+This Table of Contents
+needs manual maintenance
+-->
+
+|Table of Contents|
+|-----------------|
+|[Download the source code](#download-the-source-code)|
+|[Prerequisites](#prerequisites)|
+|[Building for Windows](#building-for-windows)|
+|[Building for Android](#building-for-android-with-android-studio)|
+|[Building for Qt platforms](#building-for-qt-platforms)|
+|[CMake (Other platforms)](#cmake-other-platforms)|
+|[Building for iOS](#building-for-ios-mariolopjrs-method)|
+|[Building for Raspbian](#building-for-raspbian)|
+|[Building For Linux (Clang 3.4)](#building-for-linux-clang-34)|
+
 ### Download the source code
 
 (for additional information that's partially outdated, see [the development page][ppsspp-devel])
