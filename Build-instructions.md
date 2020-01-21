@@ -134,9 +134,11 @@ Or use the command line:
 
 Alternate method which seems to work better:
 
-```cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=OS -H. -Bbuild.ios -GXcode```
-cd build.ios
-open PPSSPP.xcodeproj
+    cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=OS -H. -Bbuild.ios -GXcode
+    cd build.ios
+    open PPSSPP.xcodeproj
+
+For running in simulator: ```cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=SIMULATOR -H. -Bbuild.ios -GXcode```
 
 Then go to the target, and set developer profile as iOS developer. Go to the General tab of the target and check the box to automatically manage signing. After that, things should work. 
 
