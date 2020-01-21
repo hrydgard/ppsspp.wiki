@@ -76,7 +76,7 @@ ensure Qt5 is installed for your target platform
 On Mac, you can use brew to install the required dependencies:
 
     brew upgrade
-    brew install sdl2 cmake libzip
+    brew install sdl2 cmake libzip qt5
 
 Then build using (this is new):
 
