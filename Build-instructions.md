@@ -13,6 +13,7 @@ needs manual maintenance
 |[CMake (Other platforms)](#cmake-other-platforms)|
 |[Building for iOS](#building-for-ios-mariolopjrs-method)|
 |[Building for Raspbian](#building-for-raspbian)|
+|[Building for Raspberry Pi OS 64 Bit](#building-for-raspberry-pi-os-64-bit)|
 |[Building For Linux (Clang 3.4)](#building-for-linux-clang-34)|
 
 ### Download the source code
@@ -148,6 +149,13 @@ If this is your first time installing PPSSPP to your iOS device, you may need to
 
 See https://github.com/hrydgard/ppsspp/issues/5441 and https://github.com/hrydgard/ppsspp/issues/7880 for some troubleshooting information.
 
+### Building for Raspberry Pi OS 64 Bit
+
+1. Install prerequisites: ```sudo apt install clang cmake libgl1-mesa-dev libsdl2-dev libvulkan-dev```
+
+2. Change the compiler from GCC to Clang `sudo update-alternatives --config cc` and `sudo update-alternatives --config c++`
+
+3. Compile using `./b.sh --rpi64`
 
 ### Building for Raspbian
 
