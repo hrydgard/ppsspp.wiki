@@ -12,8 +12,8 @@ needs manual maintenance
 |[Building for Qt platforms](#building-for-qt-platforms)|
 |[CMake (Other platforms)](#cmake-other-platforms)|
 |[Building for iOS](#building-for-ios-mariolopjrs-method)|
-|[Building for Raspbian](#building-for-raspbian)|
 |[Building for Raspberry Pi OS 64 Bit](#building-for-raspberry-pi-os-64-bit)|
+|[Building for Raspbian](#building-for-raspbian)|
 |[Building For Linux (Clang 3.4)](#building-for-linux-clang-34)|
 
 ### Download the source code
