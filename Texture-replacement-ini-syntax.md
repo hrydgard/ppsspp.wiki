@@ -128,4 +128,4 @@ Mipmapping will make the game load a little slower, but usually look better.  So
 
 ## More info
 
-See #8715, #8792, #4630, and #9668.
+See [#8715](https://github.com/hrydgard/ppsspp/pull/8715), [#8792](https://github.com/hrydgard/ppsspp/pull/8792), [#4630](https://github.com/hrydgard/ppsspp/issues/4630), and [#9668](https://github.com/hrydgard/ppsspp/pull/9668).
