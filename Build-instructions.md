@@ -106,7 +106,11 @@ The `NMake Makefiles`, `Visual Studio 11` (projects + sln),
 `GNU Makefiles` and `Unix Makefiles` generators have been tested.
 
 Alternatively, run `b.sh`, on Linux, which will create the directory for you.
-If you are on Windows, you will need GNU and CMake to run the bash scripts.
+If you are on Windows, you will need GNU and CMake to run the bash scripts.  
+When using Intel integrated Graphics and Ubuntu 20.04 or newer you have to launch PPSSPPSDL with the following command to load the old drivers and prevent a crash:
+
+    MESA_LOADER_DRIVER_OVERRIDE=i965 ./build/PPSSPPSDL
+
 
 ### Building for iOS (mariolopjr's method)
 
