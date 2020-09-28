@@ -12,7 +12,7 @@ Here's how you do it:
 4. Press Record.
 5. If you're using Android or iOS, you may need to switch back to PPSSPP for it to finish recording.
 6. The frame dump should automatically download.
-7. Take this file and upload it or email it or whatever.
+7. Take this file and upload it or email it or whatever. To attach it to a github issue, just zip it up and drag it into the post.
 
 You can visit the debugger URL from a different device, as long as it's connected to the same network.
 
