@@ -10,11 +10,13 @@ needs manual maintenance
 |[Building for Windows](#building-for-windows)|
 |[Building for Android](#building-for-android-with-android-studio)|
 |[Building for Qt platforms](#building-for-qt-platforms)|
+|[Building for macOS](#building-for-macos)|
 |[CMake (Other platforms)](#cmake-other-platforms)|
 |[Building for iOS](#building-for-ios-mariolopjrs-method)|
 |[Building for Raspberry Pi OS 64 Bit](#building-for-raspberry-pi-os-64-bit)|
 |[Building for Raspbian](#building-for-raspbian)|
 |[Building For Linux (Clang 3.4)](#building-for-linux-clang-34)|
+|[Packaging](#packaging)|
 
 ### Download the source code
 
@@ -39,7 +41,7 @@ First, install Python 3.
 **Supported Platforms**
 * **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher. NOTE: It is necessary to install the Visual Studio component "Windows XP support for C++", can be found under "Individual Components" to the right in the Visual Studio installer.
 * **Linux ::** clang/gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group. Install: ```sudo apt install build-essential cmake libgl1-mesa-dev libsdl2-dev libvulkan-dev```
-* **Mac OS X ::** Xcode Command Line Tools. You will also need [Homebrew](http://brew.sh/) installed with the `sdl2`, `cmake`, `libzip` and `snappy` packages (`brew install sdl2 cmake libzip snappy`).
+* **Mac OS X ::** Command Line Tools (`xcode-select --install`). You will also need [Homebrew](http://brew.sh/) installed with the `sdl2`, `cmake`, `libzip` and `snappy` packages (`brew install sdl2 cmake libzip qt5 snappy`).
 * **Android ::** You should have the latest Android Studio installed. From the SDK manager within, install CMake and NDK.
 * **Raspbian ::** It seems to be required to compile SDL2 manually, the package doesn't work.  See [the CMake instructions](#cmake-other-platforms) and [Raspberry Pi specific instructions](#building-for-raspbian).
 * **iOS ::** OS X 10.10+ with Xcode 6+ installed. If compiling a fakesigned binary intended for jailbroken iOS, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`sudo iod-setup sdk`)
@@ -74,16 +76,20 @@ ensure Qt5 is installed for your target platform
 
     ./b.sh --qt
 
-On Mac, you can use brew to install the required dependencies:
+#### Building for macOS
+
+You need to have the Command Line Tools installed (XCode is not needed):
+
+    xcode-select --install
+
+Use [Homebrew](https://brew.sh/) to install the required dependencies:
 
     brew upgrade
-    brew install sdl2 cmake libzip qt5
+    brew install sdl2 cmake libzip qt5 snappy
 
-Then build using (this is new):
+Then build using:
 
     ./b.sh --qtbrew
-
-For all platforms, the application is automatically packaged in to an installable file (.app for iOS and Mac OSX, .exe for Windows and a standalone binary on Linux).
 
 ### CMake (Other platforms)
 
@@ -194,3 +200,7 @@ You can also put these command into `.bashrc` file to make it as a default compi
     "http://www.ppsspp.org/development.html"
 [qt-creator]: <http://qt-project.org/downloads>
     "http://qt-project.org/downloads"
+
+### Packaging
+
+For all platforms, the application is automatically packaged in to an installable file (`.app` for iOS and macOS, `.exe` for Windows and a standalone binary on Linux).
