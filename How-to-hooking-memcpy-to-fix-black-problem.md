@@ -1,0 +1,1 @@
+https://github.com/hrydgard/ppsspp/issues/9852
