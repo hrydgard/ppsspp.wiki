@@ -1,6 +1,6 @@
 **The following refers to PPSSPP version 1.11.**
 **Make sure that the option "Enable Networking/WLAN" is on**
-### Multiplayer over multiple devices
+### Multiplayer Over Multiple Devices
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
 3. Steps for the one hosting the game , there is only 1 host for a certain game.
@@ -10,7 +10,7 @@
  4. Steps for the clients which are the players that gonna join the host player
     * 4.1 The clients need to use the private IP that the host used from step 3.1
     * 4.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
-### Multiplayer over multiple PC instances
+### Multiplayer Over Multiple PC Instances
 1. Go to Networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Press on "Toggle List" and then press on "localhost" or write "localhost" into the text box.
@@ -23,7 +23,7 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
 3. Press on "Toggle List" and either choose "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).
 5. If playing from Android or from an OS with non administrative permissions - all players need to use a Port Offset above 1024 from the "Miscellaneous" options.
-### Options that may affect multiplayer
+### Options That May Affect Multiplayer
 * In Networking options:
    * Minimum Timeout
    * TCP No Delay
