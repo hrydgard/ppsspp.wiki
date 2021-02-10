@@ -1,0 +1,25 @@
+**The following refers to PPSSPP version 1.11.**
+### Multiplayer over multiple devices
+1. Go to Networking option
+2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
+3. Steps for the one hosting the game , there is only 1 host for a certain game.
+   * 3.1 Press on "Toggle List" and find your private IP (should look like either 10.X.X.X Or 192.168.X.X) .
+   * 3.2 Press on ""Enable built-in PRO ad hoc server" .
+   * 3.3 Go to the game you wanna play and be in a lobby or press on "host a game" (or a similar option) until you see the message "Network Initialized".
+ 4. Steps for the clients which are the players that gonna join the host player
+    * 4.1 The clients need to use the private IP that the host used from step 3.1
+    * 4.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
+### Multiplayer over multiple PC instances
+1. Go to Networking option
+2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
+3. Press on "Toggle List" and then press on "localhost" or write "localhost" into the text box.
+4. Follow steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer over multiple devices"
+### Multiplayer over a public server
+Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connection.
+1. Go to networking option.
+2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
+3. Press on "Toggle List" and either choose "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
+4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled.
+5. If playing from Android or from an OS with non administrative permissions - all players need to use a Port Offset above 1024 from the "Miscellaneous" options.
+### Important Pages
+* PPSSPP Ad-Hoc forums - https://forums.ppsspp.org/forumdisplay.php?fid=34
