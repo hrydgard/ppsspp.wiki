@@ -11,15 +11,15 @@
     * 4.1 The clients need to use the private IP that the host used from step 3.1
     * 4.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
 ### Multiplayer over multiple PC instances
-1. Go to Networking option
-2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
+1. Go to Networking option.
+2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Press on "Toggle List" and then press on "localhost" or write "localhost" into the text box.
-4. Open another instance of PPSSPP by either using the option "File -> Open new instance" or just manually open another PPSSPP instance or instances with the PPSSPP executable
-4. Follow steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer over multiple devices"
+4. Open another instance of PPSSPP by either using the option "File -> Open new instance" or just manually open another PPSSPP instance or instances with the PPSSPP executable.
+4. Follow steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer over multiple devices".
 ### Multiplayer over a public server
 Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connection.
 1. Go to networking option.
-2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
+2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Press on "Toggle List" and either choose "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).
 5. If playing from Android or from an OS with non administrative permissions - all players need to use a Port Offset above 1024 from the "Miscellaneous" options.
@@ -32,4 +32,5 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
    * I/O on thread
    * Force real clock sync
 ### Important Pages
-* PPSSPP Ad-Hoc forums - https://forums.ppsspp.org/forumdisplay.php?fid=34
+* [PPSSPP Ad-Hoc Forums](https://forums.ppsspp.org/forumdisplay.php?fid=34).
+* [Compatibility List](https://docs.google.com/spreadsheets/d/1FTPprUvf551f0aoSpQcmb_qfPP6Ef09ePraXsLbIIx4/edit#gid=0) (work in progress).
