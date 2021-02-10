@@ -21,7 +21,7 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
 1. Go to networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
 3. Press on "Toggle List" and either choose "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
-4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled.
+4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).
 5. If playing from Android or from an OS with non administrative permissions - all players need to use a Port Offset above 1024 from the "Miscellaneous" options.
 ### Important Pages
 * PPSSPP Ad-Hoc forums - https://forums.ppsspp.org/forumdisplay.php?fid=34
