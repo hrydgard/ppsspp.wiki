@@ -34,3 +34,4 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
 ### Important Pages
 * [PPSSPP Ad-Hoc Forums](https://forums.ppsspp.org/forumdisplay.php?fid=34).
 * [Compatibility List](https://docs.google.com/spreadsheets/d/1FTPprUvf551f0aoSpQcmb_qfPP6Ef09ePraXsLbIIx4/edit#gid=0) (work in progress).
+* [Tutorial for playing over ZeroTierOne VPN](https://docs.google.com/document/d/1Py9OZ2Mqf9zmdi9tyWJgAha3f_v3JpMoZJew0ZIDgrg/edit).
