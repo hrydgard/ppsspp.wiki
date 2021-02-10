@@ -23,5 +23,13 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
 3. Press on "Toggle List" and either choose "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).
 5. If playing from Android or from an OS with non administrative permissions - all players need to use a Port Offset above 1024 from the "Miscellaneous" options.
+### Options that may affect multiplayer
+* In Networking options:
+   * Minimum Timeout
+   * TCP No Delay
+   * Forced First Connect
+* In System options:
+   * I/O on thread
+   * Force real clock sync
 ### Important Pages
 * PPSSPP Ad-Hoc forums - https://forums.ppsspp.org/forumdisplay.php?fid=34
