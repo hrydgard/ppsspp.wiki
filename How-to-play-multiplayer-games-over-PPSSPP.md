@@ -24,7 +24,7 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).
 
    Note: You might not need UPnP or DMZ to play over a public server.
-5. If playing from Android or from an OS with non administrative permissions - all players need to use a Port Offset above 1024 from the "Miscellaneous" options.
+5. If playing from Android or from an OS with non administrative permissions - all players need to use the same Port Offset and it needs to be above 1024 from the "Miscellaneous" options.
 ### Options That May Affect Multiplayer
 * In Networking options:
    * Minimum Timeout
