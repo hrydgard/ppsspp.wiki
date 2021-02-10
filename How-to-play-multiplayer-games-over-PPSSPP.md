@@ -13,6 +13,7 @@
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
 3. Press on "Toggle List" and then press on "localhost" or write "localhost" into the text box.
+4. Open another instance of PPSSPP by either using the option "File -> Open new instance" or just manually open another PPSSPP instance or instances with the PPSSPP executable
 4. Follow steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer over multiple devices"
 ### Multiplayer over a public server
 Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connection.
