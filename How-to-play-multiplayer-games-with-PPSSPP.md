@@ -25,7 +25,7 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
 3. Press on "Toggle List" and either choose "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).
 
-   Note: You might need UPnP or DMZ to play over a public server , but if you are on Windows you may use SSDP or "Network Discovery" to play without either of them
+   Note: You might need UPnP or DMZ to play over a public server.
 ### Options That May Affect Multiplayer
 * In Networking options:
    * Port Offset (all players need to use the same Port Offset value)<br>
