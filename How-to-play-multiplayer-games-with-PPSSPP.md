@@ -1,7 +1,7 @@
 **The following refers to PPSSPP version 1.11.**  
 **Make sure that the option "Enable Networking/WLAN" is On.**  
 **Make sure PPSSPP is not blocked by firewall, otherwise you will need to run PPSSPP as administrator/sudo.**
-### Multiplayer Over Multiple Devices
+### Multiplayer With Multiple Devices
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
 3. Steps for the one hosting the game , there is only 1 host for a certain game.
@@ -12,13 +12,13 @@
  4. Steps for the clients which are the players that gonna join the host player
     * 4.1 The clients need to use the private IP that the host used from step 3.1
     * 4.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
-### Multiplayer Over Multiple PC Instances
+### Multiplayer With Multiple Instances (PC only)
 1. Go to Networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Press on "Toggle List" and then press on "localhost" or write "localhost" into the text box.
 4. Open another instance of PPSSPP by either using the option "File -> Open new instance" or just manually open another PPSSPP instance or instances with the PPSSPP executable.
 4. Refer to steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer over multiple devices".
-### Multiplayer Over A Public Server
+### Multiplayer With A Public Server
 Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connection.
 1. Go to networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
