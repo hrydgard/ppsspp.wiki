@@ -31,7 +31,7 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
    * Port Offset (all players need to use the same Port Offset value)<br>
      Note: If playing from Android or from an OS with non-administrative permissions - Port Offset needs to be above 1024
    * Minimum Timeout (can be used to prevent disconnection when your ping is too high)
-   * TCP No Delay (faster response on TCP/PTP connection)
+   * TCP No Delay (faster response on TCP/PTP connection) - This option may be removed and always enabled in the future
    * Forced First Connect (forcing blocking behavior on the first attempt to connect to get connected faster)
 * In System options:
    * I/O on thread and I/O Timing method (recommended to use Fast or Simulate UMD)
