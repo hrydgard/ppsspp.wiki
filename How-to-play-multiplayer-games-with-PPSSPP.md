@@ -5,7 +5,7 @@
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
 3. Steps for the one hosting the game , there is only 1 host for a certain game.
-   * 3.1 Press on "Toggle List" and find your private IP (should look like either 10.X.X.X Or 192.168.X.X) .  <br>
+   * 3.1 Press on "Toggle List" and find your private IP (should look like either 10.X.X.X Or 192.168.X.X or 172.16.x.x) .  <br>
          Note: Do Not use "localhost" when playing with players on a different devices, "localhost" should only be used for multiple instances .
    * 3.2 Press on "Enable built-in PRO ad hoc server" .
    * 3.3 Go to the game you wanna play and be in a lobby or press on "host a game" (or a similar option) until you see the message "Network Initialized".
