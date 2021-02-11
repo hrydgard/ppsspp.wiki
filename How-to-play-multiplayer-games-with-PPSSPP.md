@@ -5,7 +5,8 @@
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
 3. Steps for the one hosting the game , there is only 1 host for a certain game.
    * 3.1 Press on "Toggle List" and find your private IP (should look like either 10.X.X.X Or 192.168.X.X) .
-   * 3.2 Press on ""Enable built-in PRO ad hoc server" .
+         Note: Do Not use "localhost" when playing with players on a different devices, "localhost" should only used for multiple instances.
+   * 3.2 Press on "Enable built-in PRO ad hoc server" .
    * 3.3 Go to the game you wanna play and be in a lobby or press on "host a game" (or a similar option) until you see the message "Network Initialized".
  4. Steps for the clients which are the players that gonna join the host player
     * 4.1 The clients need to use the private IP that the host used from step 3.1
@@ -23,16 +24,17 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
 3. Press on "Toggle List" and either choose "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).
 
-   Note: You might not need UPnP or DMZ to play over a public server.
+   Note: You might need UPnP or DMZ to play over a public server.
 5. If playing from Android or from an OS with non administrative permissions - all players need to use the same Port Offset and it needs to be above 1024 from the "Miscellaneous" options.
 ### Options That May Affect Multiplayer
 * In Networking options:
-   * Minimum Timeout
-   * TCP No Delay
-   * Forced First Connect
+   * Minimum Timeout (can be used to prevent disconnection when your ping is too high)
+   * TCP No Delay (faster response on TCP/PTP connection)
+   * Forced First Connect (forcing blocking behavior on the first attempt to connect to get connected faster)
 * In System options:
-   * I/O on thread
+   * I/O on thread and I/O Timing method
    * Force real clock sync
+   * Cheats and Speedhacks
 ### Important Pages
 * [PPSSPP Ad-Hoc Forums](https://forums.ppsspp.org/forumdisplay.php?fid=34).
 * [Compatibility List](https://docs.google.com/spreadsheets/d/1FTPprUvf551f0aoSpQcmb_qfPP6Ef09ePraXsLbIIx4/edit#gid=0) (work in progress).
