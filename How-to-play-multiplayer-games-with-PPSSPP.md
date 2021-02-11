@@ -1,5 +1,6 @@
-**The following refers to PPSSPP version 1.11.**
-**Make sure that the option "Enable Networking/WLAN" is On**
+**The following refers to PPSSPP version 1.11.**  
+**Make sure that the option "Enable Networking/WLAN" is On.**  
+**Make sure PPSSPP is not blocked by firewall, otherwise you will need to run PPSSPP as administrator/sudo.**
 ### Multiplayer Over Multiple Devices
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
