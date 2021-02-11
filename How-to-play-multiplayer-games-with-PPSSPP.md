@@ -37,6 +37,7 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
    * I/O on thread and I/O Timing method (recommended to use Fast or Simulate UMD)
    * Force real clock sync (recommended to enable for some games)
    * Cheats and Speedhacks (cheats or overclock could cause desync issue)
+   * Change emulated PSP's CPU clock (for games made by Eighting like Bleach Heat The Soul series and other games) - needs to be lower , depends on the device. 
 ### Red Error Messages on Screen
 * **"Failed to connect to AdhocServer"**: AdhocServer is not accessible from your device, there could be typo in AdhocServer IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.
 * **"Failed to bind port xxx"**: The port the game is trying to use might already be taken by a different application, you might need to change the Port Offset value to shift the port so it won't bumped into an already used port.
