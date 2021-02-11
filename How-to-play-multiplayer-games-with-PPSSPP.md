@@ -38,7 +38,7 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
    * Force real clock sync
    * Cheats and Speedhacks
 ### Red error messages on Screen
-* "Failed to connect to AdhocServer": AdhocServer is not accessible from your device, there could be typo in AdhocServer IP address or you're on a wrong network.
+* "Failed to connect to AdhocServer": AdhocServer is not accessible from your device, there could be typo in AdhocServer IP address or the IP you choose is on the wrong network.
 * "Failed to bind port xxx": The port the game is trying to use might already be taken by a different application, you might need to change the Port Offset value to shift the port so it won't bump into an already used port.
 ### Important Pages
 * [PPSSPP Ad-Hoc Forums](https://forums.ppsspp.org/forumdisplay.php?fid=34).
