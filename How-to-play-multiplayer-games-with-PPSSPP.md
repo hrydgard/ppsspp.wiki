@@ -42,7 +42,7 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
 * **"Failed to connect to AdhocServer"**: AdhocServer is not accessible from your device, there could be typo in AdhocServer IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.
 * **"Failed to Bind Port xxx"**: The port the game is trying to use might already be taken by a different application, you might need to change the Port Offset value to shift the port so it won't bumped into an already used port.
 * **"Failed to detect UPnP device**: UPnP is not enabled on the router for one or more of the players.
-### Important Pages
+### Important Links
 * [PPSSPP Ad-Hoc Forums](https://forums.ppsspp.org/forumdisplay.php?fid=34).
 * [PPSSPP Discord Server](https://discord.com/invite/5NJB6dD).  
 * [Compatibility List](https://docs.google.com/spreadsheets/d/1FTPprUvf551f0aoSpQcmb_qfPP6Ef09ePraXsLbIIx4/edit#gid=0) (work in progress).
