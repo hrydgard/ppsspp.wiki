@@ -1,13 +1,13 @@
 **下文参照PPSSPP V1.11界面。**  
-**确保启“用联网/无线网络(测试)”选项为开启状态。**  ![QQ截图20210212181723](https://user-images.githubusercontent.com/5364709/107758496-ebc8e900-6d61-11eb-8b51-75d73abbbe22.png)  
+**确保启“用联网/无线网络”选项为开启状态。**   
 **确保PPSSPP没有被联网防火墙阻止, 除此以外你还需要以管理员身份运行PPSSPP。（管理员身份这条在windows中并不是必要的，只是照搬英语WIKI）**
 ### 局域网内多设备联机
 1. 转到"网络设置"选项
-2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
-3. Steps for the one hosting the game , there is only 1 host for a certain game.
-   * 3.1 Press on "Toggle List" and find your private IP (should look like either 10.X.X.X Or 192.168.X.X Or 172.16.X.X) .  <br>
-         Note: Do Not use "localhost" when playing with players on a different devices, "localhost" should only be used for multiple instances on one device .
-   * 3.2 Press on "Enable built-in PRO ad hoc server" .
+2. 点击"更改PROAdHoc服务器IP地址 (localhost = multiple instances)"
+3. 以下是主游戏的步骤，一个游戏只有一台主机。
+   * 3.1 点击“Toggle List”并找到内网IP (类似10.X.X.X或192.168.X.X或172.16.X.X) 。  <br>
+         注意: 不同设备联机时不要使用“localhost”, “localhost”仅用于单设备多实例联机。
+   * 3.2 点击“启用内置PRO Ad Hoc服务器”。
    * 3.3 Go to the game you wanna play and be in a lobby or press on "host a game" (or a similar option) until you see the message "Network Initialized".
  4. Steps for the clients which are the players that gonna join the host player
     * 4.1 The clients need to use the private IP that the host used from step 3.1
