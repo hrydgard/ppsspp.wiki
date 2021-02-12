@@ -29,6 +29,7 @@
 
 The end result should look like this (Igonring MAC address).
 ![](https://i.imgur.com/dWkLdNt.png)
+![](https://i.imgur.com/2ISNWZU.png)
 ### Options That May Affect Multiplayer
 * In Networking options:
    * Port Offset (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.  
@@ -43,7 +44,7 @@ The end result should look like this (Igonring MAC address).
    * Change emulated PSP's CPU clock (for games made by Eighting like Bleach Heat The Soul series and other games) - needs to be lower , depends on the device.
 
 The default configuration for system settings should look like this:
-![](https://imgur.com/KHPejDE)
+![](https://i.imgur.com/KHPejDE.png)
 ### Red Error Messages on Screen
 * **"Failed to connect to AdhocServer"**: AdhocServer is not accessible/reachable from your device, there could be typo in AdhocServer IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.
 * **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. if you're using an IP address that is already used by another player, usually when you're using the same public IP/internet connection to connect to public AdhocServer)
