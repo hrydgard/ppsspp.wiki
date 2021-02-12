@@ -9,9 +9,9 @@
    * 3.1 点击“Toggle List”并找到内网IP (类似10.X.X.X或192.168.X.X或172.16.X.X) 。  <br>
          注意: 不同设备联机时不要使用“localhost”, “localhost”仅用于单设备多实例联机。
    * 3.2 点击“启用内置PRO Ad Hoc服务器”。
-   * 3.3 转到你想要玩的游戏并进入大厅或者点击“host a game”(类似的选项)（这里是游戏内的选项，每个游戏略有不同，根据实际游戏选项点击） until you see the message "网络已初始化"。
- 4. Steps for the clients which are the players that gonna join the host player
-    * 4.1 The clients need to use the private IP that the host used from step 3.1
+   * 3.3 转到你想要玩的游戏并进入大厅或者点击“host a game”(类似的选项)（这里是游戏内的选项，每个游戏略有不同，根据实际游戏选项点击）直到你看见消息显示 "网络已初始化"。
+ 4. 以下是客机的步骤（加入主建游戏的玩家）
+    * 4.1 客机需要使用止步骤3.1中主机的内网IP。
     * 4.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
 ### Multiplayer With Multiple Instances (PC only)
 1. Go to Networking option.
