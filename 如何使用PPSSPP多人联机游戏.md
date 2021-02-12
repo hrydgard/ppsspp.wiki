@@ -45,14 +45,13 @@
 5.主机参考局域网内多设备联机的步骤3.2、3.3 客机参考步骤4。  
 注意：单设备多实例联机不能与其它同时设备联机。
 ### 使用公共服务器联机
-**Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connection and it won't work over LAN only over Internet**.
+**注意：需要连接Wi-Fi/有线网络, won't work over a mobile connection and it won't work over LAN only over Internet**.
 1. Go to networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Press on "Toggle List" and either choose "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).
    Note: You might need UPnP or DMZ to play over a public server.
 
-The default configuration should look like [this](https://imgur.com/a/mar41tM) (Ignoring the MAC Address).
 ### Options That May Affect Multiplayer
 * In Networking options:
    * Port Offset (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.  
