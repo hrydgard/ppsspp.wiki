@@ -77,12 +77,17 @@
 ![QQ截图20210212231850](https://user-images.githubusercontent.com/5364709/107789325-69095380-6d8c-11eb-856b-28f760198bd2.png)
 </details>
 
-* 系统选项中：
-   * I/O on thread and I/O Timing method (推荐 to use Fast or Simulate UMD)
-   * Force real clock sync (recommended to enable for some games)
-   * Cheats and Speedhacks (cheats or overclock could cause desync issue)
-   * Change emulated PSP's CPU clock (for games made by Eighting like Bleach Heat The Soul series and other games) - needs to be lower , depends on the device.
-
+* “系统设置”选项中：
+   * I/O on thread and I/O 计时方法 (推荐“快速(在慢速存储上会滞后)”或“模拟UMD延迟”)
+   * 强制同步实际时钟频率 (推荐在某些游戏中启用)
+   * 金手指和Speedhacks (金手指或超频可能引起不同步的问题)
+   * 修改模拟的PSP的CPU频率(Eighting制作的死神：魂之热斗系列和其它游戏) - 根据设备性能，可能需要调低。
+<details>
+<summary>点击查看图片</summary>
+  
+![QQ截图20210212235801](https://user-images.githubusercontent.com/5364709/107792200-d074d280-6d8f-11eb-8934-aecd8841257e.png)
+![QQ截图20210212235918](https://user-images.githubusercontent.com/5364709/107792251-df5b8500-6d8f-11eb-8dec-b35ff3de28de.png)
+</details>
 
 ### 屏幕上的红色错误消息
 * **"Failed to connect to AdhocServer"**: AdhocServer is not accessible/reachable from your device, there could be typo in AdhocServer IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.
