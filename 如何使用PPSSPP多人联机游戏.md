@@ -42,16 +42,28 @@
 ![QQ截图20210212214543](https://user-images.githubusercontent.com/5364709/107775802-c0eb8e80-6d7b-11eb-97b6-1b2de2f123c5.png)
 </details>
 
-5. 主机参考局域网内多设备联机的步骤3.2、3.3 客机参考步骤4。  
+5. 主机参考局域网内多设备联机的步骤3.2、3.3，客机参考步骤4。  
 注意：单设备多实例联机不能与其它设备同时联机。
 ### 使用公共服务器联机
 **注意：需要连接Wi-Fi/有线网络运作, 不能连接移动数据网络运作，移动数据网络无法运作在局域网模式，只能互联网模式**.
 1. 转到"网络设置"选项。  
 2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。  
-3. 点击"Toggle List"，选择“socom.cc”或“myneighborsushicat.com” (所有联机玩家需要使用同一服务器)。  
+3. 点击"Toggle List"，选择“socom.cc”或“myneighborsushicat.com” (所有联机玩家需要使用同一服务器)。
+<details>
+<summary>点击查看图片</summary>
+  
+![QQ截图20210212231020](https://user-images.githubusercontent.com/5364709/107785700-df578700-6d87-11eb-9f91-bf86542c4786.png)
+</details>
+
 4. 确保"Enable UPnP (need a few seconds to detect)" 为启用状态 (需要在路由上启用UPnP)或启用DMZ主机(不推荐)。  
    注意：你可能需要UPnP或DMZ来连接公共服务器。  
    可选项: “启用网络聊天”可以和其它玩家聊天。
+<details>
+<summary>点击查看图片</summary>
+  
+![QQ截图20210212231118](https://user-images.githubusercontent.com/5364709/107785713-e41c3b00-6d87-11eb-9e30-10ade7e8dc7a.png)
+</details>
+
 ### 可能影响多人联机的选项
 * 网络设置选项中：
    * Port Offset (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.  
