@@ -36,6 +36,7 @@ The end result should look like this (Igonring MAC address).
 ![](https://i.imgur.com/dWkLdNt.png)
 ![](https://i.imgur.com/2ISNWZU.png)
 </details>
+
 ### Options That May Affect Multiplayer
 * In Networking options:
    * Port Offset (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.  
