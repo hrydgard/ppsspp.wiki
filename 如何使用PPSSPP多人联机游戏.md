@@ -5,6 +5,7 @@
 ### 局域网内多设备联机
 1. 转到"网络设置"选项
 2. 点击"更改PROAdHoc服务器IP地址 (localhost = multiple instances)"
+![QQ截图20210212195021](https://user-images.githubusercontent.com/5364709/107765351-a2ca6200-6d6c-11eb-9dfe-d3fa39755b7d.png)  
 3. 以下是主游戏的步骤，一个游戏只有一台主机。
    * 3.1 点击“Toggle List”并找到内网IP (类似10.X.X.X或192.168.X.X或172.16.X.X) 。  <br>
          注意: 不同设备联机时不要使用“localhost”, “localhost”仅用于单设备多实例联机。
