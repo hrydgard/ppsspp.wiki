@@ -66,12 +66,12 @@
 
 ### 可能影响多人联机的选项
 * 网络设置选项中：
-   * Port Offset (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.  
-     Note: If playing from Android or from an OS with non-administrative permissions - Port Offset needs to be above 1024
-   * Minimum Timeout (can be used to prevent disconnection when your ping is too high)
-   * TCP No Delay (faster response on TCP/PTP connection) - This option may be removed and always enabled in the future
+   * 端口偏移(所有联机玩家需要使用相同的端口) - 如果要和实机或非PPSSPP模拟器联机端口需设为0。  
+     注意：如果与安卓或没管理员权限的系统联机 - 端口偏移需要设置大于1024。（这里照搬英语WIKI。实际测试过WINDOWS和安卓联机，有部分游戏需要设1024上，并不是所有。）
+   * Minimum Timeout (ping太高时调整数值可以防止断线)（一般局域网联机和单设备联机不需要设置）
+   * TCP No Delay (更快速的响应TCP/PTP连接) - 这个选项可能被移除，在将来始终为启用状态。
    * Forced First Connect (forcing blocking behavior on the first attempt to connect to get connected faster)
-* In System options:
+* 系统选项中：
    * I/O on thread and I/O Timing method (recommended to use Fast or Simulate UMD)
    * Force real clock sync (recommended to enable for some games)
    * Cheats and Speedhacks (cheats or overclock could cause desync issue)
