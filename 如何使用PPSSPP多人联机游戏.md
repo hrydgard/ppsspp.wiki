@@ -5,12 +5,13 @@
 ### 局域网内多设备联机
 1. 转到"网络设置"选项
 2. 点击"更改PROAdHoc服务器IP地址 (localhost = multiple instances)"
-![QQ截图20210212195021](https://user-images.githubusercontent.com/5364709/107765351-a2ca6200-6d6c-11eb-9dfe-d3fa39755b7d.png)  
 3. 以下是主建游戏的步骤，一个游戏只有一台主机。
    * 3.1 点击“Toggle List”并找到内网IP (类似10.X.X.X或192.168.X.X或172.16.X.X) 。  <br>
          注意: 不同设备联机时不要使用“localhost”, “localhost”仅用于单设备多实例联机。
    * 3.2 点击“启用内置PRO Ad Hoc服务器”。
-   * 3.3 转到你想要玩的游戏并进入大厅或者点击“host a game”(类似的选项)（这里是游戏内的选项，每个游戏略有不同，根据实际游戏选项点击）直到你看见消息显示 "网络已初始化"。
+   * 3.3 转到你想要玩的游戏并进入大厅或者点击“host a game”(类似的选项)（这里是游戏内的选项，每个游戏略有不同，根据实际游戏选项点击）直到你看见消息显示 "网络已初始化"。  
+![QQ截图20210212195021](https://user-images.githubusercontent.com/5364709/107766299-351f3580-6d6e-11eb-91e5-ff8946b103f1.png)
+![QQ截图20210212200437](https://user-images.githubusercontent.com/5364709/107766328-45371500-6d6e-11eb-972d-d426434ddac0.png)  
  4. 以下是客机的步骤（加入主建游戏的玩家）
     * 4.1 客机需要使用步骤3.1中主机的内网IP。
     * 4.2 客机使用大厅或“join a game”类似的选项来加入主建的游戏。
