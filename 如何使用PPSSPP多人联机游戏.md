@@ -1,25 +1,35 @@
 **下文参照PPSSPP V1.11界面。**  
 **确保启“启用联网/无线网络(测试)”选项为开启状态。**
-![QQ截图20210212181723](https://user-images.githubusercontent.com/5364709/107762262-b45d3b00-6d67-11eb-961c-e95f5872f969.png)  
+<details>
+<summary>点击查看图片</summary>
+
+![QQ截图20210212181723](https://user-images.githubusercontent.com/5364709/107762262-b45d3b00-6d67-11eb-961c-e95f5872f969.png)
+</details>
+ 
 **确保PPSSPP没有被联网防火墙阻止, 除此以外你还需要以管理员身份运行PPSSPP。（管理员身份这条在windows中并不是必要的，只是照搬英语WIKI）**
 ### 局域网内多设备联机
-1. 转到"网络设置"选项
-2. 点击"更改PROAdHoc服务器IP地址 (localhost = multiple instances)"
+1. 转到"网络设置"选项。
+2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。
 3. 以下是主建游戏的步骤，一个游戏只有一台主机。
    * 3.1 点击“Toggle List”并找到内网IP (类似10.X.X.X或192.168.X.X或172.16.X.X) 。  <br>
          注意: 不同设备联机时不要使用“localhost”, “localhost”仅用于单设备多实例联机。
    * 3.2 点击“启用内置PRO Ad Hoc服务器”。
-   * 3.3 转到你想要玩的游戏并进入大厅或者点击“host a game”(类似的选项)（这里是游戏内的选项，每个游戏略有不同，根据实际游戏选项点击）直到你看见消息显示 "网络已初始化"。  
+   * 3.3 转到你想要玩的游戏并进入大厅或者点击“host a game”(类似的选项)（这里是游戏内的选项，每个游戏略有不同，根据实际游戏选项点击）直到你看见消息显示 "网络已初始化"。
+<details>
+<summary>点击查看图片</summary>
+  
 ![QQ截图20210212195021](https://user-images.githubusercontent.com/5364709/107766299-351f3580-6d6e-11eb-91e5-ff8946b103f1.png)
-![QQ截图20210212200437](https://user-images.githubusercontent.com/5364709/107766328-45371500-6d6e-11eb-972d-d426434ddac0.png)  
+![QQ截图20210212200437](https://user-images.githubusercontent.com/5364709/107766328-45371500-6d6e-11eb-972d-d426434ddac0.png)
+</details>
+
  4. 以下是客机的步骤（加入主建游戏的玩家）
     * 4.1 客机需要使用步骤3.1中主机的内网IP。
     * 4.2 客机使用大厅或“join a game”类似的选项来加入主建的游戏。
-### Multiplayer With Multiple Instances (PC only)
-1. Go to Networking option.
-2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
-3. Press on "Toggle List" and then press on "localhost" or write "localhost" into the text box.
-4. Open another instance of PPSSPP by either using the option "File -> Open new instance" or just manually open another PPSSPP instance or instances with the PPSSPP executable.
+### 多实例联机 (仅限PC)（单设备联机）
+1. 转到"网络设置"选项。
+2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。
+3.点击“Toggle List”，点击列表中的"localhost"或在框内填写"localhost" 
+4.使用“文件 -> Open new instance”或手动打开另一个PPSSPP实例or instances with the PPSSPP executable.
 4. Refer to steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer with multiple devices".  
    Note: Multiple instances on one device can't play together with other players on a different device.
 ### Multiplayer With A Public Server
