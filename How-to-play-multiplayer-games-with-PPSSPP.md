@@ -1,4 +1,4 @@
-**The following refers to PPSSPP version 1.11.**  
+**The following refers to PPSSPP version 1.11 and above.**  
 **Make sure that the option "Enable Networking/WLAN" is On.**  
 **Make sure PPSSPP is not blocked by firewall, otherwise you will need to run PPSSPP as administrator/sudo.**
 ### Multiplayer With Multiple Devices LAN
