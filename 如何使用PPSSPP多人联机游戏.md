@@ -1,9 +1,8 @@
 **下文参照PPSSPP V1.11界面。**  
-**确保启“用联网/无线网络(测试)”选项为开启状态。**  ![QQ截图20210212181723](https://user-images.githubusercontent.com/5364709/107758496-ebc8e900-6d61-11eb-8b51-75d73abbbe22.png)
-
+**确保启“用联网/无线网络(测试)”选项为开启状态。**  ![QQ截图20210212181723](https://user-images.githubusercontent.com/5364709/107758496-ebc8e900-6d61-11eb-8b51-75d73abbbe22.png)  
 **确保PPSSPP没有被联网防火墙阻止, 除此以外你还需要以管理员身份运行PPSSPP。（管理员身份这条在windows中并不是必要的，只是照搬英语WIKI）**
-### Multiplayer With Multiple Devices LAN
-1. Go to Networking option
+### 局域网内多设备联机
+1. 转到"网络设置"选项
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
 3. Steps for the one hosting the game , there is only 1 host for a certain game.
    * 3.1 Press on "Toggle List" and find your private IP (should look like either 10.X.X.X Or 192.168.X.X Or 172.16.X.X) .  <br>
