@@ -50,7 +50,7 @@
 2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。  
 3. 点击"Toggle List"，选择“socom.cc”或“myneighborsushicat.com” (所有联机玩家需要使用同一服务器)。  
 4. 确保"Enable UPnP (need a few seconds to detect)" 为启用状态 (需要在路由上启用UPnP)或启用DMZ主机(不推荐)。  
-   注意：你可能需要UPnP或DMZ to play over a public server.
+   注意：你可能需要UPnP或DMZ来连接公共服务器。  
    可选项: “启用网络聊天”可以和其它玩家聊天。
 ### 可能影响多人联机的选项
 * 网络设置选项中：
