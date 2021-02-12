@@ -11,8 +11,8 @@
    * 3.2 点击“启用内置PRO Ad Hoc服务器”。
    * 3.3 转到你想要玩的游戏并进入大厅或者点击“host a game”(类似的选项)（这里是游戏内的选项，每个游戏略有不同，根据实际游戏选项点击）直到你看见消息显示 "网络已初始化"。
  4. 以下是客机的步骤（加入主建游戏的玩家）
-    * 4.1 客机需要使用止步骤3.1中主机的内网IP。
-    * 4.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
+    * 4.1 客机需要使用步骤3.1中主机的内网IP。
+    * 4.2 客机使用大厅或“join a game”类似的选项来加入主建的游戏。
 ### Multiplayer With Multiple Instances (PC only)
 1. Go to Networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
