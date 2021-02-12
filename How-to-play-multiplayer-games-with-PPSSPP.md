@@ -31,7 +31,7 @@ Optional : Enable network chat for talking with other players.
 
 The end result should look like this (Igonring MAC address).
 <details>
-<summary>**Screenshots**</summary>
+<summary>Screenshots</summary>
 
 ![](https://i.imgur.com/dWkLdNt.png)
 ![](https://i.imgur.com/2ISNWZU.png)
