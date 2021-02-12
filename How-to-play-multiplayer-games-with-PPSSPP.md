@@ -30,7 +30,7 @@ Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connec
 The default configuration should look like [this](https://imgur.com/a/mar41tM) (Ignoring the MAC Address).
 ### Options That May Affect Multiplayer
 * In Networking options:
-   * Port Offset (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSPP emulators.  
+   * Port Offset (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.  
      Note: If playing from Android or from an OS with non-administrative permissions - Port Offset needs to be above 1024
    * Minimum Timeout (can be used to prevent disconnection when your ping is too high)
    * TCP No Delay (faster response on TCP/PTP connection) - This option may be removed and always enabled in the future
