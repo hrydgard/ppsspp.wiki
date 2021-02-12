@@ -26,34 +26,34 @@
     * 4.1 客机需要使用步骤3.1中主机的内网IP。
     * 4.2 客机使用大厅或“join a game”类似的选项来加入主建的游戏。
 ### 多实例联机 (仅限PC)（单设备联机）
-1.转到"网络设置"选项。  
-2.点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。  
-3.点击“Toggle List”，点击列表中的"localhost"或在框内填写"localhost"。
+1. 转到"网络设置"选项。  
+2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。  
+3. 点击“Toggle List”，点击列表中的"localhost"或在框内填写"localhost"。
 <details>
 <summary>点击查看图片</summary>
   
 ![QQ截图20210212213937](https://user-images.githubusercontent.com/5364709/107775195-f348bc00-6d7a-11eb-9122-5bd6d89eb577.png)
 </details>
   
-4.使用“文件 -> Open new instance”或手动点击EXE打开另一个PPSSPP实例。
+4. 使用“文件 -> Open new instance”或手动点击EXE打开另一个PPSSPP实例。
 <details>
 <summary>点击查看图片</summary>
   
 ![QQ截图20210212214543](https://user-images.githubusercontent.com/5364709/107775802-c0eb8e80-6d7b-11eb-97b6-1b2de2f123c5.png)
 </details>
 
-5.主机参考局域网内多设备联机的步骤3.2、3.3 客机参考步骤4。  
-注意：单设备多实例联机不能与其它同时设备联机。
+5. 主机参考局域网内多设备联机的步骤3.2、3.3 客机参考步骤4。  
+注意：单设备多实例联机不能与其它设备同时联机。
 ### 使用公共服务器联机
-**注意：需要连接Wi-Fi/有线网络, won't work over a mobile connection and it won't work over LAN only over Internet**.
-1. Go to networking option.
-2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
-3. Press on "Toggle List" and either choose "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
-4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).
-   Note: You might need UPnP or DMZ to play over a public server.
-
-### Options That May Affect Multiplayer
-* In Networking options:
+**注意：需要连接Wi-Fi/有线网络运作, 不能连接移动数据网络运作，移动数据网络无法运作在局域网模式，只能互联网模式**.
+1. 转到"网络设置"选项。  
+2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。  
+3. 点击"Toggle List"，选择“socom.cc”或“myneighborsushicat.com” (所有联机玩家需要使用同一服务器)。  
+4. 确保"Enable UPnP (need a few seconds to detect)" 为启用状态 (需要在路由上启用UPnP)或启用DMZ主机(不推荐)。  
+   注意：你可能需要UPnP或DMZ to play over a public server.
+   可选项: “启用网络聊天”可以和其它玩家聊天。
+### 可能影响多人联机的选项
+* 网络设置选项中：
    * Port Offset (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.  
      Note: If playing from Android or from an OS with non-administrative permissions - Port Offset needs to be above 1024
    * Minimum Timeout (can be used to prevent disconnection when your ping is too high)
