@@ -29,10 +29,10 @@
 1. 转到"网络设置"选项。
 2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。
 3.点击“Toggle List”，点击列表中的"localhost"或在框内填写"localhost" 
-4.使用“文件 -> Open new instance”或手动打开另一个PPSSPP实例or instances with the PPSSPP executable.
-4. Refer to steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer with multiple devices".  
-   Note: Multiple instances on one device can't play together with other players on a different device.
-### Multiplayer With A Public Server
+4.使用“文件 -> Open new instance”或手动点击EXE打开另一个PPSSPP实例。
+5. 主机参考局域网内多设备联机的步骤3.2、3.3 客机参考步骤4。
+   注意：单设备多实例联机不能与其它同时设备联机。
+### 使用公共服务器联机
 **Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connection and it won't work over LAN only over Internet**.
 1. Go to networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
