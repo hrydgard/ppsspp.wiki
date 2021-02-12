@@ -6,7 +6,7 @@
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
 3. Steps for the one hosting the game , there is only 1 host for a certain game.
    * 3.1 Press on "Toggle List" and find your private IP (should look like either 10.X.X.X Or 192.168.X.X Or 172.16.X.X) .  <br>
-         Note: Do Not use "localhost" when playing with players on a different devices, "localhost" should only be used for multiple instances .
+         Note: Do Not use "localhost" when playing with players on a different devices, "localhost" should only be used for multiple instances on one device .
    * 3.2 Press on "Enable built-in PRO ad hoc server" .
    * 3.3 Go to the game you wanna play and be in a lobby or press on "host a game" (or a similar option) until you see the message "Network Initialized".
  4. Steps for the clients which are the players that gonna join the host player
@@ -15,7 +15,8 @@
 ### Multiplayer With Multiple Instances (PC only)
 1. Go to Networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
-3. Press on "Toggle List" and then press on "localhost" or write "localhost" into the text box.
+3. Press on "Toggle List" and then press on "localhost" or write "localhost" into the text box.  
+   Note: Multiple instances on one device can't play together with other players on a different device.
 4. Open another instance of PPSSPP by either using the option "File -> Open new instance" or just manually open another PPSSPP instance or instances with the PPSSPP executable.
 4. Refer to steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer with multiple devices".
 ### Multiplayer With A Public Server
@@ -43,8 +44,8 @@ The default configuration should look like [this](https://imgur.com/a/mar41tM) (
 The default configuration for system settings should look like [this](https://imgur.com/KHPejDE).
 ### Red Error Messages on Screen
 * **"Failed to connect to AdhocServer"**: AdhocServer is not accessible/reachable from your device, there could be typo in AdhocServer IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.
-* **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. if you're using an IP address that already used by another player)
-* **"Failed to Bind Port xxx"**: The port the game is trying to use might already be taken by a different application, you might need to change the Port Offset value to shift the port so it won't bumped into an already used port.
+* **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. when you're using an IP address that is already used by another player)
+* **"Failed to Bind Port xxx"**: The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.
 * **"Failed to detect UPnP device**: UPnP is not enabled on your router or your router doesn't support UPnP feature.
 ### Important Links
 * [PPSSPP Ad-Hoc Forums](https://forums.ppsspp.org/forumdisplay.php?fid=34).
