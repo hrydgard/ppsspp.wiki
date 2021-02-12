@@ -26,8 +26,9 @@
 3. Press on "Toggle List" and either choose "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).
    Note: You might need UPnP or DMZ to play over a public server.
-![](https://imgur.com/a/mar41tM)
-(Ignoring the MAC Address).
+
+The end result should look like this (Igonring MAC address).
+![](https://i.imgur.com/KHPejDE.png)
 ### Options That May Affect Multiplayer
 * In Networking options:
    * Port Offset (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.  
