@@ -28,7 +28,6 @@
    Note: You might need UPnP or DMZ to play over a public server.
 
 The end result should look like this (Igonring MAC address).
-![](https://i.imgur.com/KHPejDE.png)
 ![](https://i.imgur.com/dWkLdNt.png)
 ### Options That May Affect Multiplayer
 * In Networking options:
