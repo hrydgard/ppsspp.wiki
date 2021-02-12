@@ -43,7 +43,7 @@ The default configuration should look like [this](https://imgur.com/a/mar41tM) (
 The default configuration for system settings should look like [this](https://imgur.com/KHPejDE).
 ### Red Error Messages on Screen
 * **"Failed to connect to AdhocServer"**: AdhocServer is not accessible from your device, there could be typo in AdhocServer IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.
-* **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running, or you're getting kicked out of AdhocServer (ie. may happen if you're using an IP address that already used by another player)
+* **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. if you're using an IP address that already used by another player)
 * **"Failed to Bind Port xxx"**: The port the game is trying to use might already be taken by a different application, you might need to change the Port Offset value to shift the port so it won't bumped into an already used port.
 * **"Failed to detect UPnP device**: UPnP is not enabled on your router or your router doesn't support UPnP feature.
 ### Important Links
