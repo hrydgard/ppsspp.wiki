@@ -71,14 +71,20 @@
    * Minimum Timeout (ping太高时调整数值可以防止断线)（一般局域网联机和单设备联机不需要设置）
    * TCP No Delay (更快速的响应TCP/PTP连接) - 这个选项可能被移除，在将来始终为启用状态。
    * Forced First Connect (forcing blocking behavior on the first attempt to connect to get connected faster)
+<details>
+<summary>点击查看图片</summary>
+  
+![QQ截图20210212231850](https://user-images.githubusercontent.com/5364709/107789325-69095380-6d8c-11eb-856b-28f760198bd2.png)
+</details>
+
 * 系统选项中：
-   * I/O on thread and I/O Timing method (recommended to use Fast or Simulate UMD)
+   * I/O on thread and I/O Timing method (推荐 to use Fast or Simulate UMD)
    * Force real clock sync (recommended to enable for some games)
    * Cheats and Speedhacks (cheats or overclock could cause desync issue)
    * Change emulated PSP's CPU clock (for games made by Eighting like Bleach Heat The Soul series and other games) - needs to be lower , depends on the device.
 
-The default configuration for system settings should look like [this](https://imgur.com/KHPejDE).
-### Red Error Messages on Screen
+
+### 屏幕上的红色错误消息
 * **"Failed to connect to AdhocServer"**: AdhocServer is not accessible/reachable from your device, there could be typo in AdhocServer IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.
 * **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. if you're using an IP address that is already used by another player, usually when you're using the same public IP/internet connection to connect to public AdhocServer)
 * **"Failed to Bind Port xxx"**: The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.
