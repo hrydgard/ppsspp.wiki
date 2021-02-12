@@ -28,7 +28,7 @@
 ### 多实例联机 (仅限PC)（单设备联机）
 1. 转到"网络设置"选项。
 2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。
-3.点击“Toggle List”，点击列表中的"localhost"或在框内填写"localhost" 
+3.点击“Toggle List”，点击列表中的"localhost"或在框内填写"localhost"。   
 4.使用“文件 -> Open new instance”或手动点击EXE打开另一个PPSSPP实例。
 5. 主机参考局域网内多设备联机的步骤3.2、3.3 客机参考步骤4。
    注意：单设备多实例联机不能与其它同时设备联机。
