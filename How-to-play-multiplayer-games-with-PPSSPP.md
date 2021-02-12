@@ -28,6 +28,7 @@
    Note: You might need UPnP or DMZ to play over a public server.
 
 Optional : Enable network chat for talking with other players.
+
 The end result should look like this (Igonring MAC address).
 ![](https://i.imgur.com/dWkLdNt.png)
 ![](https://i.imgur.com/2ISNWZU.png)
