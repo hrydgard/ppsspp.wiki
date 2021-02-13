@@ -95,4 +95,4 @@
 * **“无法绑定端口 xxx”**： The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.
 * **“无法探测UPnP设备”**： UPnP is not enabled on your router or your router doesn't support UPnP feature.
 
-<div id="tag1"></div>1.Forced First Connect的解释 https://github.com/hrydgard/ppsspp/pull/14107#issuecomment-778509549 [↩](#a1)  
+<div id="refer-anchor-1"></div>1.Forced First Connect的解释 https://github.com/hrydgard/ppsspp/pull/14107#issuecomment-778509549 [↩](#a1)  
