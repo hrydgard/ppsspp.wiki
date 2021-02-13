@@ -100,6 +100,6 @@
 
 参考资料  
 英语WIKI https://github.com/hrydgard/ppsspp/wiki/How-to-play-multiplayer-games-with-PPSSPP  
-<a class="anchor" id="tag1"></a>1.Forced First Connect的解释 https://github.com/hrydgard/ppsspp/pull/14107#issuecomment-778509549 <a href="https://github.com/hrydgard/ppsspp/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8PPSSPP%E5%A4%9A%E4%BA%BA%E8%81%94%E6%9C%BA%E6%B8%B8%E6%88%8F/_edit#a1">[↩]</a>  
+<a class="anchor" id="tag1"></a>1.Forced First Connect的解释 https://github.com/hrydgard/ppsspp/pull/14107#issuecomment-778509549 <a href="https://github.com/hrydgard/ppsspp/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8PPSSPP%E5%A4%9A%E4%BA%BA%E8%81%94%E6%9C%BA%E6%B8%B8%E6%88%8F/#a1">[↩]</a>  
 非阻塞套接字(Nonblocking Sockets) 概述 https://wenku.baidu.com/view/17bd77023169a4517623a30e.html
 
