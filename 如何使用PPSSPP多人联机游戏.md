@@ -7,7 +7,7 @@
 </details>
  
 **确保PPSSPP没有被联网防火墙阻止, 除此以外你还需要以管理员身份运行PPSSPP。（管理员身份这条在windows中并不是必要的，只是照搬英语WIKI）**
-### 局域网内多设备联机
+### 局域网内多设备联机 <span id="a1"></span>
 1. 转到"网络设置"选项。
 2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。
 3. 以下是主建游戏的步骤，一个游戏只有一台主机。
