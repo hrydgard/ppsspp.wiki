@@ -101,7 +101,7 @@
 ### 屏幕上的红色错误消息
 * **“无法连接Adhoc服务器”**：Adhoc服务器无法连接到你的设备, 可能输错了Adhoc服务器的IP地址或者你选择的IP存在网络错误,又或者主建Adhoc服务器存在商品阻塞。
 * **“与Adhoc服务器断开连接”**：与Adhoc服务器失去连接, 或者Adhoc服务器已关闭，又或者你被Adhoc服务器踢下线 (即，如果你使用的IP地址已被其它玩家占用，通常指你使用同一公网IP或互联网连接去连接公共Adhoc服务器)
-* **“无法绑定端口 xxx”**：The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.
+* **“无法绑定端口 xxx”**：游戏尝试使用的的端口号可能已被其它应用占用, 你可能需要更改端口偏移值来更改端口号。所以不要与已使用的端口造成冲突。
 * **“无法检测UPnP设备”**：路由没有开启UPnP或路由不支持UPnP。
 
 ***
