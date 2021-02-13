@@ -96,13 +96,6 @@
 * **“无法探测UPnP设备”**： UPnP is not enabled on your router or your router doesn't support UPnP feature.
 
 ***
-111  
-111  
-111  
-111  
-111  
-1113  
-
 
 参考资料  
 英语WIKI https://github.com/hrydgard/ppsspp/wiki/How-to-play-multiplayer-games-with-PPSSPP  
