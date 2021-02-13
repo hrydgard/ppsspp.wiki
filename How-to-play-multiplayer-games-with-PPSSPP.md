@@ -20,7 +20,7 @@
 4. Refer to steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer with multiple devices".  
    Note: Multiple instances on one device can't play together with other players on a different device.
 ### Multiplayer With A Public Server
-**Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connection and it won't work over LAN only over Internet**.
+**Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connection.**.
 1. Go to networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Press on "Toggle List" and either choose one of public AdhocServer like "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
