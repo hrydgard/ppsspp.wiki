@@ -70,7 +70,7 @@
      注意：如果与安卓或没管理员权限的系统联机 - 端口偏移需要设置大于1024。（这里照搬英语WIKI。实际测试过WINDOWS和安卓联机，有部分游戏需要设1024上，并不是所有。）
    * Minimum Timeout (ping太高时调整数值可以防止断线)（一般局域网联机和单设备联机不需要设置）
    * TCP No Delay (更快速的响应TCP/PTP连接) - 这个选项可能被移除，在将来始终为启用状态。
-   * Forced First Connect (强制阻止首次尝试连接的行为以达到更快的连接速度)<a class="anchor" id="a1"></a><sup>[[1]](#tag1)</sup>
+   * Forced First Connect (强制阻止首次尝试连接的行为以达到更快的连接速度)<sup id="a1">[[1]](#tag1)</sup>
 <details>
 <summary>点击查看图片</summary>
   
@@ -100,6 +100,6 @@
 
 参考资料  
 英语WIKI https://github.com/hrydgard/ppsspp/wiki/How-to-play-multiplayer-games-with-PPSSPP  
-<a class="anchor" id="tag1"></a>1.Forced First Connect的解释 https://github.com/hrydgard/ppsspp/pull/14107#issuecomment-778509549 <sup>[↩](#a1)</sup> 
+<a class="anchor" id="tag1"></a>1.Forced First Connect的解释 https://github.com/hrydgard/ppsspp/pull/14107#issuecomment-778509549 [↩](#a1) 
 非阻塞套接字(Nonblocking Sockets) 概述 https://wenku.baidu.com/view/17bd77023169a4517623a30e.html
 
