@@ -90,7 +90,7 @@
    * 线程上的I/O和I/O计时方法 (推荐“快速(在慢速存储上会滞后)”或“模拟UMD延迟”)
    * 强制同步实际时钟频率 (推荐在某些游戏中启用)
    * 金手指和Speedhacks (金手指或超频可能引起不同步的问题)
-   * 修改模拟的PSP的CPU频率(Eighting制作的死神：魂之热斗系列和其它游戏) - 根据设备性能，可能需要调低。
+   * 修改模拟的PSP的CPU频率(由Eighting制作的死神：魂之热斗系列和其它游戏) - 根据设备性能，可能需要调低。
 <details>
 <summary>点击查看图片</summary>
   
@@ -99,10 +99,10 @@
 </details>
 
 ### 屏幕上的红色错误消息
-* **“无法连接Adhoc服务器”**： AdhocServer is not accessible/reachable from your device, there could be typo in AdhocServer IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.
-* **“与Adhoc服务器断开连接”**： Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. if you're using an IP address that is already used by another player, usually when you're using the same public IP/internet connection to connect to public AdhocServer)
-* **“无法绑定端口 xxx”**： The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.
-* **“无法检测UPnP设备”**： 路由没有开启UPnP或路由不支持UPnP。
+* **“无法连接Adhoc服务器”**：Adhoc服务器无法连接到你的设备, 可能输错了Adhoc服务器的IP地址或者你选择的IP存在网络错误,又或者主建Adhoc服务器存在商品阻塞。
+* **“与Adhoc服务器断开连接”**：与Adhoc服务器失去连接, 或者Adhoc服务器已关闭，又或者你被Adhoc服务器踢下线 (即，如果你使用的IP地址已被其它玩家占用，通常指你使用同一公网IP或互联网连接去连接公共Adhoc服务器)
+* **“无法绑定端口 xxx”**：The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.
+* **“无法检测UPnP设备”**：路由没有开启UPnP或路由不支持UPnP。
 
 ***
 
