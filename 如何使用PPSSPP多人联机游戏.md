@@ -9,9 +9,9 @@
 **确保PPSSPP没有被联网防火墙阻止, 除此以外你还需要以管理员身份运行PPSSPP。（管理员身份这条在windows中并不是必要的，只是照搬英语WIKI）**
 ### 局域网内多设备联机
 1. 转到"网络设置"选项。
-2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。
+2. 点击“更改PROAdHoc服务器IP地址 (localhost = 多个实例)”。
 3. 以下是主建游戏的步骤，一个游戏只有一台主机。
-   * 3.1 点击“Toggle List”并找到内网IP (类似10.X.X.X或192.168.X.X或172.16.X.X) 。  <br>
+   * 3.1 点击“切换列表”并找到内网IP (类似10.X.X.X或192.168.X.X或172.16.X.X) 。  
          注意: 不同设备联机时不要使用“localhost”, “localhost”仅用于单设备多实例联机。
    * 3.2 点击“启用内置PRO Ad Hoc服务器”。
    * 3.3 转到你想要玩的游戏并进入大厅或者点击“host a game”(类似的选项)（这里是游戏内的选项，每个游戏略有不同，根据实际游戏选项点击）直到你看见消息显示 "网络已初始化"。
@@ -27,8 +27,8 @@
     * 4.2 客机使用大厅或“join a game”类似的选项来加入主建的游戏。
 ### 多实例联机 (仅限PC)（单设备联机）
 1. 转到"网络设置"选项。  
-2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。  
-3. 点击“Toggle List”，点击列表中的“localhost”或在框内填写“localhost”。
+2. 点击“更改PROAdHoc服务器IP地址 (localhost = 多个实例)”。  
+3. 点击“切换列表”，点击列表中的“localhost”或在框内填写“localhost”。
 <details>
 <summary>点击查看图片</summary>
   
@@ -45,19 +45,19 @@
 5. 主机参考局域网内多设备联机的步骤3.2、3.3，客机参考步骤4。  
 注意：单设备多实例联机不能与其它设备同时联机。如果需要保存多份存档，需要从不同的目录开启多个实例。
 ### 使用公共服务器联机
-**注意：需要连接Wi-Fi/有线网络运作, 不能连接移动数据网络运作，移动数据网络无法运作在局域网模式，只能互联网模式**.
+**注意：需要连接Wi-Fi/有线网络运作, 不能连接移动数据网络运作。移动数据网络无法运作在局域网模式，只能互联网模式。**
 1. 转到"网络设置"选项。  
 2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。  
-3. 点击"Toggle List"，选择“socom.cc”或“myneighborsushicat.com” (所有联机玩家需要使用同一服务器)。
+3. 点击"切换列表"，选择“socom.cc”或“myneighborsushicat.com” (所有联机玩家需要使用同一服务器)。
 <details>
 <summary>点击查看图片</summary>
   
 ![QQ截图20210212231020](https://user-images.githubusercontent.com/5364709/107785700-df578700-6d87-11eb-9f91-bf86542c4786.png)
 </details>
 
-4. 确保"Enable UPnP (need a few seconds to detect)" 为启用状态 (需要在路由上启用UPnP)或启用DMZ主机(不推荐)。  
+4. 确保“启用UPnP(需要几秒钟来检测)”为启用状态 (需要在路由上启用UPnP)或启用DMZ主机(不推荐)。  
    注意：你可能需要UPnP或DMZ来连接公共服务器。  
-   可选项: “启用网络聊天”可以和其它玩家聊天。
+   可选项：“启用网络聊天”可以和其它玩家聊天。
 <details>
 <summary>点击查看图片</summary>
   
@@ -68,9 +68,9 @@
 * 网络设置选项中：
    * 端口偏移(所有联机玩家需要使用相同的端口) - 如果要和实机或非PPSSPP模拟器联机端口需设为0。  
      注意：如果与安卓或没管理员权限的系统联机 - 端口偏移需要设置大于1024。（这里照搬英语WIKI。实际测试过WINDOWS和安卓联机，有部分游戏需要设1024上，并不是所有。）
-   * Minimum Timeout (ping太高时调整数值可以防止断线)（一般局域网联机和单设备联机不需要设置）
-   * TCP No Delay (更快速的响应TCP/PTP连接) - 这个选项可能被移除，在将来始终为启用状态。
-   * Forced First Connect (强制首次连接以套接字的阻塞模式来达到更快的连接速度)<a class="anchor" id="a1"></a><sup>[[1]](#tag1)</sup><sup>[[2]](#tag2)</sup><sup>[[3]](#tag3)</sup>
+   * 最小超时 (ping太高时调整数值可以防止断线)（一般局域网联机和单设备联机不需要设置）
+   * TCP无延迟 (更快速的响应TCP/PTP连接) - 这个选项可能被移除，在将来始终为启用状态。
+   * 强制首次连接 (强制首次连接以套接字的阻塞模式来达到更快的连接速度)<a class="anchor" id="a1"></a><sup>[[1]](#tag1)</sup><sup>[[2]](#tag2)</sup><sup>[[3]](#tag3)</sup>
 <details>
 <summary>点击查看图片</summary>
   
@@ -78,7 +78,7 @@
 </details>
 
 * “系统设置”选项中：
-   * I/O on thread and I/O 计时方法 (推荐“快速(在慢速存储上会滞后)”或“模拟UMD延迟”)
+   * 线程上的I/O和I/O计时方法 (推荐“快速(在慢速存储上会滞后)”或“模拟UMD延迟”)
    * 强制同步实际时钟频率 (推荐在某些游戏中启用)
    * 金手指和Speedhacks (金手指或超频可能引起不同步的问题)
    * 修改模拟的PSP的CPU频率(Eighting制作的死神：魂之热斗系列和其它游戏) - 根据设备性能，可能需要调低。
