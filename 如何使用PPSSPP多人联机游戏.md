@@ -20,11 +20,18 @@
   
 ![QQ截图20210212195021](https://user-images.githubusercontent.com/5364709/107766299-351f3580-6d6e-11eb-91e5-ff8946b103f1.png)
 ![QQ截图20210212200437](https://user-images.githubusercontent.com/5364709/107766328-45371500-6d6e-11eb-972d-d426434ddac0.png)
+![QQ截图20210213211103](https://user-images.githubusercontent.com/5364709/107850868-b2b37600-6e40-11eb-90f6-526d2c57827d.png)
 </details>
 
  4. 以下是客机的步骤（加入主建游戏的玩家）
     * 4.1 客机需要使用步骤3.1中主机的内网IP。
     * 4.2 客机使用大厅或“join a game”类似的选项来加入主建的游戏。
+<details>
+<summary>点击查看图片</summary>
+  
+![QQ截图20210213211034](https://user-images.githubusercontent.com/5364709/107850874-b9da8400-6e40-11eb-9eeb-68a3699b22d5.png)
+</details>
+
 ### 多实例联机 (仅限PC)（单设备联机）
 1. 转到"网络设置"选项。  
 2. 点击“更改PROAdHoc服务器IP地址 (localhost = 多个实例)”。  
