@@ -7,7 +7,7 @@
 </details>
  
 **确保PPSSPP没有被联网防火墙阻止, 除此以外你还需要以管理员身份运行PPSSPP。（管理员身份这条在windows中并不是必要的，只是照搬英语WIKI）**
-### 局域网内多设备联机 <span id="a1"></span>
+### 局域网内多设备联机
 1. 转到"网络设置"选项。
 2. 点击“更改PROAdHoc服务器IP地址 (localhost = multiple instances)”。
 3. 以下是主建游戏的步骤，一个游戏只有一台主机。
@@ -100,6 +100,6 @@
 
 参考资料  
 英语WIKI https://github.com/hrydgard/ppsspp/wiki/How-to-play-multiplayer-games-with-PPSSPP  
-<a class="anchor" id="tag1"></a>1.Forced First Connect的解释 https://github.com/hrydgard/ppsspp/pull/14107#issuecomment-778509549 [↩](#a1)  
+<a class="anchor" id="tag1"></a>1.Forced First Connect的解释 https://github.com/hrydgard/ppsspp/pull/14107#issuecomment-778509549 <sup>[↩](#a1)</sup> 
 非阻塞套接字(Nonblocking Sockets) 概述 https://wenku.baidu.com/view/17bd77023169a4517623a30e.html
 
