@@ -102,15 +102,16 @@
 **注意：以下错误消息需要“工具 -> 开发者工具 -> 勾选 显示屏幕消息”后才能显示。**
 <summary>点击查看图片</summary>
   
-![QQ截图20210213223020](https://user-images.githubusercontent.com/5364709/107852651-f7450e80-6e4c-11eb-9b41-becfb6641e59.png)
+![QQ截图20210213222727](https://user-images.githubusercontent.com/5364709/107852616-b4833680-6e4c-11eb-8c4d-927091f26593.png)
+![QQ截图20210213223215](https://user-images.githubusercontent.com/5364709/107852553-49396480-6e4c-11eb-8ffc-3b7b41ad86c0.png)
 </details>
 
 * **“无法连接Adhoc服务器”**：Adhoc服务器无法连接到你的设备, 可能输错了Adhoc服务器的IP地址或者你选择的IP存在网络错误,又或者主建Adhoc服务器存在商品阻塞。
 <summary>点击查看图片</summary>
   
-![QQ截图20210213222727](https://user-images.githubusercontent.com/5364709/107852616-b4833680-6e4c-11eb-8c4d-927091f26593.png)
-![QQ截图20210213223215](https://user-images.githubusercontent.com/5364709/107852553-49396480-6e4c-11eb-8ffc-3b7b41ad86c0.png)
+![QQ截图20210213223020](https://user-images.githubusercontent.com/5364709/107852651-f7450e80-6e4c-11eb-9b41-becfb6641e59.png)
 </details>
+
 * **“与Adhoc服务器断开连接”**：与Adhoc服务器失去连接, 或者Adhoc服务器已关闭，又或者你被Adhoc服务器踢下线 (即，如果你使用的IP地址已被其它玩家占用，通常指你使用同一公网IP或互联网连接去连接公共Adhoc服务器)
 * **“无法绑定端口 xxx”**：游戏尝试使用的的端口号可能已被其它应用占用, 你可能需要更改端口偏移值来更改端口号。所以不要与已使用的端口造成冲突。
 * **“无法检测UPnP设备”**：路由没有开启UPnP或路由不支持UPnP。
