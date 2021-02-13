@@ -45,9 +45,9 @@ The end result should look like this (Ignore the MAC address).
    * TCP No Delay (faster response on TCP/PTP connection) - This option may be removed and always enabled in the future
    * Forced First Connect (forcing blocking behavior on the first attempt to connect to get connected faster)
 * In System options:
-   * I/O on thread and I/O Timing method (recommended to use Fast or Simulate UMD)
-   * Force real clock sync (recommended to enable for some games)
-   * Cheats and Speedhacks (cheats or overclock could cause desync issue)
+   * I/O on thread and I/O Timing method (recommended to use Fast or Simulate UMD).
+   * Force real clock sync (recommended to enable for some games, might help with decreasing input lag).
+   * Cheats and Speedhacks (cheats or overclock could cause desync issue).
    * Change emulated PSP's CPU clock (for games made by Eighting like Bleach Heat The Soul series and other games) - needs to be lower , depends on the device.
 
 ### Red Error Messages on Screen
