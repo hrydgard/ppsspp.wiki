@@ -20,7 +20,7 @@
   
 ![QQ截图20210212195021](https://user-images.githubusercontent.com/5364709/107766299-351f3580-6d6e-11eb-91e5-ff8946b103f1.png)
 ![QQ截图20210212200437](https://user-images.githubusercontent.com/5364709/107766328-45371500-6d6e-11eb-972d-d426434ddac0.png)
-![QQ截图20210213211103](https://user-images.githubusercontent.com/5364709/107850868-b2b37600-6e40-11eb-90f6-526d2c57827d.png)
+![QQ截图20210213211034](https://user-images.githubusercontent.com/5364709/107850842-8992e580-6e40-11eb-8651-5b949f045c70.png)
 </details>
 
  4. 以下是客机的步骤（加入主建游戏的玩家）
@@ -29,7 +29,7 @@
 <details>
 <summary>点击查看图片</summary>
   
-![QQ截图20210213211034](https://user-images.githubusercontent.com/5364709/107850874-b9da8400-6e40-11eb-9eeb-68a3699b22d5.png)
+![QQ截图20210213211103](https://user-images.githubusercontent.com/5364709/107850852-94e61100-6e40-11eb-9d39-8ff813639ae3.png)
 </details>
 
 ### 多实例联机 (仅限PC)（单设备联机）
