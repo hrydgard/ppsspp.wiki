@@ -94,3 +94,5 @@
 * **“与Adhoc服务器断开连接”**： Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. if you're using an IP address that is already used by another player, usually when you're using the same public IP/internet connection to connect to public AdhocServer)
 * **“无法绑定端口 xxx”**： The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.
 * **“无法探测UPnP设备”**： UPnP is not enabled on your router or your router doesn't support UPnP feature.
+
+<b id="tag1">1.</b>Forced First Connect的解释 https://github.com/hrydgard/ppsspp/pull/14107#issuecomment-778509549 [↩](#a1)  
