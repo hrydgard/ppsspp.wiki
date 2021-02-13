@@ -60,8 +60,6 @@
 <summary>点击查看图片</summary>
   
 ![QQ截图20210212231020](https://user-images.githubusercontent.com/5364709/107785700-df578700-6d87-11eb-9f91-bf86542c4786.png)
-![QQ截图20210213212742](https://user-images.githubusercontent.com/5364709/107851172-d37ccb00-6e42-11eb-95ac-abafcfe63dc4.png)
-![QQ截图20210213213040](https://user-images.githubusercontent.com/5364709/107851174-d4adf800-6e42-11eb-92b1-f8fceeda2a00.png)
 </details>
 
 4. 确保“启用UPnP(需要几秒钟来检测)”为启用状态 (需要在路由上启用UPnP)或启用DMZ主机(不推荐)。  
@@ -71,6 +69,8 @@
 <summary>点击查看图片</summary>
   
 ![QQ截图20210212231118](https://user-images.githubusercontent.com/5364709/107785713-e41c3b00-6d87-11eb-9e30-10ade7e8dc7a.png)
+![QQ截图20210213212742](https://user-images.githubusercontent.com/5364709/107851172-d37ccb00-6e42-11eb-95ac-abafcfe63dc4.png)
+![QQ截图20210213213040](https://user-images.githubusercontent.com/5364709/107851174-d4adf800-6e42-11eb-92b1-f8fceeda2a00.png)
 </details>
 
 ### 可能影响多人联机的选项
