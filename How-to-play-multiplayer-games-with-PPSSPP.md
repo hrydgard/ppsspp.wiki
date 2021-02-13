@@ -29,7 +29,7 @@
 
 Optional : Enable network chat for talking with other players.
 
-The end result should look like this (Igonring MAC address).
+The end result should look like this (Ignore the MAC address).
 <details>
 <summary><b><u>Screenshots</u></b></summary>
 
