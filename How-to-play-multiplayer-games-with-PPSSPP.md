@@ -59,6 +59,11 @@
    Note: You might need UPnP or DMZ to play over a public AdhocServer, and multiple devices having the same public IP (internet connection) can't play together over a public AdhocServer.
 
 Optional : Enable network chat for talking with other players.
+<details>
+<summary>Click to view the screenshot</summary>
+
+![QQ截图20210214235245](https://user-images.githubusercontent.com/5364709/107881569-de595d80-6f1f-11eb-90a0-47fd2ce3ee4b.png)
+</details>
 
 The end result should look like this (Ignore the MAC address).
 <details>
