@@ -49,6 +49,12 @@
 1. Go to networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Press on "Toggle List" and either choose one of public AdhocServer like "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
+<details>
+<summary>Click to view the screenshot</summary>
+
+![QQ截图20210214234527](https://user-images.githubusercontent.com/5364709/107881370-098f7d00-6f1f-11eb-95ea-0f945a1789a6.png)
+</details>
+
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).  
    Note: You might need UPnP or DMZ to play over a public AdhocServer, and multiple devices having the same public IP (internet connection) can't play together over a public AdhocServer.
 
