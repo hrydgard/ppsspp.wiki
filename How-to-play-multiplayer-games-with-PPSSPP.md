@@ -67,9 +67,10 @@
 
 Optional : Enable network chat for talking with other players.
 <details>
-<summary>Click to view the screenshot</summary>
+<summary>Click to view the screenshots</summary>
 
 ![QQ截图20210214235245](https://user-images.githubusercontent.com/5364709/107881569-de595d80-6f1f-11eb-90a0-47fd2ce3ee4b.png)
+![QQ截图20210215003119](https://user-images.githubusercontent.com/5364709/107882606-3e9ece00-6f25-11eb-8831-ec51de40cdff.png)
 </details>
 
 The end result should look like this (Ignore the MAC address).
