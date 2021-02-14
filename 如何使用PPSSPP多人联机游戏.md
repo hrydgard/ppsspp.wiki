@@ -122,6 +122,12 @@
 </details>
 
 * **“无法绑定端口 xxx”**：游戏尝试使用的端口号可能已被其它应用占用, 你可能需要更改端口偏移值来更改端口号。所以不要与已使用的端口造成冲突。（触发条件为在安卓或linux上没有以管理员权限（SUDO）运行PPSSPP且端口偏移值小于等于1024且某些特定的游戏，如：侠盗猎车手 罪恶都市；龙珠Z 真武道会2）<a class="anchor" id="a2"></a><sup>[[4]](#tag4)
+<details>
+<summary>点击查看图片</summary>
+  
+![Screenshot_20210214-132415](https://user-images.githubusercontent.com/5364709/107869385-7592c680-6ec8-11eb-97bc-4f998c359b12.png)
+</details>
+
 * **“找不到UPnP设备”**：路由没有开启UPnP或路由不支持UPnP。
 <details>
 <summary>点击查看图片</summary>
