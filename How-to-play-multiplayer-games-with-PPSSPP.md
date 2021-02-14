@@ -15,6 +15,13 @@
          Note: Do Not use "localhost" when playing with players on a different devices, "localhost" should only be used for multiple instances on one device .
    * 3.2 Press on "Enable built-in PRO ad hoc server" .
    * 3.3 Go to the game you wanna play and be in a lobby or press on "host a game" (or a similar option) until you see the message "Network Initialized".
+<details>
+<summary>Click to view the screenshot</summary>
+
+![QQ截图20210214231455](https://user-images.githubusercontent.com/5364709/107880943-d8ae4880-6f1c-11eb-8a8f-46e45a533c20.png)
+![QQ截图20210214232543](https://user-images.githubusercontent.com/5364709/107880855-5de52d80-6f1c-11eb-949a-0418483d29ba.png)
+</details>
+
  4. Steps for the clients which are the players that gonna join the host player
     * 4.1 The clients need to use the private IP that the host used from step 3.1
     * 4.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
