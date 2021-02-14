@@ -20,11 +20,18 @@
 
 ![QQ截图20210214231455](https://user-images.githubusercontent.com/5364709/107880943-d8ae4880-6f1c-11eb-8a8f-46e45a533c20.png)
 ![QQ截图20210214232543](https://user-images.githubusercontent.com/5364709/107880855-5de52d80-6f1c-11eb-949a-0418483d29ba.png)
+![QQ截图20210215001921](https://user-images.githubusercontent.com/5364709/107882377-ddc2c600-6f23-11eb-99f0-133ff785f8b0.png)
 </details>
 
  4. Steps for the clients which are the players that gonna join the host player
     * 4.1 The clients need to use the private IP that the host used from step 3.1
     * 4.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
+<details>
+<summary>Click to view the screenshot</summary>
+
+![QQ截图20210215001929](https://user-images.githubusercontent.com/5364709/107882380-e1564d00-6f23-11eb-9354-da02c96a4d34.png)
+</details>
+
 ### Multiplayer With Multiple Instances (PC only)
 1. Go to Networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
