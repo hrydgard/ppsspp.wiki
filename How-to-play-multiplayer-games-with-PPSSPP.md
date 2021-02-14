@@ -80,11 +80,22 @@ The end result should look like this (Ignore the MAC address).
    * Minimum Timeout (can be used to prevent disconnection when your ping is too high)
    * TCP No Delay (faster response on TCP/PTP connection , also helps with input delay/lag) - This option may be removed and always enabled in the future
    * Forced First Connect (forcing blocking behavior on the first attempt to connect to get connected faster)
+<details>
+<summary>Click to view the screenshot</summary>
+
+![QQ截图20210214235813](https://user-images.githubusercontent.com/5364709/107881753-a272c800-6f20-11eb-8256-409e0701a806.png)
+</details>
+
 * In System options:
    * I/O on thread and I/O Timing method (recommended to use Fast or Simulate UMD).
    * Force real clock sync (recommended to enable for some games, might help with decreasing input lag).
    * Cheats and Speedhacks (cheats or overclock could cause desync issue).
    * Change emulated PSP's CPU clock (for games made by Eighting like Bleach Heat The Soul series and other games) - needs to be lower , depends on the device.
+<details>
+<summary>Click to view the screenshots</summary>
+
+
+</details>
 
 ### Red Error Messages on Screen
 * **"Failed to connect to AdhocServer"**: AdhocServer is not accessible/reachable from your device, there could be typo in AdhocServer IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.
