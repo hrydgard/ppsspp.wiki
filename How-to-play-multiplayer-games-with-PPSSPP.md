@@ -99,7 +99,7 @@ The end result should look like this (Ignore the MAC address).
 </details>
 
 ### Red Error Messages on Screen
-**Note:You need check "Tools -> Developer tools -> Show on-screen messages"to display the following error messages.**    
+**Note:You need check "Tools -> Developer tools -> Show on-screen messages" to display the following error messages.**    
 * **"Failed to connect to AdhocServer"**: AdhocServer is not accessible/reachable from your device, there could be typo in AdhocServer IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.
 * **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. if you're using an IP address that is already used by another player, usually when you're using the same public IP/internet connection to connect to public AdhocServer)
 * **"Failed to Bind Port xxx"**: The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.
