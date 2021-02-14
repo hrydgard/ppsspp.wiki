@@ -136,4 +136,4 @@
 <a class="anchor" id="tag1"></a>[1]Forced First Connect的解释 https://github.com/hrydgard/ppsspp/pull/14107#issuecomment-778509549 [↩](#a1)  
 <a class="anchor" id="tag2"></a>[2]非阻塞套接字(Nonblocking Sockets) 概述 https://wenku.baidu.com/view/17bd77023169a4517623a30e.html [↩](#a1)  
 <a class="anchor" id="tag3"></a>[3]套接字的阻塞模式和非阻塞模式https://blog.csdn.net/fangmingtuan8501/article/details/77427949 [↩](#a1)
-
+<a class="anchor" id="tag4"></a>[4]如何触发端口冲突https://github.com/hrydgard/ppsspp/pull/14107#issuecomment-778666309 [↩](#a2)
