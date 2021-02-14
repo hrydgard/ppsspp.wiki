@@ -16,7 +16,7 @@
    * 3.2 Press on "Enable built-in PRO ad hoc server" .
    * 3.3 Go to the game you wanna play and be in a lobby or press on "host a game" (or a similar option) until you see the message "Network Initialized".
 <details>
-<summary>Click to view the screenshot</summary>
+<summary>Click to view the screenshots</summary>
 
 ![QQ截图20210214231455](https://user-images.githubusercontent.com/5364709/107880943-d8ae4880-6f1c-11eb-8a8f-46e45a533c20.png)
 ![QQ截图20210214232543](https://user-images.githubusercontent.com/5364709/107880855-5de52d80-6f1c-11eb-949a-0418483d29ba.png)
