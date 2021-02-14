@@ -29,12 +29,14 @@
 1. Go to Networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Press on "Toggle List" and then press on "localhost" or write "localhost" into the text box.
+<details>
 <summary>Click to view the screenshot</summary>
 
 ![QQ截图20210214233630](https://user-images.githubusercontent.com/5364709/107881088-9802ff00-6f1d-11eb-86b7-0661a409c380.png)
 </details>
 
 4. Open another instance of PPSSPP by either using the option "File -> Open new instance" or just manually open another PPSSPP instance or instances with the PPSSPP executable.
+<details>
 <summary>Click to view the screenshot</summary>
 
 ![QQ截图20210214234051](https://user-images.githubusercontent.com/5364709/107881182-20819f80-6f1e-11eb-8d68-f260686e1840.png)
