@@ -136,11 +136,11 @@ The end result should look like this (Ignore the MAC address).
 
 </details>
 
-* **"Failed to detect UPnP device**: UPnP is not enabled on your router or your router doesn't support UPnP feature.
+* **"Unable to find UPnP device**: UPnP is not enabled on your router or your router doesn't support UPnP feature.
 <details>
 <summary>Click to view the screenshot</summary>
 
-
+![QQ截图20210215132145](https://user-images.githubusercontent.com/5364709/107908441-059c4300-6f91-11eb-9225-7054878f58e5.png)
 </details>
 
 ### Important Links
