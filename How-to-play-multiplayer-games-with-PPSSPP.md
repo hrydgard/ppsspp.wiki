@@ -133,7 +133,7 @@ The end result should look like this (Ignore the MAC address).
 <details>
 <summary>Click to view the screenshot</summary>
 
-
+![Screenshot_20210215-133348](https://user-images.githubusercontent.com/5364709/107909171-9b849d80-6f92-11eb-8298-bc31d11d001a.png)
 </details>
 
 * **"Unable to find UPnP device**: UPnP is not enabled on your router or your router doesn't support UPnP feature.
