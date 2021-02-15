@@ -119,7 +119,7 @@ The end result should look like this (Ignore the MAC address).
 <details>
 <summary>Click to view the screenshot</summary>
 
-
+![QQ截图20210215120603](https://user-images.githubusercontent.com/5364709/107905571-eea62280-6f89-11eb-8a25-c94c721b33fc.png)
 </details>
 
 * **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. if you're using an IP address that is already used by another player, usually when you're using the same public IP/internet connection to connect to public AdhocServer)
