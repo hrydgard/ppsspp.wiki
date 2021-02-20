@@ -5,9 +5,9 @@
 
 ![QQ截图20210212181723](https://user-images.githubusercontent.com/5364709/107762262-b45d3b00-6d67-11eb-961c-e95f5872f969.png)
 </details>
-
-**如果仍有问题请点击[这里](https://github.com/hrydgard/ppsspp/issues)汇报**   
-**确保PPSSPP没有被联网防火墙阻止, 除此以外你还需要以管理员身份运行PPSSPP。（管理员身份这条在windows中并不是必要的，只是照搬英语WIKI）**
+  
+**确保PPSSPP没有被联网防火墙阻止, 除此以外你还需要以管理员身份运行PPSSPP。（管理员身份这条在windows中并不是必要的，只是照搬英语WIKI）**  
+**如果仍有问题请点击[这里](https://github.com/hrydgard/ppsspp/issues)汇报** 
 ### 局域网内多设备联机
 1. 转到"网络设置"选项。
 2. 点击“更改PROAdHoc服务器IP地址 (localhost = 多个实例)”。
