@@ -7,7 +7,7 @@
 </details>
  
 **Make sure PPSSPP is not blocked by firewall, otherwise you will need to run PPSSPP as administrator/sudo.**  
-**If you still have issues please report them [here](https://github.com/hrydgard/ppsspp/issues)** 
+**If you still have issues please report them [here](https://github.com/hrydgard/ppsspp/issues).** 
 ### Multiplayer With Multiple Devices on LAN/VPN
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
