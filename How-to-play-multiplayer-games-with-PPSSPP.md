@@ -5,6 +5,7 @@
 
 ![QQ截图20210214225753](https://user-images.githubusercontent.com/5364709/107880182-2aa09f80-6f18-11eb-9783-c7c588dc818e.png)
 </details>
+
 **If you still have issues please report them [here](https://github.com/hrydgard/ppsspp/issues)**
 **Make sure PPSSPP is not blocked by firewall, otherwise you will need to run PPSSPP as administrator/sudo.**
 ### Multiplayer With Multiple Devices on LAN/VPN
