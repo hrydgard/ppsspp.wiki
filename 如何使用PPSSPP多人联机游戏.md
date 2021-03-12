@@ -1,5 +1,5 @@
 **下文参照PPSSPP V1.11及以后版本的界面。**  
-**你也可以点击[这里](https://www.youtube.com/watch?v=H8uTB93aoBU)观看由zakilj3制作的视频教程.**  
+**你也可以点击[这里](https://www.youtube.com/watch?v=H8uTB93aoBU)观看由zakilj3制作的视频教程。**  
 **确保启“启用联网/无线网络(测试)”选项为开启状态。**
 <details>
 <summary>点击查看图片</summary>
