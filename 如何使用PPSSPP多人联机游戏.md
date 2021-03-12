@@ -34,7 +34,7 @@
 ![QQ截图20210213211103](https://user-images.githubusercontent.com/5364709/107850852-94e61100-6e40-11eb-9d39-8ff813639ae3.png)
 </details>
 
-### 多实例联机 （仅限PC）（单设备联机）
+### 多实例联机 （单设备联机）（仅限PC）
 1. 转到"网络设置"选项。  
 2. 点击“更改PROAdHoc服务器IP地址 (localhost = 多个实例)”。  
 3. 点击“切换列表”，点击列表中的“localhost”或在框内填写“localhost”。
