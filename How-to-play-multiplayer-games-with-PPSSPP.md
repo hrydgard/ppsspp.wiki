@@ -53,7 +53,7 @@
 
 4. Refer to steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer with multiple devices".  
    Note: Multiple instances on one device can't play together with other players on a different device.
-   Make sure "ignore gamepads when not focused" is enabled on one or both instances of PPSSPP.
+         Make sure "ignore gamepads when not focused" is enabled on one or both instances of PPSSPP on the Controls settings.
 ### Multiplayer With A Public Server
 **Note : needs Wi-Fi/Ethernet connection to work , won't work over a mobile connection.**.
 1. Go to networking option.
