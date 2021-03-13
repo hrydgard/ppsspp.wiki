@@ -7,7 +7,7 @@
 ![QQ截图20210214225753](https://user-images.githubusercontent.com/5364709/107880182-2aa09f80-6f18-11eb-9783-c7c588dc818e.png)
 </details>
  
-**Make sure PPSSPP is not blocked by firewall or other network security program (ie. built-in network security from AntiVirus), running PPSSPP as administrator/sudo might worked too.**  
+**Make sure PPSSPP is not blocked by firewall or other network security program (ie. built-in network security from AntiVirus), running PPSSPP as administrator/sudo might work too.**  
 **If you still have issues please report them [here](https://github.com/hrydgard/ppsspp/issues).** 
 ### Multiplayer With Multiple Devices on LAN/VPN
 1. Go to Networking option
