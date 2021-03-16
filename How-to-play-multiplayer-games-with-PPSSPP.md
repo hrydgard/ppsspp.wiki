@@ -103,7 +103,7 @@ The end result should look like this (Ignore the MAC address).
    * I/O on thread and I/O Timing method (recommended to use Fast or Simulate UMD).
    * Force real clock sync (recommended to enable for some games, might help with decreasing input lag).
    * Cheats and Speedhacks (cheats or overclock could cause desync issue).
-   * Change emulated PSP's CPU clock (for games made by Eighting like Bleach Heat The Soul series and other games) - needs to be lower , depends on the device.
+   * Change emulated PSP's CPU clock (for games made by Eighting like Bleach Heat The Soul 7 and other games) - needs to be lower , depends on the device.
 <details>
 <summary>Click to view the screenshots</summary>
 
