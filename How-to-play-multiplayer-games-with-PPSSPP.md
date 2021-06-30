@@ -149,7 +149,8 @@ The end result should look like this (Ignore the MAC address).
 </details>
 
 ### How to Find out if a Player have Blocked Port or Not
-**Note: Port can be blocked by Firewall/Internet Security software, and can also be blocked by Router or ISP (ie. 3G/4G/LTE connection).**
+**Note: Port can be blocked by Firewall/Internet Security software, and can also be blocked by Router or ISP (ie. 3G/4G/LTE connection).  
+        And Most Adhoc games required all of the players to have open Ports, Not only the Host.**
 1. Enable built-in Adhoc Server on the player that suspected to have blocked port, and run a game.  
    * _If you are playing over the Internet you may need to Enable UPnP/DMZ._
 2. Other player Changes the PRO Adhoc Server IP address to that suspected Player's IP address, and try to play Multiplayer.
