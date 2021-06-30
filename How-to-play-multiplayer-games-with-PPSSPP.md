@@ -148,6 +148,13 @@ The end result should look like this (Ignore the MAC address).
 ![QQ截图20210215132145](https://user-images.githubusercontent.com/5364709/107908441-059c4300-6f91-11eb-9225-7054878f58e5.png)
 </details>
 
+### How to Find out if a Player have Blocked Port or Not
+1. Enable built-in Adhoc Server on the player that suspected to have blocked port, and run a game.  
+   * _If you are playing over the Internet you may need to Enable UPnP/DMZ._
+2. Other player Changes the PRO Adhoc Server IP address to that suspected Player's IP address, and try to play Multiplayer.
+   * If you see **"Network Initialized"** white message on screen, that means the suspected Player doesn't have blocked port.
+   * If you see **"Failed to connect to Adhoc Server"** red message on screen, that means the suspected Player have blocked port.
+
 ### Important Links
 * [PPSSPP Ad-Hoc Forums](https://forums.ppsspp.org/forumdisplay.php?fid=34)
 * [PPSSPP Buildbot](https://buildbot.orphis.net/ppsspp/)
