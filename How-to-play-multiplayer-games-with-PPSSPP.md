@@ -158,7 +158,7 @@ The end result should look like this (Ignore the MAC address).
    * If you see **"Failed to connect to Adhoc Server"** red message on screen, that means the suspected Player have Blocked port, or You're not in the same network with him (ie. Wrong IP address)
 
 ### How To Find Out What Ports The Game Uses
-**Note: PC only but you could also see the ports on your router page if you use UPNP.
+**Note: PC only but you could also see the ports on your router page if you use UPNP.**
 1. Go to Debug -> Log console option by using PPSSPP taskbar (If on Linux the log would appear from launching PPSSPP using the terminal).
 2. When you connect to adhoc and than connect to other players you could see the ports that the game uses.
   Dont forget to also subtract the Port Offset from the port you see.
