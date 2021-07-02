@@ -150,7 +150,7 @@ The end result should look like this (Ignore the MAC address).
 
 ### How To Find Out If A Player Have Blocked Ports Or Not
 **Note: Ports can be blocked by Firewall/Internet Security software, and can also be blocked by Router or ISP (ie. 3G/4G/LTE connection).  
-        And Most Adhoc games required all of the players to have open ports, Not only the Host.**
+        And Most Adhoc games required all of the players to have open ports, Not only the host.**
 1. Enable built-in Adhoc Server on the player that suspected to have blocked port, and run a game.  
    * _If you are playing over the Internet you may need to Enable UPnP/DMZ._
 2. Other players (ie. You) Changes the PRO Adhoc Server IP address to that suspected Player's IP address, and try to play Multiplayer.
@@ -158,8 +158,8 @@ The end result should look like this (Ignore the MAC address).
    * If you see **"Failed to connect to Adhoc Server"** red message on screen, that means the suspected Player have Blocked port, or You're not in the same network with him (ie. Wrong IP address)
 
 ### How To Find Out What Ports The Game Uses
-**Note: PC only but you could also see the ports on your router page if you use UPNP.**
-        Useful for port forwading the ports only needed for the game you wanna play.
+**Note: PC only but you could also see the ports on your router page if you use UPNP.
+          Useful for port forwading the ports only needed for the game you wanna play.**
 1. Go to Debug -> Log console option by using PPSSPP taskbar (If on Linux the log would appear from launching PPSSPP using the terminal).
 2. When you connect to adhoc ingame and than connect to other players you could see the ports that the game uses on the log console.
   Dont forget to also subtract the Port Offset from the port you see there.
