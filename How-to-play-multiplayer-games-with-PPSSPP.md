@@ -159,7 +159,7 @@ The end result should look like this (Ignore the MAC address).
 
 ### How To Find Out What Ports The Game Uses
 **Note: PC only but you could also see the ports on your router page if you use UPNP.
-          Useful for port forwading the ports only needed for the game you wanna play.**
+          Useful for port forwading the ports that are needed only for the game/s you wanna play.**
 1. Go to Debug -> Log console option by using PPSSPP taskbar (If on Linux the log would appear from launching PPSSPP using the terminal).
 2. When you connect to adhoc ingame and than connect to other players you could see the ports that the game uses on the log console.
   Dont forget to also subtract the Port Offset from the port you see there.
