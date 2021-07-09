@@ -76,14 +76,6 @@ Optional : Enable network chat for talking with other players.
 ![QQ截图20210215003119](https://user-images.githubusercontent.com/5364709/107882606-3e9ece00-6f25-11eb-8831-ec51de40cdff.png)
 </details>
 
-The end result should look like this (Ignore the MAC address).
-<details>
-<summary><b><u>Screenshots</u></b></summary>
-
-![](https://i.imgur.com/dWkLdNt.png)
-![](https://i.imgur.com/2ISNWZU.png)
-</details>
-
 ### Options That May Affect Multiplayer
 * In Networking options:
    * Port Offset (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.     
