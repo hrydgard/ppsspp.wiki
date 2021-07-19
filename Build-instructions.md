@@ -11,11 +11,11 @@ needs manual maintenance
 |[Building for Android](#building-for-android-with-android-studio)|
 |[Building for Qt platforms](#building-for-qt-platforms)|
 |[Building for macOS](#building-for-macos)|
-|[CMake (Other platforms)](#cmake-other-platforms)|
+|[Building with CMake (Other platforms, e.g. Linux)](#building-with-cmake-other-platforms-eg-linux)|
 |[Building for iOS](#building-for-ios-mariolopjrs-method)|
 |[Building for Raspberry Pi OS 64 Bit](#building-for-raspberry-pi-os-64-bit)|
 |[Building for Raspbian](#building-for-raspbian)|
-|[Building For Linux (Clang 3.4)](#building-for-linux-clang-34)|
+|[Building with Clang 3.4 (Linux)](#building-with-clang-34-linux)|
 |[Packaging](#packaging)|
 
 ### Download the source code
@@ -91,17 +91,17 @@ Then build using:
 
     ./b.sh --qtbrew
 
-### CMake (Other platforms)
+### Building with CMake (Other platforms, e.g. Linux)
 
 For Ubuntu (and possibly other distros) make sure to run 
-```sudo apt install libgl1-mesa-dev libsdl2-dev```. 
+```sudo apt install libgl1-mesa-dev libsdl2-dev```.
 
 PPSSPP currently uses CMake on platforms that do not have Qt installed
 and wish to target SDL or native (iOS/Android/Blackberry) frontends.
 In order to build for most systems, create a build directory and run:
 
     cmake path/to/ppsspp
-    make
+    make -j 4
 
 or:
 
@@ -180,7 +180,7 @@ If you're using a windowing environment, remember to exit it (i.e. Ctrl-Alt-F1, 
 See https://github.com/hrydgard/ppsspp/issues/7479 for more information.
 
 
-### Building For Linux (Clang 3.4)
+### Building with Clang 3.4 (Linux)
 
 In order to build it under Clang environment, you will need `clang-3.4` packages from the repository and install it. Then, you will need to run the command to locate where is `bits/c++config.h`:
 
