@@ -1,12 +1,29 @@
-Welcome to the ppsspp wiki!
+PPSSPP - a fast and portable PSP emulator
+=========================================
 
-* [Build instructions](https://github.com/hrydgard/ppsspp/wiki/Build-instructions)
-* [How to report an issue properly](https://github.com/hrydgard/ppsspp/wiki/How-to-report-an-issue-properly)
-* [How to bisect to find what broke a game](https://github.com/hrydgard/ppsspp/wiki/How-to-bisect-to-find-what-broke-a-game)
-* [How to create a display list dump](https://github.com/hrydgard/ppsspp/wiki/How-to-create-a-display-list-dump)
-* [How to create a frame dump](https://github.com/hrydgard/ppsspp/wiki/How-to-create-a-frame-dump)
-* [How to find a graphic issue with the GE debugger](https://github.com/hrydgard/ppsspp/wiki/How-to-find-a-graphic-issue-with-the-GE-debugger)
-* [How to keep a pull request up to date](https://github.com/hrydgard/ppsspp/wiki/How-to-keep-a-pull-request-up-to-date)
-* [i18n translation pointer names](https://github.com/hrydgard/ppsspp/wiki/i18n-translation-pointer-names)
-* [How to find JIT bugs, the easy way](https://github.com/hrydgard/ppsspp/wiki/How-to-find-JIT-bugs,-the-easy-way)
+Created by Henrik Rydgård
 
+Additional code by many contributors, see the Credits screen
+
+Originally released under the GPL 2.0 (and later) in November 2012
+
+Official website:
+https://www.ppsspp.org/
+
+Download:
+[https://www.ppsspp.org/downloads/](https://linkify.me/AnTt9oq)
+
+Discord:
+https://discord.gg/5NJB6dD
+
+No BIOS file required to play, PPSSPP is an "HLE" emulator.  Default settings balance good compatibility and speed.
+
+To contribute, see [the development page](https://www.ppsspp.org/development.html).  Help testing, investigating, or fixing is always welcome.  See [the list of issues](https://github.com/hrydgard/ppsspp/issues).
+
+For the latest source code, see [our GitHub page](https://github.com/hrydgard/ppsspp).
+
+For build instructions and other development tutorials, see [the wiki](https://github.com/hrydgard/ppsspp/wiki).
+
+If you want to download regularly updated builds for Android, Windows x86 and x64, proceed to this [page](https://buildbot.orphis.net/ppsspp/)
+
+For game compatibility, see [community compatibility feedback](https://report.ppsspp.org/games).
