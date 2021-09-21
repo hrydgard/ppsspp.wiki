@@ -8,6 +8,7 @@
 </details>
  
 **Make sure PPSSPP is not blocked by firewall or other network security program (ie. built-in network security from AntiVirus), running PPSSPP as administrator/sudo might work too.**  
+_Note: For safety reason it's best to Disable UPnP when you're playing over LAN/VPN/LocalHost as they don't need port-forwarding feature._   
 **If you still have issues please report them [here](https://github.com/hrydgard/ppsspp/issues).** 
 ### Multiplayer With Multiple Devices on LAN/VPN
 1. Go to Networking option
