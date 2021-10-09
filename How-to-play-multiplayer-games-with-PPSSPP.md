@@ -1,5 +1,4 @@
-**The following refers to PPSSPP version 1.11 and above.**  
-**You could also watch a video tutorial made by zakilj3 [here](https://www.youtube.com/watch?v=H8uTB93aoBU).**    
+**The following refers to PPSSPP version 1.11 and above.**    
 **Make sure that the option "Enable Networking/WLAN" is On.**  
 <details>
 <summary>Click to view the screenshot</summary>
