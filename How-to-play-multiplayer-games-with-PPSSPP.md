@@ -145,7 +145,7 @@ Optional : Enable network chat for talking with other players.
 **Note: Ports can be blocked by Firewall/Internet Security software, and can also be blocked by Router or ISP (ie. 3G/4G/LTE connection).  
         And Most Adhoc games required all of the players to have open ports, Not only the host.**
 1. Enable built-in Adhoc Server on the player that suspected to have blocked port, and run a game.  
-   * _If you are playing over the Internet you may need to Enable UPnP/DMZ or manually port-forwarding TCP port 27312._
+   * _If you are playing over the Internet, you may need to Enable UPnP/DMZ or manually port-forwarding TCP port 27312 for this test._
 2. Other players (ie. You) Changes the PRO Adhoc Server IP address to that suspected Player's IP address, and try to play Multiplayer.
    * If you see **"Network Initialized"** white message on screen, that means the suspected Player Doesn't have Blocked port.
    * If you see **"Failed to connect to Adhoc Server"** red message on screen, that means the suspected Player have Blocked port, or You're not in the same network with him (ie. Wrong IP address)
