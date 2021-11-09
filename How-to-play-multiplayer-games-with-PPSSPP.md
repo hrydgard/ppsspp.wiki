@@ -1,5 +1,6 @@
 **The following refers to PPSSPP version 1.11 and above.**    
 **Make sure that the option "Enable Networking/WLAN" is On.**   
+**It's adviced for all players to use the same PPSSPP version to make sure they're compatible.**  
 <details>
 <summary>Click to view the screenshot</summary>
 
