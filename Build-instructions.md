@@ -40,7 +40,9 @@ First, install Python 3.
 
 **Supported Platforms**
 * **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher. NOTE: It is necessary to install the Visual Studio component "Windows XP support for C++", can be found under "Individual Components" to the right in the Visual Studio installer.
-* **Linux ::** clang/gcc/g++. Debian/Ubuntu uses the `build-essential` package. Fedora/RHEL uses the "Development Tools" package group. Install: ```sudo apt install build-essential cmake libgl1-mesa-dev libsdl2-dev libvulkan-dev```
+* **Linux ::** clang/gcc/g++.  
+  - Debian/Ubuntu ```sudo apt install build-essential cmake libgl1-mesa-dev libsdl2-dev libvulkan-dev```
+  - Fedora/RHEL ```dnf group install "Development Tools" ``` 
 * **Mac OS X ::** Command Line Tools (`xcode-select --install`). You will also need [Homebrew](http://brew.sh/) installed with the `sdl2`, `cmake`, `libzip` and `snappy` packages (`brew install sdl2 cmake libzip qt5 snappy`).
 * **Android ::** You should have the latest Android Studio installed. From the SDK manager within, install CMake and NDK.
 * **Raspbian ::** It seems to be required to compile SDL2 manually, the package doesn't work.  See [the CMake instructions](#cmake-other-platforms) and [Raspberry Pi specific instructions](#building-for-raspbian).
