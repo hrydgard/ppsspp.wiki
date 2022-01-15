@@ -94,7 +94,7 @@ Optional : Enable network chat for talking with other players.
 
 * In System options:
    * I/O on thread and I/O Timing method (recommended to use Fast or Simulate UMD).
-   * Force real clock sync (recommended to enable for some games, might help with decreasing input lag).
+   * Force real clock sync (recommended to enable for some games with disconnection or FPS issue, might help with decreasing input lag, but drains more power on Windows).
    * Cheats and Speedhacks (cheats or overclock could cause desync issue).
    * Change emulated PSP's CPU clock (for games made by Eighting like Bleach Heat The Soul 7 and other games) - needs to be lower , depends on the device.
    * PSP Model (players might not be able to see each other on some games when they are using different PSP models)
