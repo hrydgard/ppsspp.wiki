@@ -128,7 +128,8 @@ Optional : Enable network chat for talking with other players.
 ![QQ截图20210215131623](https://user-images.githubusercontent.com/5364709/107908061-24e6a080-6f90-11eb-8374-05d5056567d6.png)
 </details>
 
-* **"Failed to Bind Port xxx"**: The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.
+* **"Failed to Bind Port xxx"**: The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.  
+_Note: For Windows user, if you keeps seeing this error message regardless which port offset value you use, you may need to disable Hyper-V (hypervisor)_
 <details>
 <summary>Click to view the screenshot</summary>
 
