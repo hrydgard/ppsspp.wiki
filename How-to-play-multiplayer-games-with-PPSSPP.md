@@ -29,6 +29,7 @@ _Note: For safety reason it's best to Disable UPnP when you're playing over LAN/
  4. Steps for the clients which are the players that gonna join the host player
     * 4.1 The clients need to use the IP address that the host used from step 3.1
     * 4.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
+    * 4.3 Make sure "Enable built-in PRO ad hoc server" is disabled.
 <details>
 <summary>Click to view the screenshot</summary>
 
