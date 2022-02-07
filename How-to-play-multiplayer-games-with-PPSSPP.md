@@ -8,14 +8,14 @@
 </details>
  
 **Make sure PPSSPP is not blocked by firewall or other network security program (ie. built-in network security from AntiVirus), running PPSSPP as administrator/sudo might work too.**  
-_Note: For safety reason it's best to Disable UPnP when you're playing over LAN/VPN/LocalHost as they don't need port-forwarding feature._   
+_**Note:** For safety reason it's best to Disable UPnP when you're playing over LAN/VPN/LocalHost as they don't need port-forwarding feature._   
 **If you still have issues please report them [here](https://github.com/hrydgard/ppsspp/issues).** 
 ### Multiplayer With Multiple Devices on LAN/VPN
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
 3. Steps for the one hosting the game , there is only 1 host for a certain game.
    * 3.1 Press on "Toggle List" and find your private IP address (should look like either 10.X.X.X Or 192.168.X.X Or 172.16.X.X) .  <br>
-         Note: Do Not use "localhost" when playing with players on a different devices, "localhost" should only be used for multiple instances on one device .
+         _**Note:** Do Not use "localhost" when playing with players on a different devices, "localhost" should only be used for multiple instances on one device_ .
    * 3.2 Press on "Enable built-in PRO ad hoc server" .
    * 3.3 Go to the game you wanna play and be in a lobby or press on "host a game" (or a similar option) until you see the message "Network Initialized".
 <details>
@@ -54,10 +54,10 @@ _Note: For safety reason it's best to Disable UPnP when you're playing over LAN/
 </details>
 
 4. Refer to steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer with multiple devices".  
-   Note: Multiple instances on one device can't play together with other players on a different device.
-         Make sure "ignore gamepads when not focused" is enabled on one or both instances of PPSSPP on the Controls settings.
+   _**Note:** Multiple instances on one device can't play together with other players on a different device._  
+         _Make sure "ignore gamepads when not focused" is enabled on one or both instances of PPSSPP on the Controls settings._
 ### Multiplayer With A Public Server
-**Note : needs Wi-Fi/Ethernet connection to work , might not work over a mobile connection.**.
+_**Note : needs Wi-Fi/Ethernet connection to work , might not work over a mobile connection.**_.
 1. Go to networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Press on "Toggle List" and either choose one of public AdhocServer like "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
@@ -68,9 +68,10 @@ _Note: For safety reason it's best to Disable UPnP when you're playing over LAN/
 </details>
 
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).  
-   Note: You might need UPnP or DMZ to play over a public AdhocServer, and multiple devices having the same public IP (internet connection) can't play together over a public AdhocServer.
+   _**Note:** You might need UPnP or DMZ to play over a public AdhocServer, and multiple devices having the same public IP (internet connection) can't play together over a public AdhocServer._  
+   _**Note2:** "UPnP use original port" should only be used when playing with non-PPSSPP emulators (those that have no Port Offset/Shifting feature) or a real PSP, and not all games will works with this option, especially games that use ports for well known internet services (ie. Web servers, Email server, etc)_
 
-Optional : Enable network chat for talking with other players.
+**Optional :** Enable network chat for talking with other players.
 <details>
 <summary>Click to view the screenshots</summary>
 
@@ -80,13 +81,13 @@ Optional : Enable network chat for talking with other players.
 
 ### Options That May Affect Multiplayer
 * In Networking options:
-   * Port Offset (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.     
-     Note: If playing from Android or from an OS with non-administrative permissions - Port Offset needs to be above 1024.   
-     Recommended port offset is 10000.  
+   * **Port Offset** (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.     
+     _**Note:** If playing from Android or from an OS with non-administrative permissions - Port Offset needs to be above 1024._  
+     _Recommended port offset is 10000._  
      After changing Port Offset, you may need to restart the game for the changes to take effect.
-   * Minimum Timeout (can be used to prevent disconnection when your ping is too high)
-   * TCP No Delay (faster response on TCP/PTP connection , also helps with input delay/lag) - This option may be removed and always enabled in the future
-   * Forced First Connect (forcing blocking behavior on the first attempt to connect to get connected faster)
+   * **Minimum Timeout** (can be used to prevent disconnection when your ping is too high)
+   * **TCP No Delay** (faster response on TCP/PTP connection , also helps with input delay/lag) - This option may be removed and always enabled in the future
+   * **Forced First Connect** (forcing blocking behavior on the first attempt to connect to get connected faster)
 <details>
 <summary>Click to view the screenshot</summary>
 
@@ -94,11 +95,11 @@ Optional : Enable network chat for talking with other players.
 </details>
 
 * In System options:
-   * I/O on thread and I/O Timing method (recommended to use Fast or Simulate UMD).
-   * Force real clock sync (recommended to enable for some games with disconnection or FPS issue, might help with decreasing input lag, but drains more power on Windows).
-   * Cheats and Speedhacks (cheats or overclock could cause desync issue).
-   * Change emulated PSP's CPU clock (for games made by Eighting like Bleach Heat The Soul 7 and other games) - needs to be lower , depends on the device.
-   * PSP Model (players might not be able to see each other on some games when they are using different PSP models)
+   * **I/O on Thread** and **I/O Timing method** (recommended to use Fast or Simulate UMD).
+   * **Force real clock sync** (recommended to enable for some games with disconnection or FPS issue, might help with decreasing input lag, but drains more power on Windows).
+   * **Cheats** and **Speedhacks** (cheats or overclock could cause desync issue).
+   * Change emulated PSP's **CPU clock** (for games made by Eighting like Bleach Heat The Soul 7 and other games) - needs to be lower , depends on the device.
+   * **PSP Model** (players might not be able to see each other on some games when they are using different PSP models)
 <details>
 <summary>Click to view the screenshots</summary>
 
@@ -107,7 +108,7 @@ Optional : Enable network chat for talking with other players.
 </details>
 
 ### Red Error Messages on Screen
-**Note: You need check "Tools -> Developer tools -> Show on-screen messages" to display the following error messages.**
+_**Note: You need check "Tools -> Developer tools -> Show on-screen messages" to display the following error messages.**_
 <details>
 <summary>Click to view the screenshots</summary>
 
@@ -130,7 +131,7 @@ Optional : Enable network chat for talking with other players.
 </details>
 
 * **"Failed to Bind Port xxx"**: The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.  
-_Note: For Windows user, if you keeps seeing this error message regardless which port offset value you use, you may need to disable Hyper-V (hypervisor)_
+_**Note:** For Windows user, if you keeps seeing this error message regardless which port offset value you use, you may need to disable Hyper-V (hypervisor)_
 <details>
 <summary>Click to view the screenshot</summary>
 
@@ -145,8 +146,8 @@ _Note: For Windows user, if you keeps seeing this error message regardless which
 </details>
 
 ### How To Find Out If A Player Have Blocked Ports Or Not
-**Note: Ports can be blocked by Firewall/Internet Security software, and can also be blocked by Router or ISP (ie. 3G/4G/LTE connection).  
-        And Most Adhoc games required all of the players to have open ports, Not only the host.**
+_**Note:** Ports can be blocked by Firewall/Internet Security software, and can also be blocked by Router or ISP (ie. 3G/4G/LTE connection).  
+      And Most Adhoc games required all of the players to have open ports, Not only the host._  
 1. Enable built-in Adhoc Server on the player that suspected to have blocked port, and run a game.  
    * _If you are playing over the Internet, you may need to Enable UPnP/DMZ or manually port-forwarding TCP port 27312 for this test._
 2. Other players (ie. You) Changes the PRO Adhoc Server IP address to that suspected Player's IP address, and try to play Multiplayer.
@@ -154,10 +155,10 @@ _Note: For Windows user, if you keeps seeing this error message regardless which
    * If you see **"Failed to connect to Adhoc Server"** red message on screen, that means the suspected Player have Blocked port, or You're not in the same network with him (ie. Wrong IP address)
 
 ### How To Find Out What Ports The Game Uses
-**Note: PC only but you could also see the ports on your router page if you use UPNP.
-          Useful for port forwading the ports that are needed only for the game/s you wanna play.**
+_**Note:** You could also see the ports on your router page if you use UPnP (PC only).  
+      Useful for port forwarding the ports that are needed only for the game(s) you wanna play._  
 1. Go to Debug -> Log console option by using PPSSPP taskbar (If on Linux the log would appear from launching PPSSPP using the terminal).
-2. When you connect to adhoc ingame and than connect to other players you could see the ports that the game uses on the log console.
+2. When you connect to adhoc in-game and than connect to other players you could see the ports that the game uses on the log console.
   Dont forget to also subtract the Port Offset from the port you see there for getting the original port.
 ### Important Links
 * [PPSSPP Ad-Hoc Forums](https://forums.ppsspp.org/forumdisplay.php?fid=34)
