@@ -9,7 +9,18 @@
  
 **Make sure PPSSPP is not blocked by firewall or other network security program (ie. built-in network security from AntiVirus), running PPSSPP as administrator/sudo might work too.**  
 _**Note:** For safety reason it's best to Disable UPnP when you're playing over LAN/VPN/LocalHost as they don't need port-forwarding feature._   
-**If you still have issues please report them [here](https://github.com/hrydgard/ppsspp/issues).** 
+**If you still have issues please report them [here](https://github.com/hrydgard/ppsspp/issues).**  
+
+### Contents
+1. [Multiplayer With Multiple Devices on LAN/VPN](#multiplayer-with-multiple-devices-on-lan%2fvpn)
+2. [Multiplayer With Multiple Instances (PC only)](#multiplayer-with-multiple-instances-%28pc-only%29)
+3. [Multiplayer With A Public Server on the Internet](#multiplayer-with-a-public-server-on-the-internet)
+4. [Options That May Affect Multiplayer](#options-that-may-affect-multiplayer)
+5. [Red Error Messages on Screen](#red-error=messages-on-screen)
+6. [How To Find Out If A Player Have Blocked Ports Or Not?](#how-to-find-out-if-a-player-have-blocked-ports-or-not%3f)
+7. [How To Find Out What Ports The Game Uses?](#how-to-find-out-what-ports-the-game-uses%3f)
+5. [Important Links](#important-links)
+
 ### Multiplayer With Multiple Devices on LAN/VPN
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
@@ -34,7 +45,7 @@ _**Note:** For safety reason it's best to Disable UPnP when you're playing over 
 <summary>Click to view the screenshot</summary>
 
 ![QQ截图20210215001929](https://user-images.githubusercontent.com/5364709/107882380-e1564d00-6f23-11eb-9354-da02c96a4d34.png)
-</details>
+</details>  
 
 ### Multiplayer With Multiple Instances (PC only)
 1. Go to Networking option.
@@ -55,8 +66,9 @@ _**Note:** For safety reason it's best to Disable UPnP when you're playing over 
 
 4. Refer to steps 3.2 , 3.3 for the host player and step 4 for the clients from "Multiplayer with multiple devices".  
    _**Note:** Multiple instances on one device can't play together with other players on a different device._  
-         _Make sure "ignore gamepads when not focused" is enabled on one or both instances of PPSSPP on the Controls settings._
-### Multiplayer With A Public Server
+         _Make sure "ignore gamepads when not focused" is enabled on one or both instances of PPSSPP on the Controls settings._  
+
+### Multiplayer With A Public Server on the Internet
 _**Note : needs Wi-Fi/Ethernet connection to work , might not work over a mobile connection.**_.
 1. Go to networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
@@ -77,7 +89,7 @@ _**Note : needs Wi-Fi/Ethernet connection to work , might not work over a mobile
 
 ![QQ截图20210214235245](https://user-images.githubusercontent.com/5364709/107881569-de595d80-6f1f-11eb-90a0-47fd2ce3ee4b.png)
 ![QQ截图20210215003119](https://user-images.githubusercontent.com/5364709/107882606-3e9ece00-6f25-11eb-8831-ec51de40cdff.png)
-</details>
+</details>  
 
 ### Options That May Affect Multiplayer
 * In Networking options:
@@ -105,7 +117,7 @@ _**Note : needs Wi-Fi/Ethernet connection to work , might not work over a mobile
 
 ![QQ截图20210215000607](https://user-images.githubusercontent.com/5364709/107881971-caaef680-6f21-11eb-8405-41f968d04670.png)
 ![QQ截图20210215000641](https://user-images.githubusercontent.com/5364709/107881974-d0a4d780-6f21-11eb-9e8c-f6bd9d207105.png)
-</details>
+</details>  
 
 ### Red Error Messages on Screen
 _**Note: You need check "Tools -> Developer tools -> Show on-screen messages" to display the following error messages.**_
@@ -143,23 +155,24 @@ _**Note:** For Windows user, if you keeps seeing this error message regardless w
 <summary>Click to view the screenshot</summary>
 
 ![QQ截图20210215132145](https://user-images.githubusercontent.com/5364709/107908441-059c4300-6f91-11eb-9225-7054878f58e5.png)
-</details>
+</details>  
 
-### How To Find Out If A Player Have Blocked Ports Or Not
+### How To Find Out If A Player Have Blocked Ports Or Not?
 _**Note:** Ports can be blocked by Firewall/Internet Security software, and can also be blocked by Router or ISP (ie. 3G/4G/LTE connection).  
       And Most Adhoc games required all of the players to have open ports, Not only the host._  
 1. Enable built-in Adhoc Server on the player that suspected to have blocked port, and run a game.  
    * _If you are playing over the Internet, you may need to Enable UPnP/DMZ or manually port-forwarding TCP port 27312 for this test._
 2. Other players (ie. You) Changes the PRO Adhoc Server IP address to that suspected Player's IP address, and try to play Multiplayer.
    * If you see **"Network Initialized"** white message on screen, that means the suspected Player Doesn't have Blocked port.
-   * If you see **"Failed to connect to Adhoc Server"** red message on screen, that means the suspected Player have Blocked port, or You're not in the same network with him (ie. Wrong IP address)
+   * If you see **"Failed to connect to Adhoc Server"** red message on screen, that means the suspected Player have Blocked port, or You're not in the same network with him (ie. Wrong IP address)  
 
-### How To Find Out What Ports The Game Uses
+### How To Find Out What Ports The Game Uses?
 _**Note:** You could also see the ports on your router page if you use UPnP (PC only).  
       Useful for port forwarding the ports that are needed only for the game(s) you wanna play._  
 1. Go to Debug -> Log console option by using PPSSPP taskbar (If on Linux the log would appear from launching PPSSPP using the terminal).
 2. When you connect to adhoc in-game and than connect to other players you could see the ports that the game uses on the log console.
-  Dont forget to also subtract the Port Offset from the port you see there for getting the original port.
+  Dont forget to also subtract the Port Offset from the port you see there for getting the original port.  
+
 ### Important Links
 * [PPSSPP Ad-Hoc Forums](https://forums.ppsspp.org/forumdisplay.php?fid=34)
 * [PPSSPP Buildbot](https://buildbot.orphis.net/ppsspp/)
