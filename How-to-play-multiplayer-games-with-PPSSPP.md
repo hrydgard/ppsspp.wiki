@@ -11,6 +11,7 @@
 _**Note:** For safety reason it's best to Disable UPnP when you're playing over LAN/VPN/LocalHost as they don't need port-forwarding feature._   
 **If you still have issues please report them [here](https://github.com/hrydgard/ppsspp/issues).**  
 
+---
 ### Contents
 1. [Multiplayer With Multiple Devices on LAN/VPN](#multiplayer-with-multiple-devices-on-lanvpn)
 2. [Multiplayer With Multiple Instances (PC only)](#multiplayer-with-multiple-instances-pc-only)
@@ -19,7 +20,8 @@ _**Note:** For safety reason it's best to Disable UPnP when you're playing over 
 5. [Red Error Messages on Screen](#red-error-messages-on-screen)
 6. [How To Find Out If A Player Have Blocked Ports Or Not?](#how-to-find-out-if-a-player-have-blocked-ports-or-not)
 7. [How To Find Out What Ports The Game Uses?](#how-to-find-out-what-ports-the-game-uses)
-5. [Important Links](#important-links)
+5. [Important Links](#important-links)  
+---
 
 ### Multiplayer With Multiple Devices on LAN/VPN
 1. Go to Networking option
