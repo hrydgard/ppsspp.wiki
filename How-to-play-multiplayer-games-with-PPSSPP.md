@@ -16,7 +16,7 @@ _**Note:** For safety reason it's best to Disable UPnP when you're playing over 
 2. [Multiplayer With Multiple Instances (PC only)](#multiplayer-with-multiple-instances-%28pc-only%29)
 3. [Multiplayer With A Public Server on the Internet](#multiplayer-with-a-public-server-on-the-internet)
 4. [Options That May Affect Multiplayer](#options-that-may-affect-multiplayer)
-5. [Red Error Messages on Screen](#red-error=messages-on-screen)
+5. [Red Error Messages on Screen](#red-error-messages-on-screen)
 6. [How To Find Out If A Player Have Blocked Ports Or Not?](#how-to-find-out-if-a-player-have-blocked-ports-or-not%3f)
 7. [How To Find Out What Ports The Game Uses?](#how-to-find-out-what-ports-the-game-uses%3f)
 5. [Important Links](#important-links)
