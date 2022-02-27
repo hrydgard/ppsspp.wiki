@@ -78,7 +78,7 @@ _**Note : needs Wi-Fi/Ethernet connection to work , might not work over a mobile
 <details>
 <summary>Click to view the screenshot</summary>
 
-![QQ截图20210214234527](https://user-images.githubusercontent.com/5364709/107881370-098f7d00-6f1f-11eb-95ea-0f945a1789a6.png)
+![QQ截图20210214234527](https://media.discordapp.net/attachments/943977690548043878/944781267692560465/1.png)
 </details>
 
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).  
