@@ -93,6 +93,14 @@ Then build using:
 
     ./b.sh --qtbrew
 
+Or just 
+
+    ./b.sh
+
+for the SDL build. The latter you can then run like this:
+
+    build/PPSSPPSDL.app/Contents/MacOS/PPSSPPSDL
+
 ### Building with CMake (Other platforms, e.g. Linux)
 
 For Ubuntu (and possibly other distros) make sure to run 
