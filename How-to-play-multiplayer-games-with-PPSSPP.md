@@ -147,12 +147,17 @@ _**Note:** For Windows user, if you keeps seeing this error message regardless w
 ![Screenshot_20210215-133348](https://user-images.githubusercontent.com/5364709/107909171-9b849d80-6f92-11eb-8298-bc31d11d001a.png)
 </details>
 
-* **"Unable to find UPnP device**: UPnP is not enabled on your router or your router doesn't support UPnP feature.
+* **"Unable to find UPnP device"**: UPnP is not enabled on your router or your router doesn't support UPnP feature.
 <details>
 <summary>Click to view the screenshot</summary>
 
 ![QQ截图20210215132145](https://user-images.githubusercontent.com/5364709/107908441-059c4300-6f91-11eb-9225-7054878f58e5.png)
 </details>  
+
+* **"UPnP need to be reinitialized"**: The connection to the UPnP device (ie. the router) was lost (ie. got timed out).  
+_If you're on Wifi, the signal might be unstable, thus can cause data packet to be lost._  
+_If you're using wired connection to the router, check your wiring_.  
+
 
 ### How To Find Out If A Player Have Blocked Ports Or Not?
 _**Note:** Ports can be blocked by Firewall/Internet Security software, and can also be blocked by Router or ISP (ie. 3G/4G/LTE connection).  
