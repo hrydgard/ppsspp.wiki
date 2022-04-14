@@ -140,7 +140,7 @@ _**Note: You need check "Tools -> Developer tools -> Show on-screen messages" to
 </details>
 
 * **"Failed to Bind Port xxx"**: The port the game is trying to use might already be taken by a different application, you may need to change the Port Offset value to shift the port, so it won't bumped into an already used port.  
-_**Note:** For Windows user, if you keeps seeing this error message regardless which port offset value you use, you may need to disable Hyper-V (hypervisor)_
+_**Note:** For Windows user, if you keeps seeing this error message regardless which port offset value you use, you may need to disable Hyper-V (hypervisor), or running `net stop hns && net start hns` might fix this issue too._
 <details>
 <summary>Click to view the screenshot</summary>
 
