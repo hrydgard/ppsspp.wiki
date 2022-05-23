@@ -12,7 +12,7 @@ needs manual maintenance
 |[Building for Qt platforms](#building-for-qt-platforms)|
 |[Building for macOS](#building-for-macos)|
 |[Building with CMake (Other platforms, e.g. Linux)](#building-with-cmake-other-platforms-eg-linux)|
-|[Building for iOS](#building-for-ios-mariolopjrs-method)|
+|[Building for iOS](#building-for-ios-serenas-method)|
 |[Building for Raspberry Pi OS 64 Bit](#building-for-raspberry-pi-os-64-bit)|
 |[Building for Raspbian](#building-for-raspbian)|
 |[Building with Clang 3.4 (Linux)](#building-with-clang-34-linux)|
