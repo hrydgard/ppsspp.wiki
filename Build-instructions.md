@@ -127,6 +127,15 @@ When using Intel integrated Graphics and Ubuntu 20.04 or newer you have to launc
 
     MESA_LOADER_DRIVER_OVERRIDE=i965 ./build/PPSSPPSDL
 
+### Building for iOS (Serena's method, most up to date):
+
+1) Make sure you have Xcode installed and that Xcode is in your /Applications folder
+2) Run `cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=OS -DCMAKE_IOS_SDK_ROOT=/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk -H. -Bbuild.ios -GXcode`
+3) Open the Xcodeproj in `./build.ios/PPSSPP.xcodeproj`
+4) In Xcode, press on the xcodeproj, then highlight all the targets, change the archetiture from arm64 and arm7 to just arm64, and set the deployment target from iOS 6 to something higher (as Xcode doesn't support iOS 6 anymore), as seen in the video
+5) Choose `PPSSPP` in the top bar and press Build or Run
+6) PPSPP will now compile!
+
 
 ### Building for iOS (mariolopjr's method)
 
