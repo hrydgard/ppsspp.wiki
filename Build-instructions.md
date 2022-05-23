@@ -127,7 +127,8 @@ When using Intel integrated Graphics and Ubuntu 20.04 or newer you have to launc
 
     MESA_LOADER_DRIVER_OVERRIDE=i965 ./build/PPSSPPSDL
 
-### Building for iOS (Serena's method, most up to date):
+### Building for iOS (Serena's method):
+(Most up to date as of 2022)
 
 1) Make sure you have Xcode installed and that Xcode is in your /Applications folder
 2) Run `cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=OS -DCMAKE_IOS_SDK_ROOT=/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk -H. -Bbuild.ios -GXcode`
