@@ -93,6 +93,10 @@ Then build using:
 
     ./b.sh --qtbrew
 
+Or, for Macs with Apple Silicon:
+
+    CMAKE_ARGS="-DCMAKE_OSX_ARCHITECTURES=arm64; -DUSE_SYSTEM_LIBPNG=OFF" ./b.sh
+
 Or just 
 
     ./b.sh
