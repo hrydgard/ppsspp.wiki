@@ -108,7 +108,7 @@ _**Note : needs Wi-Fi/Ethernet connection to work , might not work over a mobile
    * **Force real clock sync** (recommended to enable for some games with disconnection or FPS issue, might help with decreasing input lag, but drains more power on Windows).
    * **Cheats** and **Speedhacks** (cheats or overclock could cause desync issue).
    * Change emulated PSP's **CPU clock** (for games made by Eighting like Bleach Heat The Soul 7 and other games) - needs to be lower , depends on the device.
-   * **PSP Model** (players might not be able to see each other on some games when they are using different PSP models)
+   * **PSP Model** (players might not be able to see each other on some games like DBZ Team Tag when they are using different PSP models)
 <details>
 <summary>Click to view the screenshots</summary>
 
