@@ -78,7 +78,7 @@ _**Note : needs Wi-Fi/Ethernet connection to work , might not work over a mobile
 
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled (needs UPnP enabled on router) or alternatively enable DMZ (not recommended).  
    _**Note:** You might need UPnP or DMZ to play over a public AdhocServer, and multiple devices having the same public IP (ie. same internet connection) can't play together over a public AdhocServer._  
-   _**Note2:** "UPnP use original port" should only be used when playing with non-PPSSPP emulators (those that have no Port Offset/Shifting feature) or a real PSP, and not all games will works with this option, especially games that use ports for well known internet services (ie. Web servers, Email server, etc)_  
+   _**Note2:** "UPnP use original port" should only be used when playing with non-PPSSPP emulators (those that have no Port Offset/Shifting feature) or a real PSP, and not all games will works with this option, especially games that use ports for well known internet services (ie. web servers, email server, etc)_  
        _**Before using "UPnP use original port" make sure you can play over the internet using Port Offset = 0 on PC, otherwise "UPnP use original port" won't work either.**_  
 
 **Optional :** Enable network chat for talking with other players.
@@ -149,7 +149,7 @@ or running `net stop hns && net start hns` might fix this issue too._
 ![Screenshot_20210215-133348](https://user-images.githubusercontent.com/5364709/107909171-9b849d80-6f92-11eb-8298-bc31d11d001a.png)
 </details>
 
-* **"AM/GM: Data from Unknown Port"**: The sender port was remapped to a different (random) port by the router/hotspot, PPSSPP will keep track of the new port for further communication, but if you're still getting communication issue because of this unknown port, try switching side of who Host and who Joined.  
+* **"AM/GM: Data from Unknown Port"**: The sender port was remapped to a different (random) port by the router/hotspot, PPSSPP will keep track of the new port for further communication, but if you're still getting communication issue because of this unknown port, try switching side of who hosted the game and who joined
 _(**AM** stands for AdhocMatching, and **GM** stands for GameMode, both use connection-less protocol and supposed to use the same port for sending and receiving data)_
 
 * **"Unable to find UPnP device"**: UPnP is not enabled on your router or your router doesn't support UPnP feature.
