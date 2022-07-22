@@ -17,7 +17,7 @@ _**Note:** For safety reason it's best to Disable UPnP when you're playing over 
 2. [Multiplayer With Multiple Instances (PC only)](#multiplayer-with-multiple-instances-pc-only)
 3. [Multiplayer With A Public Server on the Internet](#multiplayer-with-a-public-server-on-the-internet)
 4. [Options That May Affect Multiplayer](#options-that-may-affect-multiplayer)
-5. [Red Error Messages on Screen](#red-error-messages-on-screen)
+5. [Red/Orange Error Messages on Screen](#redorange-error-messages-on-screen)
 6. [How To Find Out If A Player Have Blocked Ports Or Not?](#how-to-find-out-if-a-player-have-blocked-ports-or-not)
 7. [How To Find Out What Ports The Game Uses?](#how-to-find-out-what-ports-the-game-uses)
 5. [Important Links](#important-links)  
@@ -117,7 +117,7 @@ _**Note : needs Wi-Fi/Ethernet connection to work , might not work over a mobile
 ![QQ截图20210215000641](https://user-images.githubusercontent.com/5364709/107881974-d0a4d780-6f21-11eb-9e8c-f6bd9d207105.png)
 </details>  
 
-### Red Error Messages on Screen
+### Red/Orange Error Messages on Screen
 _**Note: You need check "Tools -> Developer tools -> Show on-screen messages" to display the following error messages.**_
 <details>
 <summary>Click to view the screenshots</summary>
