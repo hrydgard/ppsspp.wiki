@@ -126,14 +126,16 @@ _**Note: You need check "Tools -> Developer tools -> Show on-screen messages" to
 ![QQ截图20210215003615](https://user-images.githubusercontent.com/5364709/107882708-f2a05900-6f25-11eb-8aee-f06e82661a60.png)
 </details>
     
-* **"Failed to connect to AdhocServer"**: AdhocServer is not accessible/reachable from your device, there could be typo in PRO Adhoc Server IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.
+* **"Failed to connect to AdhocServer"**: AdhocServer is not accessible/reachable from your device, there could be typo in PRO Adhoc Server IP address or the IP you choose is on the wrong network, or the one who host AdhocServer have their port blocked.  
+_**Note:** Try to `ping` the AdhocServer IP address to make sure they're reachable from your device._  
 <details>
 <summary>Click to view the screenshot</summary>
 
 ![QQ截图20210215120603](https://user-images.githubusercontent.com/5364709/107905571-eea62280-6f89-11eb-8a25-c94c721b33fc.png)
 </details>
 
-* **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. if you're using an IP address that is already used by another player, usually when you're using the same public IP/internet connection to connect to public AdhocServer)
+* **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. if you're using an IP address that is already used by another player, usually when you're using the same public IP/internet connection to connect to public AdhocServer)  
+_**Note:** PPSSPP will try to reconnects to the AdhocServer again when the game need to access AdHoc functions._  
 <details>
 <summary>Click to view the screenshot</summary>
 
