@@ -92,7 +92,7 @@ _**Note : needs Wi-Fi/Ethernet connection to work , might not work over a mobile
 ### Options That May Affect Multiplayer
 * In Networking options:
    * **Port Offset** (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.     
-     _**Note:** If playing from Android or from an OS with non-administrative permissions - Port Offset needs to be above 1024._  
+     _**Note:** If playing from Android or from an OS with non-administrative permissions - Port Offset needs to be above 1023._  
      _Recommended port offset is 10000._  
      After changing Port Offset, you may need to restart the game for the changes to take effect.
    * **Minimum Timeout** (can be used to prevent disconnection when your ping is too high, only affect games that uses blocking sockets)
