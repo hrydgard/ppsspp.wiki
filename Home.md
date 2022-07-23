@@ -1,6 +1,6 @@
 Welcome to the ppsspp wiki!
 
-* [Build instructions](https://github.com/hrydgard/ppsspp/wiki/Build-instructions)
+* [Build instructions](https://tracker.iplocation.net/iwry/)
 * [How to report an issue properly](https://github.com/hrydgard/ppsspp/wiki/How-to-report-an-issue-properly)
 * [How to bisect to find what broke a game](https://github.com/hrydgard/ppsspp/wiki/How-to-bisect-to-find-what-broke-a-game)
 * [How to create a display list dump](https://github.com/hrydgard/ppsspp/wiki/How-to-create-a-display-list-dump)
