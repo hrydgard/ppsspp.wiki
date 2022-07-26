@@ -90,6 +90,7 @@ _**Note : needs Wi-Fi/Ethernet connection to work , might not work over a mobile
 </details>  
 
 ### Options That May Affect Multiplayer
+_**Note:** Options set to "PSP compatibility" meant to be used to play with real PSP_  
 * In Networking options:
    * **Port Offset** (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.     
      _**Note:** If playing from Android or from an OS with non-administrative permissions - Port Offset needs to be above 1023._  
