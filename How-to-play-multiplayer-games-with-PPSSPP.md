@@ -134,8 +134,12 @@ _**Note:** Try to `ping` the AdhocServer IP address to make sure they're reachab
 ![QQ截图20210215120603](https://user-images.githubusercontent.com/5364709/107905571-eea62280-6f89-11eb-8a25-c94c721b33fc.png)
 </details>
 
-* **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer (ie. if you're using an IP address that is already used by another player, usually when you're using the same public IP/internet connection to connect to public AdhocServer)  
+* **"Disconnected from AdhocServer"**: Connection to the AdhocServer is lost, either the AdhocServer is no longer running/reachable, or you're getting kicked out of AdhocServer.  
 _**Note:** PPSSPP will try to reconnects to the AdhocServer again when the game need to access AdHoc functions._  
+  **Reason for getting kicked out of AdhocServer:**  
+   * You're using an IP address that is already used by another player, usually when you're using the same public IP/internet connection to connect to public AdhocServer.  
+   * The game is trying to leave a group while not in a group (ie. during group transition when the quest/mission started, or at the end of multiplayer session), in this case there might be a bug on PPSSPP, _please report this issue_.  
+   * You are connected to a customized AdhocServer that implements banning system and happened to be banned (legacy AdhocServers didn't have banning/kicking feature).  
 <details>
 <summary>Click to view the screenshot</summary>
 
