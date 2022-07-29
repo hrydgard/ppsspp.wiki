@@ -107,7 +107,7 @@ _**Note:** Options set to "PSP compatibility" meant to be used to play with real
 
 * In System options:
    * **I/O on Thread** and **I/O Timing method** (recommended to use Fast or Simulate UMD).
-   * **Force real clock sync** (recommended to enable for some games with disconnection or FPS issue, might help with decreasing input lag, but increases CPU usage/drains more power on Windows, _Alternatively_ using "Auto-frameskipping" and "Render duplicate frames to 60 Hz" from Graphics options may also helped.
+   * **Force real clock sync** (recommended to enable for some games with disconnection or FPS issue, might help with decreasing input lag, but increases CPU usage/drains more power on Windows, _Alternatively_ using "Auto-frameskipping" and "Render duplicate frames to 60 Hz" from Graphics options may also helped).
    * **Cheats** and **Speedhacks** (cheats or overclock could cause desync issue).
    * Change emulated PSP's **CPU clock** (for games made by Eighting like Bleach Heat The Soul 7 and other games) - needs to be lower, depends on the device.
    * **PSP Model** (players might not be able to see each other on some games like DBZ Team Tag when they are using different PSP models)
