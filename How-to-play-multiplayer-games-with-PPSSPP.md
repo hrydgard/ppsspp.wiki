@@ -14,7 +14,7 @@ _**Note:** For safety reason it's best to Disable UPnP when you're playing over 
 ---
 ### Contents
 1. [Multiplayer With Multiple Devices on LAN/VPN](#multiplayer-with-multiple-devices-on-lanvpn)
-2. [Multiplayer With Multiple Instances (PC only)](#multiplayer-with-multiple-instances-pc-only)
+2. [Multiplayer With Multiple Instances (PC/Mac only)](#multiplayer-with-multiple-instances-pcmac-only)
 3. [Multiplayer With A Public Server on the Internet](#multiplayer-with-a-public-server-on-the-internet)
 4. [Options That May Affect Multiplayer](#options-that-may-affect-multiplayer)
 5. [Red/Orange Error Messages on Screen](#redorange-error-messages-on-screen)
@@ -49,7 +49,7 @@ _**Note:** For safety reason it's best to Disable UPnP when you're playing over 
 ![QQ截图20210215001929](https://user-images.githubusercontent.com/5364709/107882380-e1564d00-6f23-11eb-9354-da02c96a4d34.png)
 </details>  
 
-### Multiplayer With Multiple Instances (PC only)
+### Multiplayer With Multiple Instances (PC/Mac only)
 1. Go to Networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Press on "Toggle List" and then press on "localhost" or write "localhost" into the text box.
