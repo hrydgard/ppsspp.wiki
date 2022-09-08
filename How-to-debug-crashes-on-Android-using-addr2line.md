@@ -1,7 +1,3 @@
-# PPSSPP Development Tips
-
-## How to use addr2line to debug crashes on Android
-
 NOTE: The below assumes that your crash is locally reproducible. For debugging crashes from Google Play, you could go and extract the binary from the APK but I'm going to archive pre-stripped binaries in the future.
 
 Say you get a stacktrace from ADB logging and you need to know what code is at address "pc".
