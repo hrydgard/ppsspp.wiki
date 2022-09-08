@@ -26,6 +26,6 @@ That will make your full path. In my case, the full command line becomes:
 And the output was:
 
 ```
-decode_channel_wordlen
-C:\dev\ppsspp\ffmpeg/libavcodec/atrac3plus.c:453
+get_bits
+C:\dev\ppsspp\ffmpeg/libavcodec/get_bits.h:266
 ```
