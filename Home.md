@@ -9,4 +9,4 @@ Welcome to the ppsspp wiki!
 * [How to keep a pull request up to date](https://github.com/hrydgard/ppsspp/wiki/How-to-keep-a-pull-request-up-to-date)
 * [i18n translation pointer names](https://github.com/hrydgard/ppsspp/wiki/i18n-translation-pointer-names)
 * [How to find JIT bugs, the easy way](https://github.com/hrydgard/ppsspp/wiki/How-to-find-JIT-bugs,-the-easy-way)
-
+* [How to debug crashes on Android using addr2line](https://github.com/hrydgard/ppsspp/wiki/How-to-debug-crashes-on-Android-using-addr2line)
