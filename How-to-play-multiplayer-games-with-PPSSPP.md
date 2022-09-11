@@ -71,7 +71,7 @@ _**Note:** For safety reason it's best to Disable UPnP when you're playing over 
          _Make sure "ignore gamepads when not focused" is enabled on one or both instances of PPSSPP on the Controls settings._  
 
 ### Multiplayer With A Public Server on the Internet
-_**Note:** Needs Wi-Fi/Ethernet connection to work, might not work over a mobile connection._  
+_**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding feature(ie. UPnP, DMZ, etc), might not work over a mobile connection or connection behind NAT as most of them doesn't support port-forwarding._  
 1. Go to networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Press on "Toggle List" and either choose one of public AdhocServer like "socom.cc" or "myneighborsushicat.com" (all players need to use the same address).
