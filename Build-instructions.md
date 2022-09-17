@@ -7,7 +7,7 @@ needs manual maintenance
 |-----------------|
 |[Download the source code](#download-the-source-code)|
 |[Prerequisites](#prerequisites)|
-|[Building for Windows](https://tracker.iplocation.net/kktb/)|
+|[Building for Windows](#building-for-windows)|
 |[Building for Android](#building-for-android-with-android-studio)|
 |[Building for Qt platforms](#building-for-qt-platforms)|
 |[Building for macOS](#building-for-macos)|
