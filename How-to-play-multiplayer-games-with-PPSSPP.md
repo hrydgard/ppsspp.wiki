@@ -194,5 +194,4 @@ _**Note:** You could also see the ports on your router page if you use UPnP.
 * [PPSSPP Buildbot](https://buildbot.orphis.net/ppsspp/)
 * [PPSSPP Discord Server](https://discord.com/invite/5NJB6dD)   
 * [HunsterVerse](https://hunstermonter.net/index.php)
-* [Compatibility List](https://docs.google.com/spreadsheets/d/1FTPprUvf551f0aoSpQcmb_qfPP6Ef09ePraXsLbIIx4/edit#gid=0) (work in progress).
 * [Video Tutorial by Zakilj3](https://www.youtube.com/watch?v=H8uTB93aoBU).
