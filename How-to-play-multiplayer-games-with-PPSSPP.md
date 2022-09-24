@@ -118,6 +118,9 @@ _**Note:** Options set to "PSP compatibility" meant to be used to play with real
 ![QQ截图20210215000641](https://user-images.githubusercontent.com/5364709/107881974-d0a4d780-6f21-11eb-9e8c-f6bd9d207105.png)
 </details>  
 
+* In Graphics options:
+   * **Hardware Transform** (Disabling this might cause significant performance impact, thus causing multiplayer issue on games like Fate Unlimited Codes).  
+
 ### Red/Orange Error Messages on Screen
 _**Note:** You need check "Tools -> Developer tools -> Show on-screen messages" to display the following error messages._
 <details>
