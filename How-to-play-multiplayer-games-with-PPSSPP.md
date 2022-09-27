@@ -173,6 +173,7 @@ _(**AM** stands for AdhocMatching, and **GM** stands for GameMode, both use conn
   * _If you're on Wifi, the signal might be unstable, thus can cause data packet to be lost._  
   * _If you're using wired connection to the router, check your wiring._  
   * _The router might also be too busy to process UPnP request, thus getting timed out, in this case try rebooting your router._  
+  * _The router might be using an old version of UPnP and doesn't recognize UPnP request from newer version, thus ignored/dropped, in this case try updating your router's firmware (be careful not to brick your router when updating firmware)._  
 
 
 ### How To Find Out If A Player Have Blocked Ports Or Not?
