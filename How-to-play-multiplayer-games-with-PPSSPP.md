@@ -16,7 +16,7 @@ _**Note:** For safety reason it's best to Disable UPnP when you're playing over 
 1. [Multiplayer With Multiple Devices on LAN/VPN](#multiplayer-with-multiple-devices-on-lanvpn)
 2. [Multiplayer With Multiple Instances (PC/Mac only)](#multiplayer-with-multiple-instances-pcmac-only)
 3. [Multiplayer With A Public Server on the Internet](#multiplayer-with-a-public-server-on-the-internet)
-4. [Multiplayer With PSP/Vita Consoles](#multiplayer-with-psp-consoles)
+4. [Multiplayer With PSP/Vita Consoles](https://github.com/hrydgard/ppsspp/wiki/How-to-play-multiplayer-games-with-PPSSPP#multiplayer-with-pspvita-consoles)
 5. [Options That May Affect Multiplayer](#options-that-may-affect-multiplayer)
 6. [Red/Orange Error Messages on Screen](#redorange-error-messages-on-screen)
 7. [How To Find Out If A Player Have Blocked Ports Or Not?](#how-to-find-out-if-a-player-have-blocked-ports-or-not)
