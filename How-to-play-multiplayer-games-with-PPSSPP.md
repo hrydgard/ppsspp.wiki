@@ -16,11 +16,12 @@ _**Note:** For safety reason it's best to Disable UPnP when you're playing over 
 1. [Multiplayer With Multiple Devices on LAN/VPN](#multiplayer-with-multiple-devices-on-lanvpn)
 2. [Multiplayer With Multiple Instances (PC/Mac only)](#multiplayer-with-multiple-instances-pcmac-only)
 3. [Multiplayer With A Public Server on the Internet](#multiplayer-with-a-public-server-on-the-internet)
-4. [Options That May Affect Multiplayer](#options-that-may-affect-multiplayer)
-5. [Red/Orange Error Messages on Screen](#redorange-error-messages-on-screen)
-6. [How To Find Out If A Player Have Blocked Ports Or Not?](#how-to-find-out-if-a-player-have-blocked-ports-or-not)
-7. [How To Find Out What Ports The Game Uses?](#how-to-find-out-what-ports-the-game-uses)
-5. [Important Links](#important-links)  
+4. [Multiplayer With PSP/Vita Consoles](#multiplayer-with-psp-consoles)
+5. [Options That May Affect Multiplayer](#options-that-may-affect-multiplayer)
+6. [Red/Orange Error Messages on Screen](#redorange-error-messages-on-screen)
+7. [How To Find Out If A Player Have Blocked Ports Or Not?](#how-to-find-out-if-a-player-have-blocked-ports-or-not)
+8. [How To Find Out What Ports The Game Uses?](#how-to-find-out-what-ports-the-game-uses)
+9. [Important Links](#important-links)  
 ---
 
 ### Multiplayer With Multiple Devices on LAN/VPN
@@ -88,6 +89,13 @@ _**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding featur
 ![QQ截图20210214235245](https://media.discordapp.net/attachments/943977690548043878/944781267692560465/1.png)
 ![QQ截图20210215003119](https://user-images.githubusercontent.com/5364709/107882606-3e9ece00-6f25-11eb-8831-ec51de40cdff.png)
 </details>  
+### Multiplayer With PSP/Vita Consoles
+The PSP/Vita will need to use the Pro Online plugin.
+For further instructions you can look at the following places here:
+https://www.reddit.com/r/PSP/wiki/pro_online/
+https://www.youtube.com/watch?v=hn-hHnYyTuQ
+https://www.youtube.com/watch?v=lduiLSSlSTo
+https://youtu.be/d62ZMRQXYUM
 
 ### Options That May Affect Multiplayer
 _**Note:** Options set to "PSP compatibility" meant to be used to play with real PSP_  
