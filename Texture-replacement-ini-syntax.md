@@ -129,8 +129,6 @@ Mipmapping will make the game load a little slower, but usually look better.  So
 ## More info
 
 See [#8715](https://github.com/hrydgard/ppsspp/pull/8715), [#8792](https://github.com/hrydgard/ppsspp/pull/8792), [#4630](https://github.com/hrydgard/ppsspp/issues/4630), and [#9668](https://github.com/hrydgard/ppsspp/pull/9668).
-
-
 000000003d3f1ac100000000=bcards.png
 00000000ca2c476500000000=bcards63.png
 00000000de596ebb00000000=bladehd.png
@@ -179,3 +177,4 @@ See [#8715](https://github.com/hrydgard/ppsspp/pull/8715), [#8792](https://githu
 0000000035c3a36800000000=ddia6.png
 00000000d593b6a400000000=ddia7.png
 000000001315893500000000=ddia8.png
+
