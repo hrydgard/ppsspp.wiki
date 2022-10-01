@@ -88,7 +88,8 @@ _**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding featur
 
 ![QQ截图20210214235245](https://media.discordapp.net/attachments/943977690548043878/944781267692560465/1.png)
 ![QQ截图20210215003119](https://user-images.githubusercontent.com/5364709/107882606-3e9ece00-6f25-11eb-8831-ec51de40cdff.png)
-</details>  
+</details>
+  
 ### Multiplayer With PSP/Vita Consoles
 The PSP/Vita will need to use the Pro Online plugin.
 For further instructions you can look at the following places here:
