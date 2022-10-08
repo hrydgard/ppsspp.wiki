@@ -59,7 +59,7 @@ First, install Python 3.
 
 Open the solution and just build, it'll work. You may just need
 to set up a path or two to the Windows SDK (which includes the DX SDK)
-nowadays. A step-by-step compiling guide can be found [here](http://forums.ppsspp.org/showthread.php?tid=5231).
+nowadays. A step-by-step compiling guide can be found [here](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip).
 
 ### Building for Android with Android Studio
 
