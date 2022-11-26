@@ -87,23 +87,21 @@ You need to have the Command Line Tools installed (XCode is not needed):
 Use [Homebrew](https://brew.sh/) to install the required dependencies:
 
     brew upgrade
-    brew install sdl2 cmake libzip qt5 snappy
+    brew install sdl2 cmake
 
 Then build using:
 
-    ./b.sh --qtbrew
-
-Or, for Macs with Apple Silicon:
-
-    CMAKE_ARGS="-DCMAKE_OSX_ARCHITECTURES=arm64; -DUSE_SYSTEM_LIBPNG=OFF" ./b.sh
-
-Or just 
-
     ./b.sh
 
-for the SDL build. The latter you can then run like this:
+for the SDL build. You can then run it like this, for convenience:
 
     build/PPSSPPSDL.app/Contents/MacOS/PPSSPPSDL
+
+Or if you want to try the experimental (and largely unmaintained) Qt build, try:
+
+    ./b.sh --qtbrew
+
+Unfortunately, the Qt build doesn't work with Vulkan yet.
 
 ### Building with CMake (Other platforms, e.g. Linux)
 
