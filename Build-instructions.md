@@ -99,6 +99,7 @@ for the SDL build. You can then run it like this, for convenience:
 
 Or if you want to try the experimental (and largely unmaintained) Qt build, try:
 
+    brew install qt5
     ./b.sh --qtbrew
 
 Unfortunately, the Qt build doesn't work with Vulkan yet.
