@@ -25,12 +25,12 @@ _**Note:** For safety reason it's best to Disable UPnP when you're playing over 
 ---
 
 ### Multiplayer With Multiple Devices on LAN/VPN
+_**Note:** When entering IP address manually, make sure you don't have leading zero (ie. 192.168.001.01 instead of 192.168.1.1) as it could cause an issue on some platforms._
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
 3. Steps for the one hosting the game , there is only 1 host for a certain game.
    * 3.1 Press on "Toggle List" and find your private IP address (should look like either 10.X.X.X Or 192.168.X.X Or 172.16.X.X) .  <br>
-         _**Note:** Do Not use "localhost" when playing with players on a different devices, "localhost" should only be used for multiple instances on one device._  
-         _**Note2:** When entering IP address manually, make sure you don't have leading zero (ie. 192.168.001.01) as it could cause issue on some platform._
+         _**Note:** Do Not use "localhost" when playing with players on a different devices, "localhost" should only be used for multiple instances on one device._
    * 3.2 Press on "Enable built-in PRO ad hoc server" .
    * 3.3 Go to the game you wanna play and be in a lobby or press on "host a game" (or a similar option) until you see the message "Network Initialized".
 <details>
