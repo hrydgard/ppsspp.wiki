@@ -12,7 +12,7 @@ needs manual maintenance
 |[Building for Qt platforms](#building-for-qt-platforms)|
 |[Building for macOS](#building-for-macos)|
 |[Building with CMake (Other platforms, e.g. Linux)](#building-with-cmake-other-platforms-eg-linux)|
-|[Building for iOS](#building-for-ios-serenas-method)|
+|[Building for iOS](#building-for-ios)|
 |[Building for Raspberry Pi OS 64 Bit](#building-for-raspberry-pi-os-64-bit)|
 |[Building for Raspbian](#building-for-raspbian)|
 |[Building with Clang 3.4 (Linux)](#building-with-clang-34-linux)|
@@ -130,57 +130,47 @@ When using Intel integrated Graphics and Ubuntu 20.04 or newer you have to launc
 
     MESA_LOADER_DRIVER_OVERRIDE=i965 ./build/PPSSPPSDL
 
-### Building for iOS (Serena's method):
-(Most up to date as of 2022)
+### Building for iOS
 
-1) Make sure you have Xcode installed and that Xcode is in your /Applications folder
-2) Run `cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=OS -DCMAKE_IOS_SDK_ROOT=/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk -H. -Bbuild.ios -GXcode`
-3) Open the Xcodeproj in `./build.ios/PPSSPP.xcodeproj`
-4) In Xcode, press on the xcodeproj, then highlight all the targets, change the archetiture from arm64 and arm7 to just arm64, and set the deployment target from iOS 6 to something higher (as Xcode doesn't support iOS 6 anymore), as seen in the video
-5) Choose `PPSSPP` in the top bar and press Build or Run
-6) PPSPP will now compile!
+## Method 1 (Xcode)
 
+The first method to build PPSSPP is by Xcode, which is recommended (Especially if you're debugging).
 
-### Building for iOS (mariolopjr's method)
+### Step 1, Generating the xcodeproj (Real device)
+When compiling a .app for a real device rather than the iOS Simulator, run the following command:
 
-From https://github.com/hrydgard/ppsspp/issues/11905:
+`cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=OS -H. -Bbuild.ios -GXcode`
 
-1. Follow PPSSPP cloning instructions
-2. Download Xcode 9.4.1 from https://developer.apple.com/download/more/, extract from .xip file, rename to Xcode-9.4.1, and copy to Applications
-3. Run the following command (instead of the one from the wiki):
-`cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=OS -DCMAKE_IOS_SDK_ROOT=/Applications/Xcode-9.4.1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS11.4.sdk -H. -Bbuild.ios -GXcode`
-4. Navigate to build.ios, open PPSSPP.xcodeproj in Xcode-9.4.1, set the signing stuff, and then build the app
-5. Install the .app as necessary, or navigate to the built .app, create Payload folder and move .app into it, and create an ipa using the following command `zip -r9 PPSSPP.ipa Payload/PPSSPP.app`, and use Cydia Impactor to install.
+### Step 1, Generating the xcodeproj (iOS Simulator)
 
-You should have an updated PPSSPP version, built on iOS 11 SDK (that should help with crashes)!
+If you're building for the iOS Simulator, run this command instead (DISCARD IF YOU ARE BUILDING FOR A REAL DEVICE)
 
+`cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=SIMULATOR -H. -Bbuild.ios -GXcode`
 
-### Building for iOS (CMake)
+the xcodeproj will be generated in `build.ios/PPSSPP.xcodeproj`.
+
+### Step 2, Changing signing status
+
+Open the Xcode project generated in `build.ios/PPSSPP.xcodeproj`, tap on the 'PPSSPP' in the corner next to the blue icon, search for the 'PPSSPP' target, and change the signing account to your own & change the bundle ID to something random, video demonstration [here](https://media.discordapp.net/attachments/851092888489033748/1066797264225443930/Screen_Recording_2023-01-22_at_10.05.24_PM.mov).
+
+### Step 3, Building
+The final step is to actually build the app, to do this in the Xcode GUI, select the `PPSSPP` scheme from the top left (see image), then press cmd+b to build the app, or cmd+r to run the app and debug it if you're running in the simulator or have a real device.
+
+<img width="814" alt="Screenshot 2023-01-22 at 10 23 43 PM" src="https://user-images.githubusercontent.com/48022799/213935940-c3babf43-27fb-4fc9-b62a-7c70fb8c484a.png">
+
+### Step 4, Getting the built .app
+
+To get the actual .app built, look for the 'Products' Folder in the sidebar:
+
+<img width="571" alt="Screenshot 2023-01-22 at 10 32 38 PM" src="https://user-images.githubusercontent.com/48022799/213936356-e69384df-7dfa-4faf-bf10-0f984634b68d.png">
+
+## Method 2 (CommandLine)
 
 Run the script:
 
     ./b.sh --ios
 
-Then open the generated project in Xcode using:
-    open *.xcodeproj
-Or use the command line:
-    xcodebuild -configuration Release
-
-Alternate method which seems to work better:
-
-    cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=OS -H. -Bbuild.ios -GXcode
-    cd build.ios
-    open PPSSPP.xcodeproj
-
-For running in simulator: ```cmake -DCMAKE_TOOLCHAIN_FILE=./cmake/Toolchains/ios.cmake -DIOS_PLATFORM=SIMULATOR -H. -Bbuild.ios -GXcode```
-
-Then go to the target, and set developer profile as iOS developer. Go to the General tab of the target and check the box to automatically manage signing. After that, things should work. 
-
-The PPSSPP.app bundle will be in /path/to/ppsspp/build-ios/Release-iphoneos/PPSSPP.app. You may then scp or afc it to /Applications/ and launch PPSSPP.
-
-If this is your first time installing PPSSPP to your iOS device, you may need to run `uicache` as mobile in a terminal session to rebuild the SpringBoard UICache, or simply reboot.
-
-See https://github.com/hrydgard/ppsspp/issues/5441 and https://github.com/hrydgard/ppsspp/issues/7880 for some troubleshooting information.
+This will build a .app located in `build-ios/PPSSPP.app`.
 
 ### Building for Raspberry Pi OS 64 Bit
 
