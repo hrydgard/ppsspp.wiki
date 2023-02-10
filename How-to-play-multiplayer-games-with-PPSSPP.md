@@ -202,7 +202,7 @@ _**Note:** You could also see the ports on your router page if you use UPnP.
 1. Go to Tools -> Developer Tools -> Logging Channels and put SCENET to Info
 2. Go to Debug -> Log console option by using PPSSPP taskbar (If on Linux the log would appear from launching PPSSPP using the terminal).
 3. When you connect to adhoc in-game and than connect to other players you could see the ports that the game uses on the log console.
-  Dont forget to also subtract the Port Offset from the port you see there for getting the original port.  
+  Dont forget to also add/subtract the Port Offset from the port you see there for getting the original port.  
 
 ### Important Links
 * [PPSSPP Ad-Hoc Forums](https://forums.ppsspp.org/forumdisplay.php?fid=34)
