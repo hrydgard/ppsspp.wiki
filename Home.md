@@ -1,5 +1,7 @@
 Welcome to the ppsspp wiki!
 
+Also check out the new [documentation section on ppsspp.org](https://www.ppsspp.org/docs/intro/)! 
+
 * [Build instructions](https://github.com/hrydgard/ppsspp/wiki/Build-instructions)
 * [How to report an issue properly](https://github.com/hrydgard/ppsspp/wiki/How-to-report-an-issue-properly)
 * [How to bisect to find what broke a game](https://github.com/hrydgard/ppsspp/wiki/How-to-bisect-to-find-what-broke-a-game)
