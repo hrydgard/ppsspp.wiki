@@ -108,7 +108,7 @@ _**Note:** Options set to "PSP compatibility" meant to be used to play with real
      After changing Port Offset, you may need to restart the game for the changes to take effect.
    * **Minimum Timeout** (can be used to prevent disconnection when your ping is too high, only affect games that uses blocking sockets)
    * **TCP No Delay** (faster response on TCP/PTP connection, also helps with input delay/lag) - This option may be removed and always enabled in the future.
-   * **Forced First Connect** (forcing blocking behavior on the first attempt to connect to get connected faster) - as some games may waited for a few seconds before attempting to connect again.
+   * **Forced First Connect** (forcing blocking behavior on the first attempt to connect to get connected faster) - might helped getting connected faster on games that waited for a few seconds before attempting to connect again (ie. Gundam games), in case the remote side wasn't ready to accept connection before.
 <details>
 <summary>Click to view the screenshot</summary>
 
