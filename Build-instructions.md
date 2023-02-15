@@ -9,6 +9,7 @@ needs manual maintenance
 |[Prerequisites](#prerequisites)|
 |[Building for Windows](#building-for-windows)|
 |[Building for Android](#building-for-android-with-android-studio)|
+|[Building for Libretro-Android](#building-for-libretro-android-with-ndk)|
 |[Building for Qt platforms](#building-for-qt-platforms)|
 |[Building for macOS](#building-for-macos)|
 |[Building with CMake (Other platforms, e.g. Linux)](#building-with-cmake-other-platforms-eg-linux)|
@@ -64,6 +65,13 @@ nowadays. A step-by-step compiling guide can be found [here](http://forums.ppssp
 ### Building for Android with Android Studio
 
 Open the PPSSPP folder as a project in Android Studio. Change the build variant to "normalOptimized" and build and run. Everything should work, provided you have installed the NDK and CMake properly through the SDK manager. 
+
+### Building for Libretro-Android with NDK
+you must build in linux, not support windows.  ubuntu is tested.
+1. install NDK 21e, and execute command "export NDK= your ndk dir"
+2. goto /libretro/jni
+3. execute $NDK/ndk-build -b
+4. you can find .so file in /libretro/libs 
 
 ### Building for Qt platforms
 
