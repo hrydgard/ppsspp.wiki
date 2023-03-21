@@ -93,6 +93,7 @@ _**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding featur
   
 ### Multiplayer With PSP/Vita Consoles
 The PSP/Vita will need to use the Pro Online plugin.
+Furthermore, the Port Offset on PPSSPP needs to be 0.
 For further instructions you can look at the following places here:
 * https://www.reddit.com/r/PSP/wiki/pro_online/
 * https://www.youtube.com/watch?v=hn-hHnYyTuQ
