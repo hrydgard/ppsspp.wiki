@@ -1,2 +1,0 @@
-[Sound]
-AudioBackend = 1
