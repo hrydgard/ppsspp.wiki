@@ -9,6 +9,7 @@
  
 **Make sure PPSSPP is not blocked by firewall or other network security program(ie. built-in network security from AntiVirus), running PPSSPP as administrator/sudo might work too.**  
 _**Note:** For safety reason it's best to Disable UPnP when you're playing over LAN/VPN/LocalHost as they don't need port-forwarding feature._   
+_**Note2:** If PPSSPP was crashing while playing games using UPnP, please run PPSSPP again (run any game) and close down PPSSPP properly, so PPSSPP can close all the ports opened by PPSSPP (including ports from previous crashing sessions) properly._   
 **If you still have issues please report them [here](https://github.com/hrydgard/ppsspp/issues), or ask them at discord server.**  
 
 ---
