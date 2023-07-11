@@ -97,7 +97,7 @@ The PSP/Vita will need to use the Pro Online plugin.
 Furthermore, the Port Offset on PPSSPP needs to be 0.
 For further instructions you can look at the following places here:
 * https://www.reddit.com/r/PSP/wiki/pro_online/
-* https://www.youtube.com/watch?v=hn-hHnYyTuQ
+* https://youtu.be/JvC4BhxwimU
 * https://www.youtube.com/watch?v=lduiLSSlSTo
 * https://youtu.be/d62ZMRQXYUM
 
