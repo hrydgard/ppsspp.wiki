@@ -82,7 +82,7 @@ A Qt-based frontend is available in the Qt/ dir.
 
 For building the package via command-line, you will need to
 ensure Qt5 is installed for your target platform
-(on Linux: Development libraries are `qt5-qmake qtsystems5-dev qtmultimedia5-dev qttools5-dev-tools libqt5opengl5-dev` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
+(on Linux: Development libraries are `qt5-qmake qtsystems5-dev qtmultimedia5-dev qttools5-dev-tools libqt5opengl5-dev libcurl4-openssl-dev` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
 
     ./b.sh --qt
 
@@ -115,7 +115,7 @@ Unfortunately, the Qt build doesn't work with Vulkan yet.
 ### Building with CMake (Other platforms, e.g. Linux)
 
 For Ubuntu (and possibly other distros) make sure to run 
-```sudo apt install libgl1-mesa-dev libsdl2-dev```.
+```sudo apt install libgl1-mesa-dev libsdl2-dev libcurl4-openssl-dev```.
 
 PPSSPP currently uses CMake on platforms that do not have Qt installed
 and wish to target SDL or native (iOS/Android/Blackberry) frontends.
