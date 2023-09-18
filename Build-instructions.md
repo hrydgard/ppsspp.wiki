@@ -42,7 +42,7 @@ First, install Python 3.
 **Supported Platforms**
 * **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher. NOTE: It is necessary to install the Visual Studio component "Windows XP support for C++", can be found under "Individual Components" to the right in the Visual Studio installer.
 * **Linux ::** clang/gcc/g++.  
-  - Debian/Ubuntu ```sudo apt install build-essential cmake libgl1-mesa-dev libsdl2-dev libsdl2-ttf-dev libvulkan-dev```
+  - Debian/Ubuntu ```sudo apt install build-essential cmake libgl1-mesa-dev libsdl2-dev libsdl2-ttf-dev libfontconfig1-dev libvulkan-dev```
   - Fedora/RHEL ```sudo dnf group install "Development Tools" ``` 
 * **Mac OS X ::** Command Line Tools (`xcode-select --install`). You will also need [Homebrew](http://brew.sh/) installed with the `sdl2`, `cmake`, `libzip` and `snappy` packages (`brew install sdl2 cmake libzip qt5 snappy`).
 * **Android ::** You should have the latest Android Studio installed. From the SDK manager within, install CMake and NDK.
@@ -115,7 +115,7 @@ Unfortunately, the Qt build doesn't work with Vulkan yet.
 ### Building with CMake (Other platforms, e.g. Linux)
 
 For Ubuntu (and possibly other distros) make sure to run 
-```sudo apt install libgl1-mesa-dev libsdl2-dev libsdl2-ttf-dev libcurl4-openssl-dev```.
+```sudo apt install libgl1-mesa-dev libsdl2-dev libsdl2-ttf-dev libfontconfig1-dev libcurl4-openssl-dev```.
 
 PPSSPP currently uses CMake on platforms that do not have Qt installed
 and wish to target SDL or native (iOS/Android/Blackberry) frontends.
@@ -182,7 +182,7 @@ This will build a .app located in `build-ios/PPSSPP.app`.
 
 ### Building for Raspberry Pi OS 64 Bit
 
-1. Install prerequisites: ```sudo apt install clang cmake libgl1-mesa-dev libsdl2-dev libsdl2-ttf-dev libvulkan-dev```
+1. Install prerequisites: ```sudo apt install clang cmake libgl1-mesa-dev libsdl2-dev libsdl2-ttf-dev libfontconfig1-dev libvulkan-dev```
 
 2. Change the compiler from GCC to Clang `sudo update-alternatives --config cc` and `sudo update-alternatives --config c++`
 
