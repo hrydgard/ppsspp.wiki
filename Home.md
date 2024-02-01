@@ -12,3 +12,4 @@ Also check out the new [documentation section on ppsspp.org](https://www.ppsspp.
 * [i18n translation pointer names](https://github.com/hrydgard/ppsspp/wiki/i18n-translation-pointer-names)
 * [How to find JIT bugs, the easy way](https://github.com/hrydgard/ppsspp/wiki/How-to-find-JIT-bugs,-the-easy-way)
 * [How to debug crashes on Android using addr2line](https://github.com/hrydgard/ppsspp/wiki/How-to-debug-crashes-on-Android-using-addr2line)
+* [How to use the Vulkan validation layers on Android](https://github.com/hrydgard/ppsspp/wiki/How-to-use-the-Vulkan-validation-layers-on-Android)
