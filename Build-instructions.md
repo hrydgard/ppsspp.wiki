@@ -64,7 +64,7 @@ nowadays. A step-by-step compiling guide can be found [here](http://forums.ppssp
 
 ### Building for Android with Android Studio
 
-Open the PPSSPP folder as a project in Android Studio. Change the build variant to "normalOptimized" and build and run. Everything should work, provided you have installed the NDK and CMake properly through the SDK manager. 
+Open the PPSSPP folder as a project in Android Studio (IMPORTANT: Just use File->Open... and pick the folder. Do not use the Import button). Change the build variant to "normalOptimized" in the Build Variant panel, and run on your device. Everything should work, provided you have installed the NDK and CMake properly through the SDK manager. 
 
 ### Building for Libretro-Android with NDK
 you must build in linux, not support windows.  ubuntu is tested.
