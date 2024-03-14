@@ -175,7 +175,7 @@ or running `net stop hns && net start hns` might fix this issue too._
 _(**AM** stands for AdhocMatching, and **GM** stands for GameMode, both use connection-less protocol and supposed to use the same port for sending and receiving data)._  
 _**Note:** If you are seeing this message it means you are not the one who have the problem, but the player who send data to you have an issue (ie. they might be behind NAT)._  
 
-* **"Unable to find UPnP device"**: UPnP is not enabled on your router or your router doesn't support UPnP feature.
+* **"Unable to find UPnP device"**: UPnP is not enabled on your router or your router doesn't support UPnP feature, or it took a longer time to detects your router (we use 2 seconds timeout on UPnP).
 <details>
 <summary>Click to view the screenshot</summary>
 
