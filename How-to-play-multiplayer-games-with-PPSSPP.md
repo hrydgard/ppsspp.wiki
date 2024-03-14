@@ -81,7 +81,7 @@ _**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding featur
 
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled, also needs UPnP to be enabled on your router or alternatively enable DMZ (UPnP is more preferred than DMZ for security reason).  
    _**Note:** You will need port-forwarding feature like UPnP or DMZ to play over a public AdhocServer, and multiple devices having the same public IP (ie. same internet connection) can't play together over a public AdhocServer, also your ISP can block some ports which makes port-forwarding not working properly._  
-   _**Note2:** "UPnP use original port" should only be used when playing with non-PPSSPP emulators (those that have no Port Offset/Shifting feature) or a real PSP, and not all games will works with this option, especially games that use ports for well known internet services (ie. web servers, email server, etc)_  
+   _**Note2:** "UPnP use original port" should only be used when playing with non-PPSSPP emulators (those that have no Port Offset/Shifting feature) or a real PSP, and not all games will works with this option, especially games that use ports for well known internet services (ie. web servers, email server, etc).  Also, some routers might not allows mapping a different port for internal and external IP (required for this option to work)._  
        _**Before using "UPnP use original port" make sure you can play over the internet using Port Offset = 0 on PC/Mac/Linux (may need sudo/admin privileges), otherwise "UPnP use original port" won't work either.**_  
 
 **Optional :** Enable network chat for talking with other players.
