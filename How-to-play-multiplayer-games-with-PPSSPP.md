@@ -171,7 +171,7 @@ or running `net stop hns && net start hns` might fix this issue too._
 ![Screenshot_20210215-133348](https://user-images.githubusercontent.com/5364709/107909171-9b849d80-6f92-11eb-8298-bc31d11d001a.png)
 </details>
 
-* **"AM/GM: Data from Unknown Port"**: The sender port was remapped to a different (random) port by the router/hotspot/ISP(ie. the sender is behind NAT), PPSSPP will keep track of the new port for further communication. However, if you're still getting communication issue because of this unknown port (as any arbitrary ports used by the game might be remapped too), try switching side of who hosted the game and who joined, or try changing the Port Offset value.  
+* **"AM/GM: Data from Unknown Port"**: The sender port was remapped to a different (random unique) port by the router/hotspot/ISP(ie. the sender is behind NAT), PPSSPP will keep track of the new port for further communication. However, if you're still getting communication issue because of this unknown port (as any arbitrary ports used by the game might be remapped too), try switching side of who hosted the game and who joined, or try changing the Port Offset value.  
 _(**AM** stands for AdhocMatching, and **GM** stands for GameMode, both use connection-less protocol and supposed to use the same port for sending and receiving data)._  
 _**Note:** If you are seeing this message it means you are not the one who have the problem, but the player who send data to you have an issue (ie. they might be behind NAT)._  
 
