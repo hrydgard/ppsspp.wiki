@@ -6,7 +6,7 @@ Tip: if you're not seeing anything at all with certain settings or a backend, cr
 
 ## Method #1: In-app developer menu
 
-NOTE: This will store the file in your memstick directory. If you don't know how to get it out of there, use method #2.
+NOTE: This only works in recent versions of PPSSPP. It will store the file in your memstick directory. If you don't know how to get it out of there, use method #2.
 
 If you haven't already done this, enable the in-game developer menu:
 
