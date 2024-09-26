@@ -2,9 +2,19 @@ Frame dumps are very useful for graphics debugging. They consist of a complete l
 
 Tip: if you're not seeing anything at all with certain settings or a backend, create the frame dump while you can see those things.  This way you will create a correct frame dump that can be used to troubleshoot the settings.
 
-In PPSSPP 1.7.0 and higher, it's possible to create frame dumps on all platforms, including Android.
+## Method #1: In-app developer menu
 
-Here's how you do it:
+If you haven't already done this, enable the in-game developer menu:
+
+* Settings->Tools->Developer Tools: Check "Show developer menu"
+
+To grab a frame dump:
+
+* Dev-menu -> "Create frame dump"
+
+On desktop platforms, it will highlight the new file in the file manager. On mobile platform, it will display the path to the new file.
+
+## Method 2: The web debugger
 
 1. In PPSSPP's settings, select Tools -> Developer Tools and enable "Allow remote debugger".
 2. Start your game, play to the place where you have a graphical problem.
@@ -17,6 +27,8 @@ Here's how you do it:
 You can visit the debugger URL from a different device, as long as it's connected to the same network.
 
 ---
+
+## Method 3 (Windows-only): The GE debugger
 
 Here's the alternate method that works only on Windows, but also works on PPSSPP 1.5.x and 1.6.x:
 
