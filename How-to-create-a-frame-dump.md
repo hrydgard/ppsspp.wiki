@@ -2,7 +2,11 @@ Frame dumps are very useful for graphics debugging. They consist of a complete l
 
 Tip: if you're not seeing anything at all with certain settings or a backend, create the frame dump while you can see those things.  This way you will create a correct frame dump that can be used to troubleshoot the settings.
 
+---
+
 ## Method #1: In-app developer menu
+
+NOTE: This will store the file in your memstick directory. If you don't know how to get it out of there, use method #2.
 
 If you haven't already done this, enable the in-game developer menu:
 
@@ -25,8 +29,6 @@ On desktop platforms, it will highlight the new file in the file manager. On mob
 7. Take this file and upload it or email it or whatever. To attach it to a github issue, just zip it up and drag it into the post.
 
 You can visit the debugger URL from a different device, as long as it's connected to the same network.
-
----
 
 ## Method 3 (Windows-only): The GE debugger
 
