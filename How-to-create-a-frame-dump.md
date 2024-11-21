@@ -22,7 +22,7 @@ On desktop platforms, it will highlight the new file in the file manager. On mob
 
 1. In PPSSPP's settings, select Tools -> Developer Tools and enable "Allow remote debugger".
 2. Start your game, play to the place where you have a graphical problem.
-3. Visit this page: http://ppsspp-debugger.unknownbrackets.org/gpu (in PPSSPP 1.8.0 and lower, you may need to use Firebox\Edge.)
+3. Visit this page: http://ppsspp-debugger.unknownbrackets.org/gpu (in PPSSPP 1.8.0 and lower, you may need to use Firebox\Edge.). Also, make sure you didn't get redirected to the https:// protocol, it really needs to be http://
 4. Press Record.
 5. If you're using Android or iOS, you may need to switch back to PPSSPP for it to finish recording.
 6. The frame dump should automatically download.
