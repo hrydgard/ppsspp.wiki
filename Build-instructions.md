@@ -8,6 +8,7 @@ needs manual maintenance
 |[Download the source code](#download-the-source-code)|
 |[Prerequisites](#prerequisites)|
 |[Building for Windows](#building-for-windows)|
+|[Building for Windows with MSYS2](#building-for-windows-with-msys2)|
 |[Building for Android](#building-for-android-with-android-studio)|
 |[Building for Libretro-Android](#building-for-libretro-android-with-ndk)|
 |[Building for Qt platforms](#building-for-qt-platforms)|
@@ -221,6 +222,90 @@ You can also put these command into `.bashrc` file to make it as a default compi
     "http://www.ppsspp.org/development.html"
 [qt-creator]: <http://qt-project.org/downloads>
     "http://qt-project.org/downloads"
+
+### Building for Windows with MSYS2
+
+Download and install [MSYS2](https://www.msys2.org/). Read the extensive documentation especially https://www.msys2.org/docs/environments/. Install ucrt64 for GCC or clang64 for Clang.
+
+First install `pacboy`.
+```
+pacman -S pactoys
+```
+
+Start `ucrt64` or `clang64` then install GCC in ucrt64
+```
+pacboy sync gcc
+```
+or Clang in clang64
+```
+pacboy sync clang
+```
+
+Install CMake, Ninja, FFMPEG
+```
+pacboy sync cmake ninja ffmpeg
+```
+
+Start your favorite shell in your favorite terminal. I use `cmd` in Windows Terminal.
+
+Add the `bin` directory to `PATH`.
+```
+set path=C:\msys64\clang64\bin;%path%
+```
+
+or
+```
+set path=C:\msys64\ucrt64\bin;%path%
+```
+
+#### Configure
+Run CMake
+```
+cmake --preset clang-debug -S c:\src\ppsspp -B build-ppsspp-clang
+```
+
+or
+```
+cmake --preset gcc-debug -S c:\src\ppsspp -B build-ppsspp-gcc
+```
+
+If you want to change some CMake options create a `CMakeUserPresets.json` or set the options on the command line. See https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html
+
+Example of a `CMakeUserPresets.json`
+```json
+{
+	"version": 2,
+	"configurePresets": [
+		{
+			"name": "gcc-debug-user",
+			"inherits": "gcc-debug",
+			"binaryDir": "E:\\build-ppsspp-gcc-debug",
+			"environment": {
+				"CCACHE_DIR": "E:\\ccache"
+			},
+			"cacheVariables": {
+				"CMAKE_BUILD_TYPE": "RelWithDebInfo",
+				"CMAKE_CXX_FLAGS": "-D_GLIBCXX_ASSERTIONS",
+				"USE_FFMPEG": "ON"
+			}
+		}
+	]
+}
+```
+
+#### Build
+
+In the binary directory
+```
+cmake --build .
+```
+or simply
+```
+ninja
+```
+
+#### Run
+In order to run PPSSPP you either need to add `C:\msys64\clang64\bin` or `C:\msys64\ucrt64\bin` to the path (easy) or copy all the dependencies recursively to the executable directory (hard).
 
 ### Packaging
 
