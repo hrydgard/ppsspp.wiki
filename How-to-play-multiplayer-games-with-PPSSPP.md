@@ -81,7 +81,7 @@ _**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding featur
 
 4. Make sure "Enable UPnP (need a few seconds to detect)" is enabled, also needs UPnP to be enabled on your router or alternatively enable DMZ (UPnP is more preferred than DMZ for security reason).  
    _**Note:** You will need port-forwarding feature like UPnP or DMZ to play over a public AdhocServer, and multiple devices having the same public IP (ie. same internet connection) can't play together over a public AdhocServer, also your ISP can block some ports which makes port-forwarding not working properly._  
-   _**Note2:** "UPnP use original port" should only be used when playing with non-PPSSPP emulators (those that have no Port Offset/Shifting feature) or a real PSP, and not all games will works with this option, especially games that use ports for well known internet services (ie. web servers, email server, etc).  Also, some routers might not allows mapping a different port for internal and external IP (required for this option to work)._  
+   _**Note2:** "UPnP use original port" should only be used when playing with non-PPSSPP emulators (those that have no Port Offset/Shifting feature), and not all games will works with this option, especially games that use ports for well known internet services (ie. web servers, email server, etc).  Also, some routers might not allows mapping a different port for internal and external IP (required for this option to work)._
        _**Before using "UPnP use original port" make sure you can play over the internet using Port Offset = 0 on PC/Mac/Linux (may need sudo/admin privileges), otherwise "UPnP use original port" won't work either.**_  
 
 **Optional :** Enable network chat for talking with other players.
@@ -94,17 +94,23 @@ _**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding featur
   
 ### Multiplayer With PSP/Vita Consoles
 The PSP/Vita will need to use the Pro Online plugin.
-Furthermore, the Port Offset on PPSSPP needs to be 0.
+
+Note that with the Pro Online plugin fork you can find at https://github.com/Kethen/aemu/releases, you **do not need to set PPSSPP port offset to 0**. Instead you have to make sure the port offset on the plugin matches PPSSPP, and make sure that on the PPSSPP side, Settings -> `Networking` -> `UPnP` -> `UPnP use original port` is disabled.
+
+Instruction to install and config the forked plugin can be found on the release page.
+
 For further instructions you can look at the following places here:
+
 * https://www.reddit.com/r/PSP/wiki/pro_online/
 * https://youtu.be/JvC4BhxwimU
 * https://www.youtube.com/watch?v=lduiLSSlSTo
 * https://youtu.be/d62ZMRQXYUM
 
 ### Options That May Affect Multiplayer
-_**Note:** Options set to "PSP compatibility" meant to be used to play with real PSP_  
+_**Note:** Options set to "PSP compatibility" are meant to be used to play with **real PSP with the original Pro Online Plugin / non-PPSSPP emulators**, and are not needed in the forked plugin mentioned above._
+
 * In Networking options:
-   * **Port Offset** (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using real PSP or non-PPSSPP emulators.     
+   * **Port Offset** (all players need to use the same Port Offset value) - Set to 0 if you wanted to play with players using non-PPSSPP emulators.
      _**Note:** If playing from Android or from an OS with non-administrative permissions - Port Offset needs to be above 1023._  
      _Recommended port offset is 10000 or 20000._  
      After changing Port Offset, you may need to restart the game for the changes to take effect.
