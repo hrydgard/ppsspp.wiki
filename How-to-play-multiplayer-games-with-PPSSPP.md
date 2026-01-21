@@ -16,13 +16,14 @@ _**Note2:** If PPSSPP was crashing while playing games using UPnP, please run PP
 ### Contents
 1. [Multiplayer With Multiple Devices on LAN/VPN](#multiplayer-with-multiple-devices-on-lanvpn)
 2. [Multiplayer With Multiple Instances (PC/Mac only)](#multiplayer-with-multiple-instances-pcmac-only)
-3. [Multiplayer With A Public Server on the Internet](#multiplayer-with-a-public-server-on-the-internet)
-4. [Multiplayer With PSP/Vita Consoles](https://github.com/hrydgard/ppsspp/wiki/How-to-play-multiplayer-games-with-PPSSPP#multiplayer-with-pspvita-consoles)
-5. [Options That May Affect Multiplayer](#options-that-may-affect-multiplayer)
-6. [Red/Orange Error Messages on Screen](#redorange-error-messages-on-screen)
-7. [How To Find Out If A Player Have Blocked Ports Or Not?](#how-to-find-out-if-a-player-have-blocked-ports-or-not)
-8. [How To Find Out What Ports The Game Uses?](#how-to-find-out-what-ports-the-game-uses)
-9. [Important Links](#important-links)  
+3. [Multiplayer With A Public Server on the Internet (aemu_postoffice relay on version 1.20+)](#multiplayer-with-a-public-server-on-the-internet-aemu-postoffice)
+4. [Multiplayer With A Public Server on the Internet (P2P)](#multiplayer-with-a-public-server-on-the-internet-p2p)
+5. [Multiplayer With PSP/Vita Consoles](https://github.com/hrydgard/ppsspp/wiki/How-to-play-multiplayer-games-with-PPSSPP#multiplayer-with-pspvita-consoles)
+6. [Options That May Affect Multiplayer](#options-that-may-affect-multiplayer)
+7. [Red/Orange Error Messages on Screen](#redorange-error-messages-on-screen)
+8. [How To Find Out If A Player Have Blocked Ports Or Not?](#how-to-find-out-if-a-player-have-blocked-ports-or-not)
+9. [How To Find Out What Ports The Game Uses?](#how-to-find-out-what-ports-the-game-uses)
+10. [Important Links](#important-links)
 ---
 
 ### Multiplayer With Multiple Devices on LAN/VPN
@@ -73,7 +74,26 @@ _**Note:** When entering IP address manually, make sure you don't have leading z
    _**Note:** Multiple instances on one device can't play together with other players on a different device._  
          _Make sure "ignore gamepads when not focused" is enabled on one or both instances of PPSSPP on the Controls settings._  
 
-### Multiplayer With A Public Server on the Internet
+### <a name="multiplayer-with-a-public-server-on-the-internet-aemu-postoffice"></a>Multiplayer With A Public Server on the Internet (aemu_postoffice relay on version 1.20+)
+_**Note:** **Does not** require port-forwarding, for those who previously cannot setup port-forwarding_
+1. Go to networking option.
+2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
+3. Input one of the following server address
+
+| Server Address | Community chat for organizing play sessions | Location | Note |
+| -- | -- | -- | -- |
+| socom.cc | Socom Adhoc Server https://discord.com/invite/XtVYDr7 | France | For players looking to play any games |
+| 64.110.29.52 | Madness Gaming Network https://discord.com/invite/kaPScVrPes | Alaska USA | For players looking to play any games, have a good amount of Monster Hunter players, domain name for relay server pending, also provides VPN |
+| eahub.eu | EA Nation Hub https://discord.com/invite/fwrQHHxrQQ | France | Mostly for Medal of Honor Heros 2 players, but can be used for other games |
+
+4. Enable "Try to use server-propvided packet relay", note that all players have to enable that
+5. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
+
+- For those who are interested in self hosting, an implemtnation of the relay server can be found here: https://github.com/Kethen/aemu_postoffice/releases
+
+**Optional :** Enable network chat for talking with other players.
+
+### Multiplayer With A Public Server on the Internet (P2P)
 _**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding feature(ie. UPnP, DMZ, etc), may not work over a mobile connection or connection behind CGNAT/NAT as most of them don't support port-forwarding._  
 1. Go to networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
@@ -83,6 +103,7 @@ _**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding featur
    _**Note:** You will need port-forwarding feature like UPnP or DMZ to play over a public AdhocServer, and multiple devices having the same public IP (ie. same internet connection) can't play together over a public AdhocServer, also your ISP can block some ports which makes port-forwarding not working properly._  
    _**Note2:** "UPnP use original port" should only be used when playing with non-PPSSPP emulators (those that have no Port Offset/Shifting feature), and not all games will works with this option, especially games that use ports for well known internet services (ie. web servers, email server, etc).  Also, some routers might not allows mapping a different port for internal and external IP (required for this option to work)._
        _**Before using "UPnP use original port" make sure you can play over the internet using Port Offset = 0 on PC/Mac/Linux (may need sudo/admin privileges), otherwise "UPnP use original port" won't work either.**_  
+5. Disable "Try to use server-propvided packet relay", note that all players have to disable that
 
 **Optional :** Enable network chat for talking with other players.
 <details>
@@ -95,16 +116,9 @@ _**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding featur
 ### Multiplayer With PSP/Vita Consoles
 The PSP/Vita will need to use the Pro Online plugin.
 
-Note that with the Pro Online plugin fork you can find at https://github.com/Kethen/aemu/releases, you **do not need to set PPSSPP port offset to 0**. Instead you have to make sure the port offset on the plugin matches PPSSPP, and make sure that on the PPSSPP side, Settings -> `Networking` -> `UPnP` -> `UPnP use original port` is disabled.
+Currently maintained Pro Online plugin fork can be found at https://github.com/Kethen/aemu/releases, you **do not need to set PPSSPP port offset to 0**, the plugin supports port offset as well. aemu_postoffice relay mode is also available on the console plugin.
 
 Instruction to install and config the forked plugin can be found on the release page.
-
-For further instructions you can look at the following places here:
-
-* https://www.reddit.com/r/PSP/wiki/pro_online/
-* https://youtu.be/JvC4BhxwimU
-* https://www.youtube.com/watch?v=lduiLSSlSTo
-* https://youtu.be/d62ZMRQXYUM
 
 ### Options That May Affect Multiplayer
 _**Note:** Options set to "PSP compatibility" are meant to be used to play with **real PSP with the original Pro Online Plugin / non-PPSSPP emulators**, and are not needed in the forked plugin mentioned above._
@@ -115,8 +129,8 @@ _**Note:** Options set to "PSP compatibility" are meant to be used to play with 
      _Recommended port offset is 10000 or 20000._  
      After changing Port Offset, you may need to restart the game for the changes to take effect.
    * **Minimum Timeout** (can be used to prevent disconnection when your ping is too high, only affect games that uses blocking sockets)
-   * **TCP No Delay** (faster response on TCP/PTP connection, also helps with input delay/lag) - This option may be removed and always enabled in the future.
-   * **Forced First Connect** (forcing blocking behavior on the first attempt to connect to get connected faster) - might helped getting connected faster on games that waited for a few seconds before attempting to connect again (ie. Gundam games), in case the remote side wasn't ready to accept connection before.
+   * **Forced First Connect** (forcing blocking behavior on the first attempt to connect to get connected faster) - might helped getting connected faster on games that waited for a few seconds before attempting to connect again (ie. Gundam games), in case the remote side wasn't ready to accept connection before. **Do not** use this on self connecting games such as Phantasy Stars Portable.
+   * **Try to use server-propvided packet relay** If one player uses packet relay, all other players must also use relay
 <details>
 <summary>Click to view the screenshot</summary>
 
