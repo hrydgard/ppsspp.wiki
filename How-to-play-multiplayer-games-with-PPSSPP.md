@@ -87,6 +87,7 @@ _**Note:** **Does not** require port-forwarding/UPnP/DMZ_
 | socom.cc | Socom Adhoc Server https://discord.com/invite/XtVYDr7 | France | For players looking to play any games |
 | 64.110.29.52 | Madness Gaming Network https://discord.com/invite/kaPScVrPes | Alaska USA | For players looking to play any games, have a good amount of Monster Hunter players, domain name for relay server pending, also provides VPN |
 | eahub.eu | EA Nation Hub https://discord.com/invite/fwrQHHxrQQ | France | Mostly for Medal of Honor Heros 2 players, but can be used for other games |
+| psi-hate.ddns.net | PSP Online https://discord.com/invite/wxeGVkM | Minnesota USA | For players looking to play any games |
 
 4. Enable "Try to use server-propvided packet relay", note that all players have to enable that
 5. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
