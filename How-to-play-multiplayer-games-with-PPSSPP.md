@@ -30,7 +30,8 @@ _**Note2:** If PPSSPP was crashing while playing games using UPnP, please run PP
 _**Note:** When entering IP address manually, make sure you don't have leading zero (ie. 192.168.001.01 instead of 192.168.1.1) as it could cause an issue on some platforms._
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
-3. Steps for the one hosting the game , there is only 1 host for a certain game.
+3. Disable "Try to use server-propvided packet relay" on both host and clients.
+4. Steps for the one hosting the game , there is only 1 host for a certain game.
    * 3.1 Press on "Toggle List" and find your private IP address (should look like either 10.X.X.X Or 192.168.X.X Or 172.16.X.X) .  <br>
          _**Note:** Do Not use "localhost" when playing with players on a different devices, "localhost" should only be used for multiple instances on one device._
    * 3.2 Press on "Enable built-in PRO ad hoc server" .
@@ -43,10 +44,11 @@ _**Note:** When entering IP address manually, make sure you don't have leading z
 ![QQ截图20210215001921](https://user-images.githubusercontent.com/5364709/107882377-ddc2c600-6f23-11eb-99f0-133ff785f8b0.png)
 </details>
 
- 4. Steps for the clients which are the players that gonna join the host player
+5. Steps for the clients which are the players that gonna join the host player
     * 4.1 The clients need to use the IP address that the host used from step 3.1
     * 4.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
     * 4.3 Make sure "Enable built-in PRO ad hoc server" is disabled.
+
 <details>
 <summary>Click to view the screenshot</summary>
 
