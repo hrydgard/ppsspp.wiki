@@ -90,6 +90,7 @@ _**Note:** **Does not** require port-forwarding/UPnP/DMZ_
 5. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
 
 - For those who are interested in self hosting, an implemtnation of the relay server can be found here: https://github.com/Kethen/aemu_postoffice/releases
+- To reduce latency between players, try to use a server closest to all players.
 
 **Optional :** Enable network chat for talking with other players.
 
