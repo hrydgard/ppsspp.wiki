@@ -30,12 +30,14 @@ _**Note2:** If PPSSPP was crashing while playing games using UPnP, please run PP
 _**Note:** When entering IP address manually, make sure you don't have leading zero (ie. 192.168.001.01 instead of 192.168.1.1) as it could cause an issue on some platforms._
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
-3. Disable "Try to use server-propvided packet relay" on both host and clients.
-4. Steps for the one hosting the game , there is only 1 host for a certain game.
-   * 3.1 Press on "Toggle List" and find your private IP address (should look like either 10.X.X.X Or 192.168.X.X Or 172.16.X.X) .  <br>
+3. Disable "Try to use server-propvided packet relay" on all players.
+4. Disable "Enable UPnP (need a few seconds to detect)" on all players.
+5. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
+6. Steps for the one hosting the game , there is only 1 host for a certain game.
+   * 6.1 Press on "Toggle List" and find your private IP address (should look like either 10.X.X.X Or 192.168.X.X Or 172.16.X.X) .  <br>
          _**Note:** Do Not use "localhost" when playing with players on a different devices, "localhost" should only be used for multiple instances on one device._
-   * 3.2 Press on "Enable built-in PRO ad hoc server" .
-   * 3.3 Go to the game you wanna play and be in a lobby or press on "host a game" (or a similar option) until you see the message "Network Initialized".
+   * 6.2 Press on "Enable built-in PRO ad hoc server" .
+   * 6.3 Go to the game you wanna play and be in a lobby or press on "host a game" (or a similar option) until you see the message "Network Initialized".
 <details>
 <summary>Click to view the screenshots</summary>
 
@@ -44,10 +46,10 @@ _**Note:** When entering IP address manually, make sure you don't have leading z
 ![QQ截图20210215001921](https://user-images.githubusercontent.com/5364709/107882377-ddc2c600-6f23-11eb-99f0-133ff785f8b0.png)
 </details>
 
-5. Steps for the clients which are the players that gonna join the host player
-    * 4.1 The clients need to use the IP address that the host used from step 3.1
-    * 4.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
-    * 4.3 Make sure "Enable built-in PRO ad hoc server" is disabled.
+7. Steps for the clients which are the players that gonna join the host player
+    * 7.1 The clients need to use the IP address that the host used from step 3.1
+    * 7.2 They need to join the game that the host player created either by using the lobby or via a similar option like "join a game".
+    * 7.3 Make sure "Enable built-in PRO ad hoc server" is disabled.
 
 <details>
 <summary>Click to view the screenshot</summary>
@@ -91,6 +93,7 @@ _**Note:** **Does not** require port-forwarding/UPnP/DMZ_
 
 4. Enable "Try to use server-propvided packet relay", note that all players have to enable that
 5. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
+6. Disable "Enable UPnP (need a few seconds to detect)"
 
 - For those who are interested in self hosting, an implemtnation of the relay server can be found here: https://github.com/Kethen/aemu_postoffice/releases
 - To reduce latency between players, try to use a server closest to all players.
@@ -108,6 +111,7 @@ _**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding featur
    _**Note2:** "UPnP use original port" should only be used when playing with non-PPSSPP emulators (those that have no Port Offset/Shifting feature), and not all games will works with this option, especially games that use ports for well known internet services (ie. web servers, email server, etc).  Also, some routers might not allows mapping a different port for internal and external IP (required for this option to work)._
        _**Before using "UPnP use original port" make sure you can play over the internet using Port Offset = 0 on PC/Mac/Linux (may need sudo/admin privileges), otherwise "UPnP use original port" won't work either.**_  
 5. Disable "Try to use server-propvided packet relay", note that all players have to disable that
+6. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
 
 **Optional :** Enable network chat for talking with other players.
 <details>
