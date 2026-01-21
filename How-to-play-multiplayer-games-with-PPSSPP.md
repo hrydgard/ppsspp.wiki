@@ -75,7 +75,7 @@ _**Note:** When entering IP address manually, make sure you don't have leading z
          _Make sure "ignore gamepads when not focused" is enabled on one or both instances of PPSSPP on the Controls settings._  
 
 ### <a name="multiplayer-with-a-public-server-on-the-internet-aemu-postoffice"></a>Multiplayer With A Public Server on the Internet (aemu_postoffice relay on version 1.20+)
-_**Note:** **Does not** require port-forwarding, for those who previously cannot setup port-forwarding_
+_**Note:** **Does not** require port-forwarding/UPnP/DMZ_
 1. Go to networking option.
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Input one of the following server address
