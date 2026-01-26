@@ -30,7 +30,7 @@ _**Note2:** If PPSSPP was crashing while playing games using UPnP, please run PP
 _**Note:** When entering IP address manually, make sure you don't have leading zero (ie. 192.168.001.01 instead of 192.168.1.1) as it could cause an issue on some platforms._
 1. Go to Networking option
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)"
-3. Disable "Try to use server-propvided packet relay" on all players.
+3. Disable "Try to use server-provided packet relay" on all players.
 4. Disable "Enable UPnP (need a few seconds to detect)" on all players.
 5. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
 6. Steps for the one hosting the game , there is only 1 host for a certain game.
@@ -91,7 +91,7 @@ _**Note:** **Does not** require port-forwarding/UPnP/DMZ_
 | eahub.eu | EA Nation Hub https://discord.com/invite/fwrQHHxrQQ | France | Mostly for Medal of Honor Heros 2 players, but can be used for other games |
 | psi-hate.com | PSP Online https://discord.com/invite/wxeGVkM | Minnesota USA | For players looking to play any games |
 
-4. Enable "Try to use server-propvided packet relay", note that all players have to enable that
+4. Enable "Try to use server-provided packet relay", note that all players have to enable that
 5. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
 6. Disable "Enable UPnP (need a few seconds to detect)"
 
@@ -110,7 +110,7 @@ _**Note:** Needs Wi-Fi/Ethernet connection with a working port-forwarding featur
    _**Note:** You will need port-forwarding feature like UPnP or DMZ to play over a public AdhocServer, and multiple devices having the same public IP (ie. same internet connection) can't play together over a public AdhocServer, also your ISP can block some ports which makes port-forwarding not working properly._  
    _**Note2:** "UPnP use original port" should only be used when playing with non-PPSSPP emulators (those that have no Port Offset/Shifting feature), and not all games will works with this option, especially games that use ports for well known internet services (ie. web servers, email server, etc).  Also, some routers might not allows mapping a different port for internal and external IP (required for this option to work)._
        _**Before using "UPnP use original port" make sure you can play over the internet using Port Offset = 0 on PC/Mac/Linux (may need sudo/admin privileges), otherwise "UPnP use original port" won't work either.**_  
-5. Disable "Try to use server-propvided packet relay", note that all players have to disable that
+5. Disable "Try to use server-provided packet relay", note that all players have to disable that
 6. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
 
 **Optional :** Enable network chat for talking with other players.
@@ -138,7 +138,7 @@ _**Note:** Options set to "PSP compatibility" are meant to be used to play with 
      After changing Port Offset, you may need to restart the game for the changes to take effect.
    * **Minimum Timeout** (can be used to prevent disconnection when your ping is too high, only affect games that uses blocking sockets)
    * **Forced First Connect** (forcing blocking behavior on the first attempt to connect to get connected faster) - might helped getting connected faster on games that waited for a few seconds before attempting to connect again (ie. Gundam games), in case the remote side wasn't ready to accept connection before. **Do not** use this on self connecting games such as Phantasy Stars Portable.
-   * **Try to use server-propvided packet relay** If one player uses packet relay, all other players must also use relay
+   * **Try to use server-provided packet relay** If one player uses packet relay, all other players must also use relay
 <details>
 <summary>Click to view the screenshot</summary>
 
