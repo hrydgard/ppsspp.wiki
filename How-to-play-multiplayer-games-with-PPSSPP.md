@@ -88,7 +88,7 @@ _**Note:** **Does not** require port-forwarding/UPnP/DMZ_
 | -- | -- | -- | -- |
 | socom.cc | Socom Adhoc Server https://discord.com/invite/XtVYDr7 | France | For players looking to play any games |
 | psp.mgn.pub | Madness Gaming Network https://discord.com/invite/kaPScVrPes | Alaska USA | For players looking to play any games, has a good amount of Monster Hunter players, also provides VPN |
-| eahub.eu | EA Nation Hub https://discord.com/invite/fwrQHHxrQQ | France | Mostly for Medal of Honor Heros 2 players, but can be used for other games |
+| eahub.eu | EA Nation Hub https://discord.com/invite/fwrQHHxrQQ | France | Mostly for Medal of Honor Heros 2 & Need For Speed Most Wanted players, but can be used for other games |
 | psi-hate.com | PSP Online https://discord.com/invite/wxeGVkM | Minnesota USA | For players looking to play any games |
 | jpa36a7.glddns.com | AlexGHD https://discord.com/invite/gp45nhdjQJ | São Paulo Brazil | For players looking to play any games |
 
