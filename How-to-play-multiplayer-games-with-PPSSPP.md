@@ -92,7 +92,7 @@ _**Note:** **Does not** require port-forwarding/UPnP/DMZ_
 | psi-hate.com | PSP Online https://discord.com/invite/wxeGVkM | Minnesota USA | For players looking to play any games |
 | jpa36a7.glddns.com | AlexGHD https://discord.com/invite/gp45nhdjQJ | São Paulo Brazil | For players looking to play any games |
 | adhoc.gamesnexus.ovh | Games Nexus https://discord.gg/rxctWTKcUy | Milan Italy | For players looking to play any games |
-| psp.retroverze.my.id | Retroverze https://discord.com/invite/RNmVtTtqTh | Indonesia | For players looking to play any games |
+| psp.retroverze.my.id | Retroverze https://discord.com/invite/RNmVtTtqTh | Indonesia | For players looking to play any games, has a good amount of Monster Hunter players, also provides VPN |
 | relay-sa.arenaanywhere.site | ArenaAnywhere https://discord.gg/MxZrDHmrN | South Africa | For players looking to play any games |
 | relay.arenaanywhere.site | ArenaAnywhere https://discord.gg/MxZrDHmrN | Europe | For players looking to play any games |
 
