@@ -84,17 +84,21 @@ _**Note:** **Does not** require port-forwarding/UPnP/DMZ_
 2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
 3. Input one of the following server address
 
-| Server Address | Community chat for organizing play sessions | Location | Note |
-| -- | -- | -- | -- |
-| socom.cc | Socom Adhoc Server https://discord.com/invite/XtVYDr7 | France | For players looking to play any games |
-| psp.mgn.pub | Madness Gaming Network https://discord.com/invite/kaPScVrPes | Alaska USA | For players looking to play any games, has a good amount of Monster Hunter players, also provides VPN |
-| eahub.eu | EA Nation Hub https://discord.com/invite/fwrQHHxrQQ | France | Mostly for Medal of Honor Heros 2 & Need For Speed Most Wanted players, but can be used for other games |
-| psi-hate.com | PSP Online https://discord.com/invite/wxeGVkM | Minnesota USA | For players looking to play any games |
-| jpa36a7.glddns.com | AlexGHD https://discord.com/invite/gp45nhdjQJ | São Paulo Brazil | For players looking to play any games |
-| adhoc.gamesnexus.ovh | Games Nexus https://discord.gg/rxctWTKcUy | Milan Italy | For players looking to play any games |
-| psp.retroverze.my.id | Retroverze https://discord.com/invite/RNmVtTtqTh | Indonesia | For players looking to play any games, has a good amount of Monster Hunter players, also provides VPN |
-| relay-sa.arenaanywhere.site | ArenaAnywhere https://discord.gg/MxZrDHmrN | South Africa | For players looking to play any games |
-| relay.arenaanywhere.site | ArenaAnywhere https://discord.gg/MxZrDHmrN | Europe | For players looking to play any games |
+| Name | Server Address | Community | Location | Note |
+| ---- | -------------- | -- | -- | -- |
+| SOCOM.cc | socom.cc | Socom Adhoc Server https://discord.com/invite/XtVYDr7 | France | For players looking to play any games |
+| Madness | 64.110.29.52 | Madness Gaming Network https://discord.com/invite/kaPScVrPes | Alaska USA | For players looking to play any games, have a good amount of Monster Hunter players, domain name for relay server pending, also provides VPN |
+| EA Hub | eahub.eu | EA Nation Hub https://discord.com/invite/fwrQHHxrQQ | France | Mostly for Medal of Honor Heros 2 players, but can be used for other games |
+| Psi-Hate | psi-hate.com | https://discord.com/invite/wxeGVkM | Minnesota USA | |
+| Relay Brasiliero | jpa36a7.glddns.com | https://discord.com/invite/gp45nhdjQJ | Brazil | |
+| ArenaAnywhere SA | relay-sa.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | South Africa | |
+| ArenaAnywhere Dubai | relay-dubai.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | Dubai | |
+| ArenaAnywhere EU | relay.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | EU | |
+| ArenaAnywhere Asia | relay-asia.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | Singapore | |
+| Retroverze Relay Beta | psp.retroverze.my.id | https://retroverze.my.id/beta | | |
+| Games Nexus | adhoc.gamesnexus.ovh | https://adhoc.gamesnexus.ovh | | |
+| Sony PSP & PSVita Fans | psp.gameplayer.club | https://psp.gameplayer.club/ | | |
+| CVN-Play | cvn-play.top | | | |
 
 4. Enable "Try to use server-provided packet relay", note that all players have to enable that
 5. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
