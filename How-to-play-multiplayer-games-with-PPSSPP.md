@@ -86,19 +86,18 @@ _**Note:** **Does not** require port-forwarding/UPnP/DMZ_
 
 | Name | Server Address | Community | Location | Note |
 | ---- | -------------- | -- | -- | -- |
-| SOCOM.cc | socom.cc | Socom Adhoc Server https://discord.com/invite/XtVYDr7 | France | For players looking to play any games |
-| Madness | 64.110.29.52 | Madness Gaming Network https://discord.com/invite/kaPScVrPes | Alaska USA | For players looking to play any games, have a good amount of Monster Hunter players, domain name for relay server pending, also provides VPN |
-| EA Hub | eahub.eu | EA Nation Hub https://discord.com/invite/fwrQHHxrQQ | France | Mostly for Medal of Honor Heros 2 players, but can be used for other games |
-| Psi-Hate | psi-hate.com | https://discord.com/invite/wxeGVkM | Minnesota USA | |
-| Relay Brasiliero | jpa36a7.glddns.com | https://discord.com/invite/gp45nhdjQJ | Brazil | |
-| ArenaAnywhere SA | relay-sa.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | South Africa | |
-| ArenaAnywhere Dubai | relay-dubai.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | Dubai | |
-| ArenaAnywhere EU | relay.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | EU | |
-| ArenaAnywhere Asia | relay-asia.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | Singapore | |
-| Retroverze Relay Beta | psp.retroverze.my.id | https://retroverze.my.id/beta | | |
-| Games Nexus | adhoc.gamesnexus.ovh | https://adhoc.gamesnexus.ovh | | |
-| Sony PSP & PSVita Fans | psp.gameplayer.club | https://psp.gameplayer.club/ | | |
-| CVN-Play | cvn-play.top | | | |
+| SOCOM.cc | socom.cc | https://discord.com/invite/XtVYDr7 | France | For players looking to play any games |
+| Madness Gaming Network | psp.mgn.pub |  https://discord.com/invite/kaPScVrPes | Alaska USA | For players looking to play any games, have a good amount of Monster Hunter players, also provides VPN |
+| EA Nation Hub | eahub.eu | https://discord.com/invite/fwrQHHxrQQ | France | Mostly for Medal of Honor Heros 2 players, but can be used for other games |
+| Psi-Hate | psi-hate.com | https://discord.com/invite/wxeGVkM | Minnesota USA | For players looking to play any games |
+| Relay Brasiliero | jpa36a7.glddns.com | https://discord.com/invite/gp45nhdjQJ | São Paulo Brazil | For players looking to play any games |
+| Retroverze Relay Beta | psp.retroverze.my.id | https://retroverze.my.id/beta | Indonesia | For players looking to play any games, have a good amount of Monster Hunter players, also provides VPN |
+| Games Nexus | adhoc.gamesnexus.ovh | https://adhoc.gamesnexus.ovh | Milan Italy | For players looking to play any games |
+| CVN-Play | cvn-play.top | https://bbs.cvn-play.top | Changsha China | For players looking to play any games |
+| ArenaAnywhere SA | relay-sa.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | South Africa | For players looking to play any games |
+| ArenaAnywhere Dubai | relay-dubai.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | Dubai | For players looking to play any games |
+| ArenaAnywhere EU | relay.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | EU | For players looking to play any games |
+| ArenaAnywhere Asia | relay-asia.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | Singapore | For players looking to play any games |
 
 4. Enable "Try to use server-provided packet relay", note that all players have to enable that
 5. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
