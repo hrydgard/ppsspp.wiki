@@ -1,6 +1,14 @@
-**The following refers to PPSSPP version 1.11 and above.**    
+# Quickstart
+
+**For PPSSPP 1.20 and later, start by reading the [quickstart](https://www.ppsspp.org/docs/multiplayer/quickstart/)!**
+
+# Detailed information
+
 **Make sure that the option "Enable Networking/WLAN" is On.**   
-**It's adviced for all players to use the same PPSSPP version to make sure they're compatible.**  
+
+* The following refers to PPSSPP version 1.11 up to 1.19.3.
+* It's adviced for all players to use the same PPSSPP version to make sure they're compatible.
+
 <details>
 <summary>Click to view the screenshot</summary>
 
