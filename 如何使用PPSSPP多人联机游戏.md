@@ -1,3 +1,9 @@
+### 本指南已过时。请参考以下链接：
+
+[快速入门指南](https://www.ppsspp.org/docs/multiplayer/quickstart/)
+
+[英文指南](https://github.com/hrydgard/ppsspp/wiki/How-to-play-multiplayer-games-with-PPSSPP)
+
 **下文参照PPSSPP V1.11及以后版本的界面。**  
 **你也可以点击[这里](https://www.youtube.com/watch?v=H8uTB93aoBU)观看由zakilj3制作的视频教程。**  
 **确保“启用联网/无线网络(测试)”选项为开启状态。**
