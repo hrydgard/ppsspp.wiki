@@ -43,11 +43,11 @@ First, install Python 3.
 **Supported Platforms**
 * **Windows ::** Microsoft Visual Studio 2015 Community Edition or higher. NOTE: It is necessary to install the Visual Studio component "Windows XP support for C++", can be found under "Individual Components" to the right in the Visual Studio installer.
 * **Linux ::** clang/gcc/g++.  
-  - Debian/Ubuntu ```sudo apt install build-essential cmake libgl1-mesa-dev libsdl2-dev libsdl2-ttf-dev libfontconfig1-dev libvulkan-dev libglew-dev```
+  - Debian/Ubuntu ```sudo apt install build-essential cmake libgl1-mesa-dev libsdl3-dev libgl1-mesa-dev libglu1-mesa-dev libsdl3-ttf-dev libfontconfig1-dev libvulkan-dev libglew-dev```
   - Fedora/RHEL ```sudo dnf group install development-tools``` or (for dnf5) ```sudo dnf install @development-tools```
-* **Mac OS X ::** Command Line Tools (`xcode-select --install`). You will also need [Homebrew](http://brew.sh/) installed with the `sdl2`, `cmake`, `libzip` and `snappy` packages (`brew install sdl2 cmake libzip qt5 snappy`).
+* **Mac OS X ::** Command Line Tools (`xcode-select --install`). You will also need [Homebrew](http://brew.sh/) installed with the `sdl3`, `cmake`, `libzip` and `snappy` packages (`brew install sdl3 cmake libzip qt5 snappy`).
 * **Android ::** You should have the latest Android Studio installed. From the SDK manager within, install CMake and NDK.
-* **Raspbian ::** It seems to be required to compile SDL2 manually, the package doesn't work.  See [the CMake instructions](#cmake-other-platforms) and [Raspberry Pi specific instructions](#building-for-raspbian).
+* **Raspbian ::** It seems to be required to compile SDL3 manually, the package doesn't work.  See [the CMake instructions](#cmake-other-platforms) and [Raspberry Pi specific instructions](#building-for-raspbian).
 * **iOS ::** OS X 10.10+ with Xcode 6+ installed. If compiling a fakesigned binary intended for jailbroken iOS, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`sudo iod-setup sdk`)
 
 **Compilers** --- you will need one of the following (if you follow the above, you probably have them):
@@ -83,7 +83,7 @@ A Qt-based frontend is available in the Qt/ dir.
 
 For building the package via command-line, you will need to
 ensure Qt5 is installed for your target platform
-(on Linux: Development libraries are `qt5-qmake qtsystems5-dev qtmultimedia5-dev qttools5-dev-tools libqt5opengl5-dev libcurl4-openssl-dev` for Qt5. Install SDL 1.2 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
+(on Linux: Development libraries are `qt5-qmake qtsystems5-dev qtmultimedia5-dev qttools5-dev-tools libqt5opengl5-dev libcurl4-openssl-dev` for Qt5. Install SDL3 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
 
     ./b.sh --qt
 
@@ -96,7 +96,7 @@ You need to have the Command Line Tools installed (XCode is not needed):
 Use [Homebrew](https://brew.sh/) to install the required dependencies:
 
     brew upgrade
-    brew install sdl2 cmake
+    brew install sdl3 cmake
 
 Then build using:
 
@@ -116,7 +116,7 @@ Unfortunately, the Qt build doesn't work with Vulkan yet.
 ### Building with CMake (Other platforms, e.g. Linux)
 
 For Ubuntu (and possibly other distros) make sure to run 
-```sudo apt install libgl1-mesa-dev libsdl2-dev libsdl2-ttf-dev libfontconfig1-dev libcurl4-openssl-dev libglew-dev ```.
+```sudo apt install libsdl3-dev libgl1-mesa-dev libglu1-mesa-dev libsdl3-ttf-dev libfontconfig1-dev libcurl4-openssl-dev libglew-dev ```.
 
 PPSSPP currently uses CMake on platforms that do not have Qt installed
 and wish to target SDL or native (iOS/Android/Blackberry) frontends.
@@ -183,7 +183,7 @@ This will build a .app located in `build-ios/PPSSPP.app`.
 
 ### Building for Raspberry Pi OS 64 Bit
 
-1. Install prerequisites: ```sudo apt install clang cmake libgl1-mesa-dev libsdl2-dev libsdl2-ttf-dev libfontconfig1-dev libvulkan-dev```
+1. Install prerequisites: ```sudo apt install clang cmake libsdl3-dev libgl1-mesa-dev libglu1-mesa-dev libsdl3-ttf-dev libfontconfig1-dev libvulkan-dev```
 
 2. Change the compiler from GCC to Clang `sudo update-alternatives --config cc` and `sudo update-alternatives --config c++`
 
