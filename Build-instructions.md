@@ -11,7 +11,6 @@ needs manual maintenance
 |[Building for Windows with MSYS2](#building-for-windows-with-msys2)|
 |[Building for Android](#building-for-android-with-android-studio)|
 |[Building for Libretro-Android](#building-for-libretro-android-with-ndk)|
-|[Building for Qt platforms](#building-for-qt-platforms)|
 |[Building for macOS](#building-for-macos)|
 |[Building with CMake (Other platforms, e.g. Linux)](#building-with-cmake-other-platforms-eg-linux)|
 |[Building for iOS](#building-for-ios)|
@@ -38,6 +37,8 @@ Recommended way to get up-to-date is (```git pull --rebase https://github.com/hr
 
 ### Prerequisites
 
+NOTE: Qt is no longer supported.
+
 First, install Python 3.
 
 **Supported Platforms**
@@ -45,7 +46,7 @@ First, install Python 3.
 * **Linux ::** clang/gcc/g++.  
   - Debian/Ubuntu ```sudo apt install build-essential cmake libgl1-mesa-dev libsdl3-dev libgl1-mesa-dev libglu1-mesa-dev libsdl3-ttf-dev libfontconfig1-dev libvulkan-dev libglew-dev```
   - Fedora/RHEL ```sudo dnf group install development-tools``` or (for dnf5) ```sudo dnf install @development-tools```
-* **Mac OS X ::** Command Line Tools (`xcode-select --install`). You will also need [Homebrew](http://brew.sh/) installed with the `sdl3`, `cmake`, `libzip` and `snappy` packages (`brew install sdl3 cmake libzip qt5 snappy`).
+* **Mac OS X ::** Command Line Tools (`xcode-select --install`). You will also need [Homebrew](http://brew.sh/) installed with the `sdl3`, `cmake`, `libzip` and `snappy` packages (`brew install sdl3 cmake libzip snappy`).
 * **Android ::** You should have the latest Android Studio installed. From the SDK manager within, install CMake and NDK.
 * **Raspbian ::** It seems to be required to compile SDL3 manually, the package doesn't work.  See [the CMake instructions](#cmake-other-platforms) and [Raspberry Pi specific instructions](#building-for-raspbian).
 * **iOS ::** OS X 10.10+ with Xcode 6+ installed. If compiling a fakesigned binary intended for jailbroken iOS, you also need [iOSOpenDev](http://iosopendev.com/) installed with a patched iPhoneOS SDK (`sudo iod-setup sdk`)
@@ -74,52 +75,12 @@ you must build in linux, not support windows.  ubuntu is tested.
 3. execute $NDK/ndk-build -b
 4. you can find .so file in /libretro/libs 
 
-### Building for Qt platforms
-
-The Qt frontend currently supports Linux and any other platform that has
-Qt available (though not officially, apart from Linux). We use CMake to build for Qt.
-
-A Qt-based frontend is available in the Qt/ dir.
-
-For building the package via command-line, you will need to
-ensure Qt5 is installed for your target platform
-(on Linux: Development libraries are `qt5-qmake qtsystems5-dev qtmultimedia5-dev qttools5-dev-tools libqt5opengl5-dev libcurl4-openssl-dev` for Qt5. Install SDL3 if you want to use USB Gamepad or improve Linux audio. For Qt's built-in audio, use `qtmultimedia5-dev` on Qt5.). After installing these package components, simply open up the terminal and:
-
-    ./b.sh --qt
-
-#### Building for macOS
-
-You need to have the Command Line Tools installed (XCode is not needed):
-
-    xcode-select --install
-
-Use [Homebrew](https://brew.sh/) to install the required dependencies:
-
-    brew upgrade
-    brew install sdl3 cmake
-
-Then build using:
-
-    ./b.sh
-
-for the SDL build. You can then run it like this, for convenience:
-
-    build/PPSSPPSDL.app/Contents/MacOS/PPSSPPSDL
-
-Or if you want to try the experimental (and largely unmaintained) Qt build, try:
-
-    brew install qt5
-    ./b.sh --qtbrew
-
-Unfortunately, the Qt build doesn't work with Vulkan yet.
-
 ### Building with CMake (Other platforms, e.g. Linux)
 
 For Ubuntu (and possibly other distros) make sure to run 
 ```sudo apt install libsdl3-dev libgl1-mesa-dev libglu1-mesa-dev libsdl3-ttf-dev libfontconfig1-dev libcurl4-openssl-dev libglew-dev ```.
 
-PPSSPP currently uses CMake on platforms that do not have Qt installed
-and wish to target SDL or native (iOS/Android/Blackberry) frontends.
+PPSSPP currently uses CMake on platforms that target SDL or native (iOS/Android/Blackberry) frontends.
 In order to build for most systems, create a build directory and run:
 
     cmake path/to/ppsspp
@@ -220,8 +181,6 @@ You can also put these command into `.bashrc` file to make it as a default compi
     "https://github.com/hrydgard/ppsspp"
 [ppsspp-devel]: <http://www.ppsspp.org/development.html>
     "http://www.ppsspp.org/development.html"
-[qt-creator]: <http://qt-project.org/downloads>
-    "http://qt-project.org/downloads"
 
 ### Building for Windows with MSYS2
 
