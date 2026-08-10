@@ -75,6 +75,25 @@ you must build in linux, not support windows.  ubuntu is tested.
 3. execute $NDK/ndk-build -b
 4. you can find .so file in /libretro/libs 
 
+#### Building for macOS
+
+You need to have the Command Line Tools installed (XCode is not needed):
+
+    xcode-select --install
+
+Use [Homebrew](https://brew.sh/) to install the required dependencies:
+
+    brew upgrade
+    brew install sdl3 cmake
+
+Then build using:
+
+    ./b.sh
+
+for the SDL build. You can then run it like this, for convenience:
+
+    build/PPSSPPSDL.app/Contents/MacOS/PPSSPPSDL
+
 ### Building with CMake (Other platforms, e.g. Linux)
 
 For Ubuntu (and possibly other distros) make sure to run 
