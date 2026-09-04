@@ -88,30 +88,16 @@ _**Note:** When entering IP address manually, make sure you don't have leading z
 
 ### <a name="multiplayer-with-a-public-server-on-the-internet-aemu-postoffice"></a>Multiplayer With A Public Server on the Internet (aemu_postoffice relay on version 1.20+)
 _**Note:** **Does not** require port-forwarding/UPnP/DMZ_
-1. Go to networking option.
-2. Press on "Change PRO ad hoc server IP address (localhost = multiple instances)".
-3. Input one of the following server address
+1. Go to `Settings` - `Networking`.
+2. Click on `Ad hoc server address` under `Ad Hoc multiplayer` to see a list of servers, you can also click on the information icon to see more information about the servers. Pick a server of your liking.
+3. Here you can also add your own private server through the `Add server` button, besure to check the `Relay server mode` checkbox if the server provides a relay.
+4. Make sure `Try to use server-provided packet relay` is set to `Auto`.
+5. Disable `Enable UPnP (need a few seconds to detect)` under `UPnP (port forwarding)`
+6. Make sure `Port offset` under `Miscellaneous` is set to the same value for all players. If unsure, set to `10000`.
 
-| Name | Server Address | Community | Location | Note |
-| ---- | -------------- | -- | -- | -- |
-| SOCOM.cc | socom.cc | https://discord.com/invite/XtVYDr7 | France | For players looking to play any games |
-| Madness Gaming Network | psp.mgn.pub |  https://discord.com/invite/kaPScVrPes | Alaska USA | For players looking to play any games, have a good amount of Monster Hunter players, also provides VPN |
-| EA Nation Hub | eahub.eu | https://discord.com/invite/fwrQHHxrQQ | France | Mostly for Medal of Honor Heros 2 players, but can be used for other games |
-| Psi-Hate | psi-hate.com | https://discord.com/invite/wxeGVkM | Minnesota USA | For players looking to play any games |
-| Relay Brasiliero | jpa36a7.glddns.com | https://discord.com/invite/gp45nhdjQJ | São Paulo Brazil | For players looking to play any games |
-| Retroverze Relay Beta | psp.retroverze.my.id | https://retroverze.my.id/beta | Indonesia | For players looking to play any games, have a good amount of Monster Hunter players, also provides VPN |
-| Games Nexus | adhoc.gamesnexus.ovh | https://adhoc.gamesnexus.ovh | Milan Italy | For players looking to play any games |
-| CVN-Play | cvn-play.top | https://bbs.cvn-play.top | Changsha China | For players looking to play any games |
-| ArenaAnywhere SA | relay-sa.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | South Africa | For players looking to play any games |
-| ArenaAnywhere Dubai | relay-dubai.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | Dubai | For players looking to play any games |
-| ArenaAnywhere EU | relay.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | EU | For players looking to play any games |
-| ArenaAnywhere Asia | relay-asia.arenaanywhere.site | https://discord.gg/GdsXWmNHq5 | Singapore | For players looking to play any games |
-
-4. Enable "Try to use server-provided packet relay", note that all players have to enable that
-5. Make sure "Port offset" is set to the same value for all players. If unsure, set to `10000`
-6. Disable "Enable UPnP (need a few seconds to detect)"
 
 - For those who are interested in self hosting, an implementation of the relay server can be found here: https://github.com/Kethen/aemu_postoffice/releases
+- If you are hosting a public server you want to add to the emulator's list, you can make an issue like this https://github.com/hrydgard/ppsspp/issues/22164, or a PR like this https://github.com/hrydgard/ppsspp/pull/22212
 - To reduce latency between players, try to use a server closest to all players.
 
 **Optional :** Enable network chat for talking with other players.
